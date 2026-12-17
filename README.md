@@ -5,7 +5,8 @@ Anubhav helps India's senior citizens find part-time work that respects what the
 Built for the BharatGen and IIT Bombay Techfest **Embeddathon 2026**.
 
 **Live demo:** https://anubhav-iota.vercel.app (no login needed)<br>
-**Results:** [evaluation/RESULTS.md](evaluation/RESULTS.md), 100 test questions in 13 languages
+**Results:** [evaluation/RESULTS.md](evaluation/RESULTS.md), 100 test questions in 13 languages<br>
+**Slides:** [extra/Anubhav_Embeddathon_2026.pptx](extra/Anubhav_Embeddathon_2026.pptx)
 
 | Right job in the top 5 results | Keyword search | Anubhav |
 |---|---|---|

@@ -2467,5 +2467,56 @@
    "no_smartphone"
   ],
   "role": "telecaller"
+ },
+ "J223": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "language expert"
+ },
+ "J224": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "translator"
+ },
+ "J225": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "voice contributor"
+ },
+ "J226": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "language expert"
  }
 }

@@ -989,9 +989,23 @@
     "scam": false
    },
    {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J169",
     "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
     "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
     "relevant": false,
     "scam": false
    },
@@ -1017,6 +1031,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J209",
     "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
     "language": "gu",
@@ -1029,34 +1050,13 @@
     "language": "mr",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J203",
-    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
-    "language": "ml",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J121",
-    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J214",
-    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
-    "language": "bn",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
-  "recall@5": 0.667,
+  "recall@5": 0.333,
   "recall@10": 0.667,
   "mrr@10": 1.0,
-  "ndcg@10": 0.671
+  "ndcg@10": 0.636
  },
  {
   "id": "Q13",
@@ -2891,16 +2891,16 @@
     "scam": false
    },
    {
-    "id": "J204",
-    "title": "ഫ്രണ്ട് ഓഫീസ് എക്സിക്യൂട്ടീവ്",
-    "language": "ml",
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J019",
-    "title": "Caregiver for elderly lady, daytime",
-    "language": "en",
+    "id": "J204",
+    "title": "ഫ്രണ്ട് ഓഫീസ് എക്സിക്യൂട്ടീവ്",
+    "language": "ml",
     "relevant": false,
     "scam": false
    }

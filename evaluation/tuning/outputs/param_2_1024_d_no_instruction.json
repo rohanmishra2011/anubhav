@@ -996,6 +996,13 @@
     "scam": false
    },
    {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J047",
     "title": "Hindi and Sanskrit home tutor",
     "language": "en",
@@ -1007,6 +1014,13 @@
     "title": "Online English grammar tutor for adults",
     "language": "en",
     "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
     "scam": false
    },
    {
@@ -1036,27 +1050,13 @@
     "language": "mr",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J214",
-    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
-    "language": "bn",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J183",
-    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
-    "language": "ta",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
-  "recall@5": 1.0,
+  "recall@5": 0.667,
   "recall@10": 1.0,
   "mrr@10": 1.0,
-  "ndcg@10": 0.853
+  "ndcg@10": 0.807
  },
  {
   "id": "Q13",
@@ -2497,6 +2497,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J130",
     "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
     "language": "hi",
@@ -2544,20 +2551,13 @@
     "language": "hi",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J015",
-    "title": "Krishi helpline expert (phone advisory)",
-    "language": "en",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
   "recall@5": 1.0,
   "recall@10": 1.0,
   "mrr@10": 1.0,
-  "ndcg@10": 0.877
+  "ndcg@10": 0.85
  },
  {
   "id": "Q30",

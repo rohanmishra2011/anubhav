@@ -282,6 +282,8 @@ def api_post_job(req: PostJobReq, request: Request):
     return {"job": job, "tags": lab["tags"], "scam": lab["scam"], "age_biased": lab["age_biased"], "age_phrase": lab["age_phrase"]}
 
 
+# An extra English example (not one of the 40 profiles, so the hubness prior is unchanged).
+EXTRA_EXAMPLES = [{"id": "X01", "language": "en", "story": "I did my PhD in Hindi literature and taught Hindi at a degree college in Varanasi for 32 years. Grammar, spelling, translation and editing were my everyday work, and I have edited several school textbooks. Now I would like a few hours of work from home where my command of the language is still useful."}]
 EXAMPLE_IDS = {"hi": ["P01", "P03"], "kn": ["P02"], "ta": ["P04"], "mr": ["P05"], "bn": ["P06"]}
 EVAL_DIR = Path(__file__).resolve().parents[2] / "evaluation"
 
@@ -294,7 +296,8 @@ def api_examples(lang: str = "en"):
     picked = [pid[i] for i in EXAMPLE_IDS.get(lang, []) if i in pid]
     picked += [p for p in x.profiles if p["language"] == lang and p not in picked]
     if lang == "en":
-        picked = [p for p in x.profiles if p["language"] == "en"][:2] + [pid["P01"]]
+        return EXTRA_EXAMPLES + [{"id": p["id"], "language": p["language"], "story": p["story"]}
+                                 for p in [p for p in x.profiles if p["language"] == "en"][:1] + [pid["P01"]]]
     if len(picked) < 3:
         picked += [p for p in (pid.get("P01"), pid.get("P02"), pid.get("P04")) if p and p not in picked]
     return [{"id": p["id"], "language": p["language"], "story": p["story"]} for p in picked[:3]]

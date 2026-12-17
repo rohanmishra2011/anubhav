@@ -201,7 +201,7 @@ We use the first 1024 of the 2048 numbers Param 2 returns for each text. That ke
 
 Across the 100 searches, keyword search put {kw['scams_in_top10']} scam postings into the top ten results. Matching by meaning alone cuts that to {p2['scams_in_top10']}, because scam postings rarely describe real work. Anubhav's scam check then moves flagged jobs down and marks them in red, which leaves {an['scams_in_top10']}. Those {an['scams_in_top10']} still carry the red warning, and we never hide a job without saying so.
 
-We also measured the checks themselves on all 222 job postings. The numbers are cross-validated, so no job was scored by a threshold that was fitted on it.
+We also measured the checks themselves on all {len(ix.jobs)} job postings. The numbers are cross-validated, so no job was scored by a threshold that was fitted on it.
 
 | Check | Precision | Recall | What it means |
 |---|---|---|---|
@@ -219,7 +219,7 @@ Anubhav missed {len(misses)} of the {n['all']} questions. For each one, here is 
 
 ## Limits of this test
 
-The jobs and the questions are made up. No open dataset of jobs for Indian seniors exists, and real profiles would raise privacy problems. We wrote the questions ourselves with help from AI tools, so they are cleaner than what real users would type. These questions are probably also easier than the 50 we used while building Anubhav, which were written to be hard and scored 81%. The fair summary is that Anubhav finds a right job in the top five between 81% and 96% of the time, depending on how hard the question is.
+The jobs and the questions are made up. No open dataset of jobs for Indian seniors exists, and real profiles would raise privacy problems. We wrote the questions ourselves with help from AI tools, so they are cleaner than what real users would type. These questions are probably also easier than the 50 we used while building Anubhav, which were written to be hard and scored 80%. The fair summary is that Anubhav finds a right job in the top five between 80% and 96% of the time, depending on how hard the question is.
 
 Each question has only one to three expected jobs. If Anubhav puts a different but reasonable job first, that still counts against it here, so these numbers are if anything a little low.
 

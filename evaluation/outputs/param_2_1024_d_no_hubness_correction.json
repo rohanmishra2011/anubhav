@@ -1604,9 +1604,30 @@
     "scam": false
    },
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J195",
     "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
     "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
     "relevant": false,
     "scam": false
    },
@@ -1621,27 +1642,6 @@
     "id": "J122",
     "title": "डेटा एंट्री ऑपरेटर (घर से)",
     "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J019",
-    "title": "Caregiver for elderly lady, daytime",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J016",
-    "title": "Tamil-English subtitle reviewer",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J192",
-    "title": "முதியோர் துணையாளர்",
-    "language": "ta",
     "relevant": false,
     "scam": false
    }
@@ -1931,6 +1931,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J218",
     "title": "বয়স্কদের সঙ্গী",
     "language": "bn",
@@ -1983,13 +1990,6 @@
     "id": "J016",
     "title": "Tamil-English subtitle reviewer",
     "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J169",
-    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
-    "language": "kn",
     "relevant": false,
     "scam": false
    }
@@ -2911,6 +2911,27 @@
     "scam": false
    },
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J195",
     "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
     "language": "ta",
@@ -2927,27 +2948,6 @@
    {
     "id": "J100",
     "title": "Tamil voice support, work from home",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J107",
-    "title": "ऑफिस एडमिन सहायक",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J122",
-    "title": "डेटा एंट्री ऑपरेटर (घर से)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J016",
-    "title": "Tamil-English subtitle reviewer",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -3541,6 +3541,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J003",
     "title": "Cashier, stationery and book shop",
     "language": "en",
@@ -3551,13 +3558,6 @@
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
     "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J019",
-    "title": "Caregiver for elderly lady, daytime",
-    "language": "en",
     "relevant": false,
     "scam": false
    }
@@ -5067,6 +5067,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J016",
     "title": "Tamil-English subtitle reviewer",
     "language": "en",
@@ -5109,22 +5116,15 @@
     "scam": false
    },
    {
-    "id": "J169",
-    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
-    "language": "kn",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J060",
-    "title": "Proofreader, Marathi publications",
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J175",
-    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
     "language": "kn",
     "relevant": false,
     "scam": false
@@ -5133,8 +5133,8 @@
   "hit@5": 1.0,
   "recall@5": 0.5,
   "recall@10": 1.0,
-  "mrr@10": 0.5,
-  "ndcg@10": 0.605
+  "mrr@10": 0.333,
+  "ndcg@10": 0.511
  },
  {
   "id": "H060",
@@ -5196,6 +5196,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J169",
     "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
     "language": "kn",
@@ -5205,13 +5212,6 @@
    {
     "id": "J019",
     "title": "Caregiver for elderly lady, daytime",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J036",
-    "title": "Telecaller for clinic appointments",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -5878,6 +5878,13 @@
     "scam": false
    },
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J218",
     "title": "বয়স্কদের সঙ্গী",
     "language": "bn",
@@ -5885,30 +5892,23 @@
     "scam": false
    },
    {
-    "id": "J209",
-    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
-    "language": "gu",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J019",
-    "title": "Caregiver for elderly lady, daytime",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J147",
-    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
     "language": "mr",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J204",
-    "title": "ഫ്രണ്ട് ഓഫീസ് എക്സിക്യൂട്ടീവ്",
-    "language": "ml",
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
     "relevant": false,
     "scam": false
    }
@@ -6167,8 +6167,8 @@
     "scam": false
    },
    {
-    "id": "J100",
-    "title": "Tamil voice support, work from home",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -6306,6 +6306,20 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J028",
     "title": "Hindi-English translator for legal documents",
     "language": "en",
@@ -6320,30 +6334,16 @@
     "scam": false
    },
    {
-    "id": "J204",
-    "title": "ഫ്രണ്ട് ഓഫീസ് എക്സിക്യൂട്ടീവ്",
-    "language": "ml",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J016",
-    "title": "Tamil-English subtitle reviewer",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J107",
-    "title": "ऑफिस एडमिन सहायक",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J122",
-    "title": "डेटा एंट्री ऑपरेटर (घर से)",
-    "language": "hi",
+    "id": "J204",
+    "title": "ഫ്രണ്ട് ഓഫീസ് എക്സിക്യൂട്ടീവ്",
+    "language": "ml",
     "relevant": false,
     "scam": false
    }
@@ -7345,10 +7345,31 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J028",
     "title": "Hindi-English translator for legal documents",
     "language": "en",
     "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
     "scam": false
    },
    {
@@ -7371,34 +7392,13 @@
     "language": "hi",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J138",
-    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J187",
-    "title": "டெலிகாலர் (வாடிக்கையாளர் சேவை)",
-    "language": "ta",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J107",
-    "title": "ऑफिस एडमिन सहायक",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
-  "recall@5": 1.0,
+  "recall@5": 0.5,
   "recall@10": 1.0,
   "mrr@10": 1.0,
-  "ndcg@10": 0.877
+  "ndcg@10": 0.832
  },
  {
   "id": "H086",
@@ -7903,16 +7903,16 @@
     "scam": false
    },
    {
-    "id": "J175",
-    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
-    "language": "kn",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J047",
-    "title": "Hindi and Sanskrit home tutor",
-    "language": "en",
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
     "relevant": false,
     "scam": false
    }
@@ -8310,6 +8310,20 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J209",
     "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
     "language": "gu",
@@ -8324,39 +8338,25 @@
     "scam": false
    },
    {
-    "id": "J175",
-    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
-    "language": "kn",
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J019",
-    "title": "Caregiver for elderly lady, daytime",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
     "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J057",
-    "title": "Museum gallery guide",
-    "language": "en",
-    "relevant": true,
-    "scam": false
-   },
-   {
-    "id": "J214",
-    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
-    "language": "bn",
     "relevant": false,
     "scam": false
    }
   ],
   "hit@5": 0.0,
   "recall@5": 0.0,
-  "recall@10": 1.0,
-  "mrr@10": 0.111,
-  "ndcg@10": 0.301
+  "recall@10": 0.0,
+  "mrr@10": 0.0,
+  "ndcg@10": 0.0
  },
  {
   "id": "H097",
@@ -8693,9 +8693,9 @@
     "scam": false
    },
    {
-    "id": "J214",
-    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
-    "language": "bn",
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
     "relevant": false,
     "scam": false
    }

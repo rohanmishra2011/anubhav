@@ -54,16 +54,16 @@ We use the first 1024 of the 2048 numbers Param 2 returns for each text. That ke
 
 ![Scams](charts/scams.png)
 
-Across the 100 searches, keyword search put 164 scam postings into the top ten results. Matching by meaning alone cuts that to 46, because scam postings rarely describe real work. Anubhav's scam check then moves flagged jobs down and marks them in red, which leaves 7. Those 7 still carry the red warning, and we never hide a job without saying so.
+Across the 100 searches, keyword search put 118 scam postings into the top ten results. Matching by meaning alone cuts that to 42, because scam postings rarely describe real work. Anubhav's scam check then moves flagged jobs down and marks them in red, which leaves 7. Those 7 still carry the red warning, and we never hide a job without saying so.
 
-We also measured the checks themselves on all 222 job postings. The numbers are cross-validated, so no job was scored by a threshold that was fitted on it.
+We also measured the checks themselves on all 226 job postings. The numbers are cross-validated, so no job was scored by a threshold that was fitted on it.
 
 | Check | Precision | Recall | What it means |
 |---|---|---|---|
 | Scam warning | 1.00 | 0.90 | Caught 18 of 20 scams with 0 false alarms |
 | Age-bias warning | 0.92 | 1.00 | Caught all 12 age-biased postings with 1 false alarm |
-| Light work | 0.82 | 0.91 | |
-| Work from home | 0.84 | 0.69 | |
+| Light work | 0.81 | 0.96 | |
+| Work from home | 0.82 | 0.76 | |
 
 ## Where it went wrong
 
@@ -78,7 +78,7 @@ Anubhav missed 3 of the 100 questions. For each one, here is the job we expected
 
 ## Limits of this test
 
-The jobs and the questions are made up. No open dataset of jobs for Indian seniors exists, and real profiles would raise privacy problems. We wrote the questions ourselves with help from AI tools, so they are cleaner than what real users would type. These questions are probably also easier than the 50 we used while building Anubhav, which were written to be hard and scored 81%. The fair summary is that Anubhav finds a right job in the top five between 81% and 96% of the time, depending on how hard the question is.
+The jobs and the questions are made up. No open dataset of jobs for Indian seniors exists, and real profiles would raise privacy problems. We wrote the questions ourselves with help from AI tools, so they are cleaner than what real users would type. These questions are probably also easier than the 50 we used while building Anubhav, which were written to be hard and scored 80%. The fair summary is that Anubhav finds a right job in the top five between 80% and 96% of the time, depending on how hard the question is.
 
 Each question has only one to three expected jobs. If Anubhav puts a different but reasonable job first, that still counts against it here, so these numbers are if anything a little low.
 

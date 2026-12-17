@@ -4231,5 +4231,83 @@
   "language": "bn",
   "contact_type": "email",
   "posted_by_type": "company"
+ },
+ {
+  "id": "J223",
+  "title": "Hindi language expert for AI training data (freelance)",
+  "employer": "BharatGen",
+  "description": "BharatGen builds AI models for Indian languages and needs experienced Hindi teachers, writers and editors to check the Hindi text those models learn from. You will read Hindi sentences and short passages, correct grammar and spelling, and judge whether a translation from English reads naturally. Work from home on a laptop, at your own pace. This is a sample posting written for the Anubhav demo.",
+  "requirements": [
+   "Excellent command of Hindi grammar, spelling and usage",
+   "Review and correct Hindi sentences and short passages",
+   "Rate English to Hindi translations for accuracy and tone",
+   "A degree or teaching experience in Hindi is preferred",
+   "Basic comfort with a laptop and a web browser"
+  ],
+  "city": "Remote",
+  "state": "—",
+  "pay_text": "₹600 per hour",
+  "hours_text": "Flexible, 10 to 20 hours a week",
+  "language": "en",
+  "contact_type": "email",
+  "posted_by_type": "company"
+ },
+ {
+  "id": "J224",
+  "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+  "employer": "BharatGen",
+  "description": "BharatGen is collecting high quality translations to teach AI models South Indian languages. Retired teachers, translators and journalists who write well in Tamil, Telugu or Kannada can translate short English passages and review other people's translations. All work is done from home. This is a sample posting written for the Anubhav demo.",
+  "requirements": [
+   "Fluent reading and writing in Tamil, Telugu or Kannada",
+   "Translate short English passages into your language",
+   "Review translations and mark errors in meaning or grammar",
+   "Experience in teaching, translation or journalism is welcome",
+   "Use a laptop with an internet connection"
+  ],
+  "city": "Remote",
+  "state": "—",
+  "pay_text": "₹1.5 per word translated, ₹400 per hour of review",
+  "hours_text": "Choose your own hours",
+  "language": "en",
+  "contact_type": "email",
+  "posted_by_type": "company"
+ },
+ {
+  "id": "J225",
+  "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+  "employer": "BharatGen",
+  "description": "भारतजेन भारतीय भाषाओं के लिए AI मॉडल बनाता है। हमें अलग-अलग उम्र और इलाक़ों के लोगों की आवाज़ चाहिए, ताकि मॉडल बुज़ुर्गों की बोली भी ठीक से समझ सके। आपको आईआईटी बॉम्बे, पवई के शांत स्टूडियो में बैठकर दिए गए वाक्य और छोटी कहानियाँ अपनी भाषा में पढ़कर रिकॉर्ड करनी हैं। यह Anubhav डेमो के लिए लिखी गई एक नमूना पोस्टिंग है।",
+  "requirements": [
+   "हिंदी, मराठी या किसी भी भारतीय भाषा में साफ़ पढ़ना",
+   "दिए गए वाक्य आराम से और स्पष्ट बोलकर रिकॉर्ड करना",
+   "एक सत्र में लगभग तीन घंटे बैठकर काम",
+   "कोई तकनीकी जानकारी ज़रूरी नहीं, हमारी टीम मदद करेगी"
+  ],
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "pay_text": "₹2,000 प्रति सत्र",
+  "hours_text": "हफ़्ते में एक या दो सत्र, सुबह 10 से 1 बजे",
+  "language": "hi",
+  "contact_type": "phone",
+  "posted_by_type": "company"
+ },
+ {
+  "id": "J226",
+  "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+  "employer": "BharatGen",
+  "description": "भारतजेन मराठीसह भारतीय भाषांसाठी AI मॉडेल तयार करते. मराठीचे निवृत्त शिक्षक, लेखक किंवा संपादक यांनी घरबसल्या मराठी वाक्ये, भाषांतरे आणि शब्दांचे अर्थ तपासावेत, चुका दुरुस्त कराव्यात आणि वाक्य नैसर्गिक वाटते का ते सांगावे. ही Anubhav डेमोसाठी लिहिलेली नमुना जाहिरात आहे.",
+  "requirements": [
+   "शुद्ध मराठी लेखन आणि व्याकरणाचे चांगले ज्ञान",
+   "इंग्रजीतून मराठीत केलेली भाषांतरे तपासणे",
+   "शब्दांचे अर्थ आणि उदाहरणे तपासून दुरुस्त करणे",
+   "लॅपटॉप किंवा संगणक वापरता येणे"
+  ],
+  "city": "Remote",
+  "state": "—",
+  "pay_text": "₹500 प्रति तास",
+  "hours_text": "आठवड्याला 8 ते 15 तास, वेळ तुमच्या सोयीने",
+  "language": "mr",
+  "contact_type": "email",
+  "posted_by_type": "company"
  }
 ]

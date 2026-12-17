@@ -10,7 +10,7 @@ The postings were written to reflect real role types listed on the Government of
 
 | File | Contents |
 |---|---|
-| `jobs.json` | 222 postings (en 100, hi 45, kn 22, ta 15, mr 13, bn 11, te 6, ml 5, gu 5). Includes 20 deliberate scams, 12 age-biased and 15 physically heavy postings. No labels; the app never sees gold labels. |
+| `jobs.json` | 226 postings (en 102, hi 46, kn 22, ta 15, mr 14, bn 11, te 6, ml 5, gu 5). Includes 20 deliberate scams, 12 age-biased and 15 physically heavy postings. No labels; the app never sees gold labels. |
 | `parts/` | The same postings as written, with gold labels (`gold`), split by language. `src/scripts/merge_data.py` builds `jobs.json` and `evaluation/job_labels.json` from these. |
 | `profiles.json` | 40 senior profiles in 9 languages (first-person stories plus preferences), used for reverse search, example stories and the hubness prior. |
 | `prototypes.json` | Example sentences (positive and negative) in English, Hindi and Kannada for 6 senior-friendly tags, scams and age bias. These are classifier "prompts" for zero-shot comparison, not training data. |

@@ -77,7 +77,7 @@ flowchart LR
 flowchart TD
   S["The person's story"] -->|"Param 2, with a search instruction"| Q["A vector for the story"]
   S -->|"split into sentences, Param 2"| SV["A vector for each sentence"]
-  J["222 job postings, embedded in advance"] --> M
+  J["226 job postings, embedded in advance"] --> M
   Q --> M["Compare with every job"]
   M --> H["Lower the score of jobs that<br/>match everyone a little"]
   H --> P["Add their preferences<br/>part-time, sitting, city"]
@@ -127,16 +127,16 @@ The design choices each earn their place. Without the fix for jobs that match ev
 
 ![What each part of the design adds](evaluation/charts/design_choices.png)
 
-Scams matter as much as matches for this audience. Over the 100 searches, keyword search showed 164 scam postings in the top ten results. Anubhav showed 7, and each of those carried a red warning.
+Scams matter as much as matches for this audience. Over the 100 searches, keyword search showed 118 scam postings in the top ten results. Anubhav showed 7, and each of those carried a red warning.
 
 ![Scam postings in the top ten](evaluation/charts/scams.png)
 
-| Check, on all 222 jobs (cross-validated) | Precision | Recall |
+| Check, on all 226 jobs (cross-validated) | Precision | Recall |
 |---|---|---|
 | Scam warning | 1.00 | 0.90 |
 | Age-bias warning | 0.92 | 1.00 |
-| Light work | 0.82 | 0.91 |
-| Work from home | 0.84 | 0.69 |
+| Light work | 0.81 | 0.96 |
+| Work from home | 0.82 | 0.76 |
 
 **Languages tested:** English, Hindi, Marathi, Kannada, Tamil, Telugu, Malayalam, Bengali, Gujarati, Punjabi, Odia, Urdu and Assamese. Jobs are posted in the first nine. We make no claims about other languages because we did not test them.
 
@@ -166,10 +166,10 @@ The model is `bharatgenai/Param2-Embedding-1.4B`. We call it through the event A
 | 2 | Every search | `embed_queries` | `Retrieve the job requirement that this experience satisfies.` | The story split into sentences (up to 12) | 1 batched call |
 | 3 | Employer screen, each analysis | `embed_queries` | `Given a job posting, retrieve profiles of senior citizens who could do this job.` | The posting | 1 text |
 | 4 | Employer screen, each analysis | `embed_docs` | none (document) | The posting and its sentences, for tags, scam and age bias | 1 or 2 batched calls |
-| 5 | Start-up (cached) | `embed_docs` | none | Each job: title, employer, description, requirements, hours, pay | 222 texts |
-| 6 | Start-up (cached) | `embed_docs` | none | Each requirement line, for the reasons | 903 texts |
-| 7 | Start-up (cached) | `embed_docs` | none | Each sentence of each job, for the sentence-level checks | 2,050 texts |
-| 8 | Start-up (cached) | `embed_queries` | `Classify this job posting.` | Each job (one of the compared check variants) | 222 texts |
+| 5 | Start-up (cached) | `embed_docs` | none | Each job: title, employer, description, requirements, hours, pay | 226 texts |
+| 6 | Start-up (cached) | `embed_docs` | none | Each requirement line, for the reasons | 921 texts |
+| 7 | Start-up (cached) | `embed_docs` | none | Each sentence of each job, for the sentence-level checks | 2,095 texts |
+| 8 | Start-up (cached) | `embed_queries` | `Classify this job posting.` | Each job (one of the compared check variants) | 226 texts |
 | 9 | Start-up (cached) | `embed_docs` | none | Example sentences for 8 tags and checks ([`src/data/prototypes.json`](src/data/prototypes.json)) | 126 texts |
 | 10 | Start-up (cached) | `embed_docs` | none | 40 sample senior profiles, for the employer view | 40 texts |
 | 11 | Start-up (cached) | `embed_queries` | instruction #1 | The same 40 profiles, to find jobs that match everyone a little | 40 texts |
@@ -232,23 +232,23 @@ python evaluation/tuning/run_tuning.py --tune  # re-fit the check thresholds on 
 No open dataset of jobs for Indian seniors exists, and real profiles of seniors would raise privacy concerns, so **all jobs, profiles and test questions are made up**. They are modelled on the real kinds of roles listed on the SACRED and NCS portals. See [`src/data/README.md`](src/data/README.md).
 
 ```mermaid
-pie showData title Languages of the 222 job postings
-  "English" : 100
-  "Hindi" : 45
+pie showData title Languages of the 226 job postings
+  "English" : 102
+  "Hindi" : 46
   "Kannada" : 22
   "Tamil" : 15
-  "Marathi" : 13
+  "Marathi" : 14
   "Bengali" : 11
   "Telugu" : 6
   "Malayalam" : 5
   "Gujarati" : 5
 ```
 
-The jobs include 20 scams, 12 age-biased postings and 15 physically heavy jobs on purpose, so the checks have something to catch. There are also 40 sample senior profiles in 9 languages. The correct labels for every job are in [`evaluation/job_labels.json`](evaluation/job_labels.json), and the app never reads them.
+The jobs include 20 scams, 12 age-biased postings and 15 physically heavy jobs on purpose, so the checks have something to catch. Four of them are sample BharatGen postings for language experts, translators and voice contributors, added as a nod to the hosts and clearly marked as samples. There are also 40 sample senior profiles in 9 languages. The correct labels for every job are in [`evaluation/job_labels.json`](evaluation/job_labels.json), and the app never reads them.
 
 ## Limitations and what's next
 
-The data is made up and we wrote the labels ourselves, with help from AI tools, so real users will be messier. We used a separate set of 50 questions (in `evaluation/tuning/`) to choose settings while building. The 100 test questions were never used for any decision. The tuning questions were harder and scored 81%, so the fair range is 81% to 96%.
+The data is made up and we wrote the labels ourselves, with help from AI tools, so real users will be messier. We used a separate set of 50 questions (in `evaluation/tuning/`) to choose settings while building. The 100 test questions were never used for any decision. The tuning questions were harder and scored 80%, so the fair range is 80% to 96%.
 
 Two tags, part-time and no smartphone needed, are not reliable yet. The scam and age-bias checks are.
 

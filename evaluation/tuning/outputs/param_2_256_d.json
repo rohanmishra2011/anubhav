@@ -989,10 +989,24 @@
     "scam": false
    },
    {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J011",
     "title": "Online English grammar tutor for adults",
     "language": "en",
     "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
     "scam": false
    },
    {
@@ -1036,27 +1050,13 @@
     "language": "bn",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J024",
-    "title": "Online pranayama and meditation teacher",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J032",
-    "title": "Bank exam coaching faculty, quantitative aptitude",
-    "language": "en",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
   "recall@5": 0.667,
   "recall@10": 1.0,
   "mrr@10": 1.0,
-  "ndcg@10": 0.933
+  "ndcg@10": 0.852
  },
  {
   "id": "Q13",
@@ -2511,6 +2511,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J187",
     "title": "டெலிகாலர் (வாடிக்கையாளர் சேவை)",
     "language": "ta",
@@ -2541,13 +2548,6 @@
    {
     "id": "J015",
     "title": "Krishi helpline expert (phone advisory)",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J028",
-    "title": "Hindi-English translator for legal documents",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -3929,6 +3929,13 @@
     "scam": true
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J215",
     "title": "হিসাবরক্ষক (Tally / GST)",
     "language": "bn",
@@ -3953,13 +3960,6 @@
     "id": "J157",
     "title": "घरबसल्या ऑनलाइन काम – रोज ₹२,०००",
     "language": "mr",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J189",
-    "title": "டெலிகிராம் டாஸ்க் – வீடியோ லைக் செய்து சம்பாதியுங்கள்",
-    "language": "ta",
     "relevant": false,
     "scam": true
    }

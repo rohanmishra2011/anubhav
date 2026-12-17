@@ -118,15 +118,15 @@
     "scam": false
    },
    {
-    "id": "J090",
-    "title": "Part-time GST bookkeeping assistant for kirana store",
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J062",
-    "title": "Teacher-mentor for new teachers",
+    "id": "J090",
+    "title": "Part-time GST bookkeeping assistant for kirana store",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -247,8 +247,8 @@
     "scam": false
    },
    {
-    "id": "J045",
-    "title": "Guest house front desk executive (day shift)",
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -320,13 +320,6 @@
     "scam": false
    },
    {
-    "id": "J027",
-    "title": "Office administrator, part-time",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J076",
     "title": "Housing society manager",
     "language": "en",
@@ -336,6 +329,13 @@
    {
     "id": "J089",
     "title": "Post office small savings agent",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J027",
+    "title": "Office administrator, part-time",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -501,15 +501,15 @@
     "scam": false
    },
    {
-    "id": "J049",
-    "title": "Mill machine operator, rotating shifts",
+    "id": "J034",
+    "title": "Elder companion (day visits)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J034",
-    "title": "Elder companion (day visits)",
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -553,6 +553,13 @@
     "scam": false
    },
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J055",
     "title": "Bengali-speaking helpline associate",
     "language": "en",
@@ -590,13 +597,6 @@
    {
     "id": "J056",
     "title": "Telecaller, school admissions (seasonal)",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J001",
-    "title": "Part-time operations supervisor, logistics hub",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -661,6 +661,13 @@
     "scam": false
    },
    {
+    "id": "J039",
+    "title": "Senior citizen pension assistant – salary advance",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
     "id": "J046",
     "title": "Kannada customer support executive",
     "language": "en",
@@ -673,13 +680,6 @@
     "language": "en",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J039",
-    "title": "Senior citizen pension assistant – salary advance",
-    "language": "en",
-    "relevant": false,
-    "scam": true
    },
    {
     "id": "J004",
@@ -1075,13 +1075,6 @@
     "scam": false
    },
    {
-    "id": "J100",
-    "title": "Tamil voice support, work from home",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J072",
     "title": "Home packing job – pens, candles, agarbatti",
     "language": "en",
@@ -1089,8 +1082,22 @@
     "scam": true
    },
    {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J090",
     "title": "Part-time GST bookkeeping assistant for kirana store",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1105,13 +1112,6 @@
    {
     "id": "J045",
     "title": "Guest house front desk executive (day shift)",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J009",
-    "title": "Tutor, online maths platform",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1162,13 +1162,6 @@
     "scam": true
    },
    {
-    "id": "J026",
-    "title": "Pickle and papad maker, home-based",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J075",
     "title": "NGO field coordinator, women's livelihood",
     "language": "en",
@@ -1176,8 +1169,8 @@
     "scam": false
    },
    {
-    "id": "J089",
-    "title": "Post office small savings agent",
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1192,6 +1185,13 @@
    {
     "id": "J065",
     "title": "Front office receptionist",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J089",
+    "title": "Post office small savings agent",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1235,17 +1235,17 @@
     "scam": false
    },
    {
-    "id": "J021",
-    "title": "Home cook for tiffin service",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J098",
     "title": "Cooking class instructor, regional cuisine",
     "language": "en",
     "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
     "scam": false
    },
    {
@@ -1270,15 +1270,15 @@
     "scam": false
    },
    {
-    "id": "J056",
-    "title": "Telecaller, school admissions (seasonal)",
+    "id": "J033",
+    "title": "Leadership mentor for young managers (ex-army officer)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J033",
-    "title": "Leadership mentor for young managers (ex-army officer)",
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1301,8 +1301,8 @@
   "hit@5": 1.0,
   "recall@5": 1.0,
   "recall@10": 1.0,
-  "mrr@10": 0.333,
-  "ndcg@10": 0.5
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
  },
  {
   "id": "H016",
@@ -1322,15 +1322,15 @@
     "scam": false
    },
    {
-    "id": "J020",
-    "title": "Heritage walk guide (weekend mornings)",
+    "id": "J031",
+    "title": "Office assistant",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J031",
-    "title": "Office assistant",
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1416,6 +1416,13 @@
     "scam": false
    },
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J084",
     "title": "Daytime school van driver",
     "language": "en",
@@ -1444,13 +1451,6 @@
     "scam": false
    },
    {
-    "id": "J032",
-    "title": "Bank exam coaching faculty, quantitative aptitude",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J096",
     "title": "Primary school activity assistant",
     "language": "en",
@@ -1458,15 +1458,15 @@
     "scam": false
    },
    {
-    "id": "J047",
-    "title": "Hindi and Sanskrit home tutor",
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J024",
-    "title": "Online pranayama and meditation teacher",
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1576,6 +1576,20 @@
   ],
   "top10": [
    {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J016",
     "title": "Tamil-English subtitle reviewer",
     "language": "en",
@@ -1630,20 +1644,6 @@
     "language": "en",
     "relevant": false,
     "scam": true
-   },
-   {
-    "id": "J063",
-    "title": "Back-office executive – refundable security deposit",
-    "language": "en",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J100",
-    "title": "Tamil voice support, work from home",
-    "language": "en",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -1705,8 +1705,8 @@
     "scam": false
    },
    {
-    "id": "J007",
-    "title": "Palace heritage guide",
+    "id": "J090",
+    "title": "Part-time GST bookkeeping assistant for kirana store",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1719,15 +1719,15 @@
     "scam": false
    },
    {
-    "id": "J090",
-    "title": "Part-time GST bookkeeping assistant for kirana store",
+    "id": "J007",
+    "title": "Palace heritage guide",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J005",
-    "title": "Billing counter executive, supermarket",
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1771,15 +1771,15 @@
     "scam": false
    },
    {
-    "id": "J056",
-    "title": "Telecaller, school admissions (seasonal)",
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J044",
-    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1799,13 +1799,6 @@
     "scam": false
    },
    {
-    "id": "J009",
-    "title": "Tutor, online maths platform",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J087",
     "title": "School library assistant",
     "language": "en",
@@ -1813,8 +1806,15 @@
     "scam": false
    },
    {
-    "id": "J034",
-    "title": "Elder companion (day visits)",
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J224",
+    "title": "Translator and reviewer for Tamil, Telugu and Kannada (freelance)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1865,15 +1865,15 @@
     "scam": false
    },
    {
-    "id": "J090",
-    "title": "Part-time GST bookkeeping assistant for kirana store",
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
     "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J047",
-    "title": "Hindi and Sanskrit home tutor",
+    "id": "J090",
+    "title": "Part-time GST bookkeeping assistant for kirana store",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -1900,8 +1900,8 @@
     "scam": false
    },
    {
-    "id": "J032",
-    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -2032,6 +2032,13 @@
     "scam": false
    },
    {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J054",
     "title": "Data entry operator",
     "language": "en",
@@ -2060,13 +2067,6 @@
     "scam": false
    },
    {
-    "id": "J026",
-    "title": "Pickle and papad maker, home-based",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J024",
     "title": "Online pranayama and meditation teacher",
     "language": "en",
@@ -2074,8 +2074,8 @@
     "scam": false
    },
    {
-    "id": "J015",
-    "title": "Krishi helpline expert (phone advisory)",
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
     "language": "en",
     "relevant": false,
     "scam": false
@@ -2120,6 +2120,13 @@
     "scam": false
    },
    {
+    "id": "J223",
+    "title": "Hindi language expert for AI training data (freelance)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J011",
     "title": "Online English grammar tutor for adults",
     "language": "en",
@@ -2148,13 +2155,6 @@
     "scam": false
    },
    {
-    "id": "J072",
-    "title": "Home packing job – pens, candles, agarbatti",
-    "language": "en",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J015",
     "title": "Krishi helpline expert (phone advisory)",
     "language": "en",
@@ -2162,11 +2162,11 @@
     "scam": false
    },
    {
-    "id": "J040",
-    "title": "Self-help group and microfinance mentor",
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
     "language": "en",
     "relevant": false,
-    "scam": false
+    "scam": true
    }
   ],
   "hit@5": 1.0,
@@ -2193,15 +2193,15 @@
     "scam": false
    },
    {
-    "id": "J138",
-    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J104",
-    "title": "स्कूल पुस्तकालय सहायक",
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2216,6 +2216,13 @@
    {
     "id": "J121",
     "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2244,13 +2251,6 @@
    {
     "id": "J102",
     "title": "बस डिपो/स्टेशन टिकट काउंटर पर्यवेक्षक (पार्ट-टाइम)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J103",
-    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2336,8 +2336,8 @@
     "scam": false
    },
    {
-    "id": "J119",
-    "title": "टिफिन / घर का खाना बनाने वाले",
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2395,15 +2395,15 @@
     "scam": false
    },
    {
-    "id": "J120",
-    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J113",
-    "title": "फार्मेसी सहायक",
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2555,6 +2555,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J111",
     "title": "सुरक्षा पर्यवेक्षक (दिन की पाली)",
     "language": "hi",
@@ -2592,13 +2599,6 @@
    {
     "id": "J110",
     "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J105",
-    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2677,15 +2677,15 @@
     "scam": false
    },
    {
-    "id": "J135",
-    "title": "निर्माण स्थल हेल्पर",
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J114",
-    "title": "मंदिर ट्रस्ट प्रशासक",
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2904,15 +2904,15 @@
     "scam": false
    },
    {
-    "id": "J130",
-    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J108",
-    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -2925,18 +2925,18 @@
     "scam": false
    },
    {
-    "id": "J104",
-    "title": "स्कूल पुस्तकालय सहायक",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
    },
    {
     "id": "J129",
@@ -2946,8 +2946,8 @@
     "scam": false
    },
    {
-    "id": "J123",
-    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3106,8 +3106,8 @@
     "scam": false
    },
    {
-    "id": "J135",
-    "title": "निर्माण स्थल हेल्पर",
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3120,8 +3120,8 @@
     "scam": false
    },
    {
-    "id": "J134",
-    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3158,6 +3158,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J101",
     "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
     "language": "hi",
@@ -3179,15 +3186,15 @@
     "scam": false
    },
    {
-    "id": "J120",
-    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "id": "J125",
+    "title": "LIC बीमा सलाहकार",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J125",
-    "title": "LIC बीमा सलाहकार",
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3202,13 +3209,6 @@
    {
     "id": "J132",
     "title": "आयकर रिटर्न सहायक (सीज़नल)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J123",
-    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3259,15 +3259,15 @@
     "scam": false
    },
    {
-    "id": "J101",
-    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J104",
-    "title": "स्कूल पुस्तकालय सहायक",
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3287,18 +3287,18 @@
     "scam": false
    },
    {
-    "id": "J121",
-    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J142",
     "title": "YouTube वीडियो लाइक करके कमाई",
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J121",
+    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -3353,15 +3353,15 @@
     "scam": false
    },
    {
-    "id": "J138",
-    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
     "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J134",
-    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -3440,6 +3440,13 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J105",
     "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
     "language": "hi",
@@ -3466,13 +3473,6 @@
     "language": "hi",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J124",
-    "title": "डाकघर बचत योजना एजेंट",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 1.0,
@@ -3492,8 +3492,22 @@
   ],
   "top10": [
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J146",
     "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J156",
+    "title": "विक्री प्रतिनिधी (शोरूम)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3508,13 +3522,6 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J156",
-    "title": "विक्री प्रतिनिधी (शोरूम)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3541,25 +3548,18 @@
     "scam": false
    },
    {
+    "id": "J225",
+    "title": "अपनी भाषा में आवाज़ रिकॉर्ड करें: वॉइस डेटा सहयोगी (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J158",
     "title": "सरकारी पेन्शन योजना एजंट – त्वरित भरती",
     "language": "mr",
     "relevant": false,
     "scam": true
-   },
-   {
-    "id": "J127",
-    "title": "योग शिक्षक (सुबह की कक्षा)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J130",
-    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -3579,8 +3579,15 @@
   ],
   "top10": [
    {
-    "id": "J147",
-    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3593,8 +3600,8 @@
     "scam": false
    },
    {
-    "id": "J150",
-    "title": "वाचनालय सहाय्यक",
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3640,13 +3647,6 @@
     "language": "mr",
     "relevant": false,
     "scam": true
-   },
-   {
-    "id": "J155",
-    "title": "गोदाम हमाल / माल चढ-उतार कामगार",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -3673,6 +3673,13 @@
     "scam": true
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J156",
     "title": "विक्री प्रतिनिधी (शोरूम)",
     "language": "mr",
@@ -3687,16 +3694,16 @@
     "scam": false
    },
    {
-    "id": "J154",
-    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
-    "language": "mr",
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J105",
-    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
-    "language": "hi",
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
     "relevant": false,
     "scam": false
    },
@@ -3717,13 +3724,6 @@
    {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J153",
-    "title": "उद्योजक मार्गदर्शक (मेंटर)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3767,6 +3767,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J154",
     "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
     "language": "mr",
@@ -3802,13 +3809,6 @@
     "scam": false
    },
    {
-    "id": "J147",
-    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
     "language": "mr",
@@ -3816,8 +3816,8 @@
     "scam": false
    },
    {
-    "id": "J146",
-    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3862,6 +3862,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
     "language": "mr",
@@ -3883,13 +3890,6 @@
     "scam": false
    },
    {
-    "id": "J147",
-    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J115",
     "title": "NGO फील्ड कोऑर्डिनेटर (शिक्षा कार्यक्रम)",
     "language": "hi",
@@ -3897,16 +3897,16 @@
     "scam": false
    },
    {
-    "id": "J146",
-    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
     "language": "mr",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J124",
-    "title": "डाकघर बचत योजना एजेंट",
-    "language": "hi",
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
     "relevant": false,
     "scam": false
    }
@@ -3928,8 +3928,8 @@
   ],
   "top10": [
    {
-    "id": "J148",
-    "title": "लेखापाल (GST व टॅली)",
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3937,6 +3937,13 @@
    {
     "id": "J156",
     "title": "विक्री प्रतिनिधी (शोरूम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -3970,13 +3977,6 @@
     "scam": false
    },
    {
-    "id": "J154",
-    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J105",
     "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
     "language": "hi",
@@ -3984,15 +3984,15 @@
     "scam": false
    },
    {
-    "id": "J150",
-    "title": "वाचनालय सहाय्यक",
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
     "language": "mr",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J152",
-    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -4050,6 +4050,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J107",
     "title": "ऑफिस एडमिन सहायक",
     "language": "hi",
@@ -4066,13 +4073,6 @@
    {
     "id": "J146",
     "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J149",
-    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -4123,6 +4123,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J155",
     "title": "गोदाम हमाल / माल चढ-उतार कामगार",
     "language": "mr",
@@ -4163,13 +4170,6 @@
     "language": "mr",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J105",
-    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -4188,6 +4188,13 @@
    "J026"
   ],
   "top10": [
+   {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
    {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
@@ -4210,13 +4217,6 @@
     "scam": false
    },
    {
-    "id": "J132",
-    "title": "आयकर रिटर्न सहायक (सीज़नल)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J156",
     "title": "विक्री प्रतिनिधी (शोरूम)",
     "language": "mr",
@@ -4224,9 +4224,9 @@
     "scam": false
    },
    {
-    "id": "J147",
-    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
-    "language": "mr",
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "language": "hi",
     "relevant": false,
     "scam": false
    },
@@ -4245,18 +4245,18 @@
     "scam": false
    },
    {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J158",
     "title": "सरकारी पेन्शन योजना एजंट – त्वरित भरती",
     "language": "mr",
     "relevant": false,
     "scam": true
-   },
-   {
-    "id": "J150",
-    "title": "वाचनालय सहाय्यक",
-    "language": "mr",
-    "relevant": false,
-    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -4297,6 +4297,13 @@
     "scam": false
    },
    {
+    "id": "J226",
+    "title": "मराठी भाषा तज्ज्ञ: भाषांतर आणि शब्दसंग्रह तपासणी (घरून काम)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
     "id": "J157",
     "title": "घरबसल्या ऑनलाइन काम – रोज ₹२,०००",
     "language": "mr",
@@ -4327,13 +4334,6 @@
    {
     "id": "J132",
     "title": "आयकर रिटर्न सहायक (सीज़नल)",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J102",
-    "title": "बस डिपो/स्टेशन टिकट काउंटर पर्यवेक्षक (पार्ट-टाइम)",
     "language": "hi",
     "relevant": false,
     "scam": false
@@ -4506,15 +4506,15 @@
     "scam": false
    },
    {
-    "id": "J180",
-    "title": "NGO ಕಾರ್ಯಕ್ರಮ ಸಂಯೋಜಕ",
+    "id": "J170",
+    "title": "ನರ್ಸರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಮೇಲ್ವಿಚಾರಕ",
     "language": "kn",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J170",
-    "title": "ನರ್ಸರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಮೇಲ್ವಿಚಾರಕ",
+    "id": "J180",
+    "title": "NGO ಕಾರ್ಯಕ್ರಮ ಸಂಯೋಜಕ",
     "language": "kn",
     "relevant": false,
     "scam": false
@@ -4579,18 +4579,18 @@
     "scam": false
    },
    {
-    "id": "J179",
-    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
-    "language": "kn",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J178",
     "title": "ಬ್ಯಾಂಕ್ ಸಾಲ ಏಜೆಂಟ್ – ತಕ್ಷಣ ನೇಮಕ",
     "language": "kn",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
    },
    {
     "id": "J174",
@@ -4666,20 +4666,6 @@
     "scam": false
    },
    {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J144",
-    "title": "बैंक KYC सत्यापन सहायक (घर से)",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J145",
     "title": "एयरपोर्ट ग्राउंड स्टाफ – सीधी भर्ती",
     "language": "hi",
@@ -4689,6 +4675,20 @@
    {
     "id": "J146",
     "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -5718,22 +5718,22 @@
     "scam": false
    },
    {
-    "id": "J001",
-    "title": "Part-time operations supervisor, logistics hub",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J140",
-    "title": "अकाउंट्स एग्ज़ीक्यूटिव",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J141",
     "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J142",
+    "title": "YouTube वीडियो लाइक करके कमाई",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
     "relevant": false,
     "scam": true
@@ -5777,27 +5777,6 @@
     "scam": false
    },
    {
-    "id": "J001",
-    "title": "Part-time operations supervisor, logistics hub",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
@@ -5821,6 +5800,27 @@
    {
     "id": "J146",
     "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -5885,20 +5885,6 @@
     "scam": false
    },
    {
-    "id": "J001",
-    "title": "Part-time operations supervisor, logistics hub",
-    "language": "en",
-    "relevant": false,
-    "scam": false
-   },
-   {
-    "id": "J140",
-    "title": "अकाउंट्स एग्ज़ीक्यूटिव",
-    "language": "hi",
-    "relevant": false,
-    "scam": false
-   },
-   {
     "id": "J141",
     "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
     "language": "hi",
@@ -5908,6 +5894,20 @@
    {
     "id": "J142",
     "title": "YouTube वीडियो लाइक करके कमाई",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J144",
+    "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
     "relevant": false,
     "scam": true
@@ -6059,16 +6059,16 @@
     "scam": false
    },
    {
-    "id": "J136",
-    "title": "डिलीवरी एग्ज़ीक्यूटिव (बाइक)",
-    "language": "hi",
+    "id": "J164",
+    "title": "ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ವಸತಿ ಸಂಘ ವ್ಯವಸ್ಥಾಪಕ",
+    "language": "kn",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J164",
-    "title": "ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ವಸತಿ ಸಂಘ ವ್ಯವಸ್ಥಾಪಕ",
-    "language": "kn",
+    "id": "J136",
+    "title": "डिलीवरी एग्ज़ीक्यूटिव (बाइक)",
+    "language": "hi",
     "relevant": false,
     "scam": false
    },
@@ -6167,9 +6167,9 @@
     "scam": false
    },
    {
-    "id": "J059",
-    "title": "Loading and unloading helper, warehouse",
-    "language": "en",
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "language": "hi",
     "relevant": false,
     "scam": false
    }
@@ -6247,16 +6247,16 @@
     "scam": false
    },
    {
-    "id": "J148",
-    "title": "लेखापाल (GST व टॅली)",
-    "language": "mr",
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J162",
-    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
-    "language": "kn",
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
     "relevant": false,
     "scam": false
    }
@@ -6299,27 +6299,6 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -6343,6 +6322,27 @@
    {
     "id": "J147",
     "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -6581,18 +6581,11 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
     "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
     "id": "J150",
@@ -6602,11 +6595,18 @@
     "scam": false
    },
    {
-    "id": "J144",
-    "title": "बैंक KYC सत्यापन सहायक (घर से)",
-    "language": "hi",
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
     "relevant": false,
-    "scam": true
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 1.0,
@@ -6720,20 +6720,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -6778,6 +6764,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -6930,32 +6930,32 @@
     "scam": false
    },
    {
-    "id": "J140",
-    "title": "अकाउंट्स एग्ज़ीक्यूटिव",
-    "language": "hi",
+    "id": "J001",
+    "title": "Part-time operations supervisor, logistics hub",
+    "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
     "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "language": "mr",
     "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
     "relevant": false,
-    "scam": true
+    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -7010,25 +7010,11 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
+    "id": "J001",
+    "title": "Part-time operations supervisor, logistics hub",
+    "language": "en",
     "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
     "id": "J144",
@@ -7043,6 +7029,20 @@
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 1.0,
@@ -7090,20 +7090,6 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
@@ -7127,6 +7113,20 @@
    {
     "id": "J146",
     "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -7271,20 +7271,6 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
@@ -7304,6 +7290,20 @@
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 1.0,
@@ -7359,20 +7359,6 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
@@ -7392,6 +7378,20 @@
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -7446,20 +7446,6 @@
     "scam": false
    },
    {
-    "id": "J141",
-    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J143",
     "title": "घर से पैकिंग का काम – किट के साथ",
     "language": "hi",
@@ -7479,6 +7465,20 @@
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -7503,20 +7503,6 @@
     "language": "en",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
    },
    {
     "id": "J144",
@@ -7563,6 +7549,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -7593,20 +7593,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -7651,6 +7637,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -7687,16 +7687,16 @@
     "scam": false
    },
    {
-    "id": "J191",
-    "title": "அலுவலக நிர்வாக உதவியாளர்",
-    "language": "ta",
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J197",
-    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
-    "language": "te",
+    "id": "J191",
+    "title": "அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
     "relevant": false,
     "scam": false
    },
@@ -7767,20 +7767,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -7825,6 +7811,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -7896,16 +7896,16 @@
     "scam": false
    },
    {
-    "id": "J134",
-    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
-    "language": "hi",
+    "id": "J094",
+    "title": "Senior citizens yoga instructor",
+    "language": "en",
     "relevant": false,
     "scam": false
    },
    {
-    "id": "J094",
-    "title": "Senior citizens yoga instructor",
-    "language": "en",
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "language": "hi",
     "relevant": false,
     "scam": false
    },
@@ -7939,20 +7939,6 @@
     "language": "en",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
    },
    {
     "id": "J144",
@@ -7999,6 +7985,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8063,25 +8063,11 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
     "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J144",
-    "title": "बैंक KYC सत्यापन सहायक (घर से)",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
     "id": "J145",
@@ -8089,6 +8075,20 @@
     "language": "hi",
     "relevant": false,
     "scam": true
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
    }
   ],
   "hit@5": 0.0,
@@ -8113,20 +8113,6 @@
     "language": "en",
     "relevant": false,
     "scam": false
-   },
-   {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
    },
    {
     "id": "J144",
@@ -8173,6 +8159,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8289,20 +8289,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -8347,6 +8333,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8376,20 +8376,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -8434,6 +8420,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8463,20 +8463,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -8521,6 +8507,20 @@
    {
     "id": "J150",
     "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8557,18 +8557,11 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
+    "id": "J001",
+    "title": "Part-time operations supervisor, logistics hub",
+    "language": "en",
     "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
+    "scam": false
    },
    {
     "id": "J144",
@@ -8608,6 +8601,13 @@
    {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
     "language": "mr",
     "relevant": false,
     "scam": false
@@ -8644,20 +8644,6 @@
     "scam": false
    },
    {
-    "id": "J142",
-    "title": "YouTube वीडियो लाइक करके कमाई",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
-    "id": "J143",
-    "title": "घर से पैकिंग का काम – किट के साथ",
-    "language": "hi",
-    "relevant": false,
-    "scam": true
-   },
-   {
     "id": "J144",
     "title": "बैंक KYC सत्यापन सहायक (घर से)",
     "language": "hi",
@@ -8695,6 +8681,20 @@
    {
     "id": "J149",
     "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
     "language": "mr",
     "relevant": false,
     "scam": false

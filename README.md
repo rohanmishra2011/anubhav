@@ -16,6 +16,10 @@ Built for the BharatGen and IIT Bombay Techfest **Embeddathon 2026**.
 
 India has about **14.9 crore people aged 60 or over**, and that number is expected to reach 22.7 crore by 2036 ([UNFPA India Ageing Report 2023](https://india.unfpa.org/en/publications/india-ageing-report-2023)). Many of them want or need to keep working a few hours a day. They have decades of experience, but the job market is built in a way that hides them.
 
+**Retirement can be lonely.** When the job ends, the daily routine, the colleagues and the feeling of being useful often end with it. Children move to other cities, and many seniors start to feel cut off from the community they spent their working lives serving. A few hours of work a week gives them a reason to step out, people to talk to and proof that what they know still matters. That is what the name Anubhav, "experience", stands for.
+
+Three things stand in their way.
+
 **Job portals are English first and match keywords.** A retired station master might write *"मैंने 30 साल स्टेशन पर स्टाफ और टिकट का हिसाब संभाला"* ("for 30 years I managed the staff and the ticket accounts at the station"). An English posting for a *"Part-time operations supervisor"* is exactly the job for him, but the two texts share no words, so a keyword search never connects them.
 
 **Job postings are written for 25 year olds.** "Freshers only" and "age below 30" are common, and an older applicant only finds out after applying.

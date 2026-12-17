@@ -22,7 +22,7 @@ Three things stand in their way.
 
 **Job portals are English first and match keywords.** A retired station master might write *"मैंने 30 साल स्टेशन पर स्टाफ और टिकट का हिसाब संभाला"* ("for 30 years I managed the staff and the ticket accounts at the station"). An English posting for a *"Part-time operations supervisor"* is exactly the job for him, but the two texts share no words, so a keyword search never connects them.
 
-**Job postings are written for 25 year olds.** "Freshers only" and "age below 30" are common, and an older applicant only finds out after applying.
+**Some employers quietly prefer younger people.** An older applicant often only finds this out after applying, which is discouraging and wastes their time.
 
 **Seniors are easy targets for job scams.** "Pay ₹1,500 registration and earn ₹40,000 a month from home", Telegram "like videos" tasks and "buy our packing kit" schemes all aim at people who are new to finding work online.
 
@@ -44,7 +44,7 @@ The government's [SACRED portal](https://sacred.dosje.gov.in/) (Ministry of Soci
 
 <img src="extra/screenshots/phone_scam.png" align="right" width="270" alt="The red warning section listing a Telegram review job as a likely scam">
 
-**It flags age bias.** Postings that ask for "below 30" or "young and energetic freshers" are moved down and carry a note saying the employer asked for younger applicants.
+**It flags age bias.** If a posting sets an age limit or asks only for young applicants, it is moved down and carries a note saying so, before anyone applies.
 
 **Employers get help too.** As an employer types a posting, Anubhav shows the tags it detects, points out age-biased wording with a neutral alternative, and lists the five sample seniors who fit best. A signed-in employer can publish the job, and it appears in seniors' searches right away.
 
@@ -121,7 +121,7 @@ flowchart LR
 | Keyword rules alone | 17 of 20 | 0 |
 | Both together (what Anubhav uses) | **18 of 20** | **0** |
 
-The same idea, comparing with example sentences, also detects age-biased wording ("freshers only", "below 30") and the senior-friendly tags such as mostly sitting or work from home.
+The same idea, comparing with example sentences, also detects age-biased wording and the senior-friendly tags such as mostly sitting or work from home.
 
 ### How a request travels
 

@@ -121,7 +121,7 @@ flowchart LR
 | Keyword rules alone | 17 of 20 | 0 |
 | Both together (what Anubhav uses) | **18 of 20** | **0** |
 
-The same method, with different example sentences, detects age-biased wording ("freshers only", "below 30") and the senior-friendly tags such as mostly sitting or work from home.
+The same idea, comparing with example sentences, also detects age-biased wording ("freshers only", "below 30") and the senior-friendly tags such as mostly sitting or work from home.
 
 ### How a request travels
 

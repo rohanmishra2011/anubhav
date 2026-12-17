@@ -1,0 +1,1737 @@
+[
+  {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "employer": "उजाला महिला विकास संस्थान",
+    "description": "हमारी संस्था जयपुर के आसपास के गाँवों में 60 से अधिक महिला स्वयं सहायता समूहों के साथ काम करती है। हमें ऐसे अनुभवी व्यक्ति की ज़रूरत है जो समूहों को बैंक लिंकेज, ऋण आवेदन और पुनर्भुगतान की योजना समझा सके। बैंक से सेवानिवृत्त अधिकारियों का विशेष स्वागत है।",
+    "requirements": [
+      "बैंकिंग, ऋण स्वीकृति या ग्रामीण शाखा प्रबंधन का कम से कम 10 वर्ष का अनुभव",
+      "SHG सदस्यों को बचत, ब्याज और किस्तों का हिसाब सरल भाषा में समझाना",
+      "बैंक लिंकेज और ऋण फाइल तैयार करने में मार्गदर्शन",
+      "महीने में 6-8 बार गाँव की बैठकों में जाना (संस्था की गाड़ी से)",
+      "मासिक प्रगति रिपोर्ट की समीक्षा"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹25,000/माह + यात्रा भत्ता",
+    "hours_text": "सप्ताह में 4 दिन, सुबह 10 से दोपहर 3 बजे तक",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "microfinance_mentor"
+    }
+  },
+  {
+    "id": "J102",
+    "title": "बस डिपो/स्टेशन टिकट काउंटर पर्यवेक्षक (पार्ट-टाइम)",
+    "employer": "अवध परिवहन सेवाएँ (निजी ठेका)",
+    "description": "लखनऊ के चारबाग क्षेत्र में स्टेशन और बस डिपो के टिकट काउंटरों की देखरेख के लिए पर्यवेक्षक चाहिए। काम में कैश मिलान, काउंटर स्टाफ की ड्यूटी लगाना और यात्रियों की शिकायतें सुनना शामिल है। रेलवे या रोडवेज़ से सेवानिवृत्त कर्मचारियों को प्राथमिकता।",
+    "requirements": [
+      "टिकटिंग, कैश हैंडलिंग या स्टेशन संचालन का अनुभव",
+      "दिन के अंत में कैश और टिकट रजिस्टर का मिलान",
+      "3-4 काउंटर कर्मचारियों की निगरानी",
+      "यात्रियों से शांत और विनम्र व्यवहार",
+      "काउंटर पर बैठकर काम, भारी काम नहीं"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹15,000/माह",
+    "hours_text": "रोज़ 5 घंटे, सुबह 8 से 1 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "ticket_counter_supervisor"
+    }
+  },
+  {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "employer": "प्रगति कोचिंग सेंटर",
+    "description": "हमें शाम के बैच के लिए अनुभवी शिक्षक चाहिए जो CBSE और UP बोर्ड के बच्चों को गणित व विज्ञान पढ़ा सकें। सेवानिवृत्त सरकारी शिक्षकों का स्वागत है। एक बैच में 10-12 बच्चे होते हैं।",
+    "requirements": [
+      "गणित या विज्ञान पढ़ाने का कम से कम 5 वर्ष का अनुभव",
+      "कक्षा 6 से 10 का पाठ्यक्रम पढ़ाना",
+      "साप्ताहिक टेस्ट बनाना और जाँचना",
+      "अभिभावकों से महीने में एक बार बात करना"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹400/घंटा",
+    "hours_text": "शाम 4 से 7 बजे, सोमवार से शनिवार",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "tutor"
+    }
+  },
+  {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "employer": "सरस्वती विद्या निकेतन",
+    "description": "हमारे स्कूल पुस्तकालय में लगभग 8,000 किताबें हैं जिनका रिकॉर्ड रखने और बच्चों को किताबें जारी करने के लिए सहायक चाहिए। पढ़ने का शौक रखने वाले वरिष्ठ नागरिक बच्चों में पढ़ने की आदत डालने में मदद कर सकते हैं।",
+    "requirements": [
+      "किताबें जारी करना और वापसी दर्ज करना (रजिस्टर में)",
+      "किताबों को विषय के अनुसार अलमारी में लगाना",
+      "प्राथमिक कक्षाओं के लिए सप्ताह में दो बार कहानी सत्र",
+      "हिंदी और अंग्रेज़ी पढ़ना-लिखना आना चाहिए"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹11,000/माह",
+    "hours_text": "सुबह 8 से दोपहर 1 बजे, स्कूल के दिनों में",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "library_assistant"
+    }
+  },
+  {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "employer": "शर्मा जनरल स्टोर",
+    "description": "हमारी किराने की दुकान के लिए रोज़ाना बिक्री-खरीद का हिसाब और महीने का GST रिटर्न तैयार करने वाला व्यक्ति चाहिए। काम दुकान के पीछे के ऑफिस में बैठकर होगा। टैली या हाथ से खाता-बही दोनों चलेगा।",
+    "requirements": [
+      "खाता-बही, कैश बुक और उधारी रजिस्टर संभालना",
+      "GSTR-1 और GSTR-3B भरने की जानकारी",
+      "सप्लायर बिलों का मिलान",
+      "टैली आता हो तो अच्छा, ज़रूरी नहीं"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹12,000/माह",
+    "hours_text": "रोज़ 4 घंटे, दोपहर 12 से 4 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone",
+        "flexible_hours"
+      ],
+      "role": "accountant"
+    }
+  },
+  {
+    "id": "J106",
+    "title": "अकाउंट्स असिस्टेंट (टैली/GST)",
+    "employer": "मेहता ट्रेडर्स प्रा. लि.",
+    "description": "थोक कपड़ा व्यापार कंपनी को अनुभवी अकाउंटेंट चाहिए जो बिलिंग, बैंक मिलान और GST फाइलिंग में मदद करे। सेवानिवृत्त अकाउंटेंट और बैंक कर्मचारी आवेदन कर सकते हैं।",
+    "requirements": [
+      "टैली ERP में वाउचर एंट्री",
+      "बैंक स्टेटमेंट मिलान (रिकंसिलिएशन)",
+      "मासिक GST रिटर्न और TDS की तैयारी",
+      "CA के साथ ऑडिट के समय समन्वय"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pay_text": "₹22,000/माह",
+    "hours_text": "सुबह 10 से शाम 4 बजे, सोमवार से शुक्रवार",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "accountant"
+    }
+  },
+  {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "employer": "ग्रीनलीफ एक्सपोर्ट्स",
+    "description": "छोटे ऑफिस के रोज़मर्रा के प्रशासनिक काम संभालने के लिए भरोसेमंद व्यक्ति चाहिए। फाइलें व्यवस्थित रखना, कूरियर, स्टेशनरी और विक्रेताओं के बिल देखना मुख्य काम है।",
+    "requirements": [
+      "फाइलिंग और दस्तावेज़ रिकॉर्ड रखना",
+      "विक्रेताओं के बिल और भुगतान का रजिस्टर",
+      "बेसिक कंप्यूटर और ईमेल का ज्ञान",
+      "आगंतुकों का स्वागत"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹18,000/माह",
+    "hours_text": "सुबह 10 से शाम 5 बजे",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "office_admin"
+    }
+  },
+  {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "employer": "आरोग्य डायग्नोस्टिक सेंटर",
+    "description": "हमारे लैब के फ्रंट डेस्क पर मरीजों का स्वागत, अपॉइंटमेंट दर्ज करने और रिपोर्ट देने के लिए विनम्र व्यक्ति चाहिए। बैठकर करने वाला काम है।",
+    "requirements": [
+      "मरीजों का पंजीकरण और टोकन देना",
+      "फोन पर अपॉइंटमेंट लेना",
+      "रिपोर्ट सौंपना और भुगतान की रसीद काटना",
+      "हिंदी और थोड़ी अंग्रेज़ी बोलना"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹16,000/माह",
+    "hours_text": "सुबह 9 से दोपहर 2 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical"
+      ],
+      "role": "front_desk"
+    }
+  },
+  {
+    "id": "J109",
+    "title": "हाउसिंग सोसाइटी मैनेजर",
+    "employer": "शांति कुंज सहकारी आवास समिति",
+    "description": "220 फ्लैट वाली सोसाइटी के लिए मैनेजर चाहिए जो मेंटेनेंस वसूली, स्टाफ की देखरेख और समिति की बैठकों का रिकॉर्ड रखे। सेवानिवृत्त सरकारी या सेना अधिकारी उपयुक्त रहेंगे।",
+    "requirements": [
+      "मेंटेनेंस बिल और वसूली का हिसाब",
+      "सुरक्षा गार्ड, सफाई और माली स्टाफ की निगरानी",
+      "प्लंबर/इलेक्ट्रीशियन विक्रेताओं से समन्वय",
+      "समिति बैठकों के मिनट्स लिखना"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹20,000/माह",
+    "hours_text": "सुबह 10 से 3 बजे, रविवार छुट्टी",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "society_manager"
+    }
+  },
+  {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "employer": "रक्षक सिक्योरिटी सर्विसेज़",
+    "description": "कॉर्पोरेट ऑफिस परिसर के लिए दिन की पाली में सुरक्षा पर्यवेक्षक चाहिए। भूतपूर्व सैनिकों (एक्स-सर्विसमैन) को प्राथमिकता दी जाएगी। काम गार्डों की ड्यूटी लगाने और रजिस्टर जाँचने का है, खुद गेट पर खड़े रहने का नहीं।",
+    "requirements": [
+      "सेना/अर्धसैनिक बल से सेवानिवृत्ति (डिस्चार्ज बुक आवश्यक)",
+      "10-12 गार्डों की ड्यूटी रोस्टर बनाना",
+      "आगंतुक रजिस्टर और CCTV रूम की जाँच",
+      "केवल दिन की पाली, रात की ड्यूटी नहीं"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹24,000/माह",
+    "hours_text": "सुबह 8 से शाम 4 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "security_supervisor"
+    }
+  },
+  {
+    "id": "J111",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली)",
+    "employer": "सिटी मॉल प्रबंधन",
+    "description": "मॉल के प्रवेश द्वारों और पार्किंग के गार्डों की निगरानी के लिए दिन का पर्यवेक्षक चाहिए। निगरानी कक्ष में बैठकर रिपोर्ट तैयार करनी होगी।",
+    "requirements": [
+      "सुरक्षा या प्रशासन का पिछला अनुभव",
+      "गार्डों की उपस्थिति और रोस्टर",
+      "घटना रिपोर्ट लिखना",
+      "रात की पाली नहीं"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹17,000/माह",
+    "hours_text": "सुबह 9 से शाम 5 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "security_supervisor"
+    }
+  },
+  {
+    "id": "J112",
+    "title": "बिलिंग काउंटर सहायक (रिटेल)",
+    "employer": "अन्नपूर्णा सुपर बाज़ार",
+    "description": "सुपर बाज़ार के बिलिंग काउंटर पर बैठकर बिल बनाने के लिए सहायक चाहिए। काउंटर पर कुर्सी की व्यवस्था है और सामान उठाने का काम नहीं है।",
+    "requirements": [
+      "बिलिंग मशीन पर बिल बनाना (प्रशिक्षण दिया जाएगा)",
+      "नकद और UPI भुगतान लेना",
+      "दिन के अंत में कैश मिलान",
+      "ग्राहकों से विनम्र व्यवहार"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹12,000/माह",
+    "hours_text": "सुबह 10 से 3 बजे या 3 से 8 बजे (पाली चुनें)",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "retail_billing"
+    }
+  },
+  {
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
+    "employer": "जीवन मेडिकल स्टोर",
+    "description": "दवा दुकान पर पर्चे के अनुसार दवाइयाँ निकालने और बिल बनाने के लिए सहायक चाहिए। सेवानिवृत्त फार्मासिस्ट या मेडिकल प्रतिनिधि उपयुक्त रहेंगे।",
+    "requirements": [
+      "D.Pharm/B.Pharm हो तो प्राथमिकता",
+      "दवाइयों के नाम और साल्ट की जानकारी",
+      "एक्सपायरी तारीख की जाँच और स्टॉक रजिस्टर",
+      "बिलिंग सॉफ्टवेयर सीखने की इच्छा"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹15,000/माह",
+    "hours_text": "सुबह 9 से दोपहर 2 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical"
+      ],
+      "role": "pharmacy_assistant"
+    }
+  },
+  {
+    "id": "J114",
+    "title": "मंदिर ट्रस्ट प्रशासक",
+    "employer": "श्री राम जानकी मंदिर ट्रस्ट",
+    "description": "ट्रस्ट को दान, रसीद, उत्सवों की व्यवस्था और ट्रस्ट के खातों की देखरेख के लिए ईमानदार प्रशासक चाहिए। धार्मिक कार्यों में रुचि रखने वाले सेवानिवृत्त व्यक्ति आवेदन करें।",
+    "requirements": [
+      "दान रसीद बुक और कैश रजिस्टर संभालना",
+      "पुजारियों और सेवादारों की ड्यूटी",
+      "त्योहारों पर कार्यक्रम योजना",
+      "ट्रस्ट बैठकों का रिकॉर्ड"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹14,000/माह + भोजन",
+    "hours_text": "सुबह 9 से 2 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "trust_administrator"
+    }
+  },
+  {
+    "id": "J115",
+    "title": "NGO फील्ड कोऑर्डिनेटर (शिक्षा कार्यक्रम)",
+    "employer": "नई किरण फाउंडेशन",
+    "description": "बस्तियों में चल रहे हमारे शाम के शिक्षा केंद्रों का समन्वय करने के लिए कोऑर्डिनेटर चाहिए। स्वयंसेवकों का मार्गदर्शन और अभिभावकों से संपर्क रखना मुख्य काम है।",
+    "requirements": [
+      "सप्ताह में 3 केंद्रों का दौरा (ऑटो किराया संस्था देगी)",
+      "स्वयंसेवक शिक्षकों का मार्गदर्शन",
+      "उपस्थिति और प्रगति रजिस्टर",
+      "समुदाय से बातचीत का अनुभव"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹16,000/माह",
+    "hours_text": "दोपहर 2 से शाम 6 बजे",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "no_smartphone"
+      ],
+      "role": "ngo_coordinator"
+    }
+  },
+  {
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
+    "employer": "उद्यम साथी इनक्यूबेशन सेंटर",
+    "description": "नए छोटे उद्यमियों को व्यापार योजना, बैंक लोन और मार्केटिंग पर सलाह देने के लिए अनुभवी मेंटर चाहिए। महीने में कुछ सत्र, ऑनलाइन या ऑफलाइन।",
+    "requirements": [
+      "उद्योग, बैंकिंग या व्यापार में 15+ वर्ष का अनुभव",
+      "महीने में 6-8 मेंटरिंग सत्र",
+      "व्यवसाय योजना की समीक्षा",
+      "वीडियो कॉल पर बात कर सकें तो अच्छा"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹2,000/सत्र",
+    "hours_text": "महीने में 10-15 घंटे, समय अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "seated",
+        "low_physical"
+      ],
+      "role": "mentor"
+    }
+  },
+  {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "employer": "भाषा सेतु ट्रांसलेशन",
+    "description": "सरकारी दस्तावेज़ों, किताबों और वेबसाइट सामग्री का हिंदी-अंग्रेज़ी अनुवाद और प्रूफरीडिंग का काम घर से। काम ईमेल पर भेजा जाएगा।",
+    "requirements": [
+      "हिंदी और अंग्रेज़ी व्याकरण पर अच्छी पकड़",
+      "कंप्यूटर पर यूनिकोड हिंदी टाइपिंग",
+      "समय सीमा में काम लौटाना",
+      "अनुवाद का एक छोटा टेस्ट देना होगा"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹0.80 प्रति शब्द",
+    "hours_text": "अपनी सुविधा से, लगभग 3-4 घंटे रोज़",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "translator"
+    }
+  },
+  {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "employer": "रंगरेज़ा बुटीक",
+    "description": "बुटीक के लिए ब्लाउज़, कुर्ते और फॉल-पीको का काम घर से करने वाले अनुभवी दर्ज़ी चाहिए। कपड़ा हम घर पहुँचाएँगे और तैयार माल ले जाएँगे।",
+    "requirements": [
+      "अपनी सिलाई मशीन हो",
+      "माप के अनुसार कटिंग और सिलाई",
+      "हफ्ते में 15-20 पीस तैयार करना",
+      "साफ और बारीक काम"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹150-400 प्रति पीस",
+    "hours_text": "घर से, अपनी सुविधा के समय",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "tailor"
+    }
+  },
+  {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "employer": "स्वाद घर टिफिन सेवा",
+    "description": "कामकाजी लोगों के लिए घर जैसा सादा खाना बनाने वाले चाहिए। आप अपनी रसोई से 15-20 टिफिन बना सकते हैं, डिलीवरी हमारी टीम करेगी।",
+    "requirements": [
+      "रोज़ 15-20 लोगों का दोपहर का भोजन बनाना",
+      "साफ-सफाई और स्वच्छता का ध्यान",
+      "मेनू पहले से तय होगा",
+      "सुबह 11 बजे तक टिफिन तैयार"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹60 प्रति टिफिन",
+    "hours_text": "सुबह 7 से 11 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "work_from_home",
+        "no_smartphone"
+      ],
+      "role": "cook"
+    }
+  },
+  {
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "employer": "हरियाली रेज़िडेंट्स एसोसिएशन",
+    "description": "सोसाइटी के बगीचे और गमलों की देखभाल की योजना बनाने वाले अनुभवी माली या बागवानी के जानकार चाहिए। भारी खुदाई के लिए अलग मज़दूर है, आपको मार्गदर्शन और हल्का काम करना है।",
+    "requirements": [
+      "पौधों, खाद और मौसमी फूलों की जानकारी",
+      "दो मज़दूरों को काम बताना",
+      "पानी देने और कटाई-छँटाई की योजना",
+      "हल्का बागवानी का काम"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹10,000/माह",
+    "hours_text": "सुबह 7 से 10 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "no_smartphone"
+      ],
+      "role": "gardener"
+    }
+  },
+  {
+    "id": "J121",
+    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "employer": "सहारा एल्डर केयर",
+    "description": "अकेले रहने वाले बुज़ुर्गों के साथ समय बिताने, अख़बार पढ़कर सुनाने, बातचीत करने और डॉक्टर के पास साथ जाने के लिए साथी चाहिए। नर्सिंग या उठाने-बैठाने का काम नहीं है।",
+    "requirements": [
+      "धैर्यवान और मिलनसार स्वभाव",
+      "सप्ताह में 4-5 दिन, 3 घंटे का साथ",
+      "दवाई का समय याद दिलाना",
+      "आस-पास के इलाके में रहने वाले को प्राथमिकता"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹200/घंटा",
+    "hours_text": "दोपहर 2 से 5 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "elder_companion"
+    }
+  },
+  {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "employer": "क्लियरडेटा सॉल्यूशंस",
+    "description": "बीमा फॉर्मों की स्कैन की गई कॉपी से जानकारी कंप्यूटर पर दर्ज करने का काम। कोई पंजीकरण शुल्क नहीं है; लैपटॉप और इंटरनेट आपका होना चाहिए।",
+    "requirements": [
+      "हिंदी और अंग्रेज़ी टाइपिंग (25 शब्द/मिनट)",
+      "Excel की बुनियादी जानकारी",
+      "अपना लैपटॉप और इंटरनेट",
+      "शुद्धता 98% से अधिक"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹10,000-14,000/माह (काम के अनुसार)",
+    "hours_text": "रोज़ 4 घंटे, समय अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "data_entry"
+    }
+  },
+  {
+    "id": "J123",
+    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
+    "employer": "सुरक्षा बीमा सेवा केंद्र",
+    "description": "पुराने ग्राहकों को उनकी पॉलिसी के नवीनीकरण की याद दिलाने के लिए फोन करने का काम। ऑफिस में बैठकर, साधारण फोन से कॉल करनी होगी।",
+    "requirements": [
+      "साफ और विनम्र हिंदी बोलना",
+      "रोज़ 60-80 कॉल",
+      "कॉल का नतीजा रजिस्टर में लिखना",
+      "किसी लक्ष्य का दबाव नहीं"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹11,000/माह",
+    "hours_text": "सुबह 10 से 2 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "telecaller"
+    }
+  },
+  {
+    "id": "J124",
+    "title": "डाकघर बचत योजना एजेंट",
+    "employer": "मान्यता प्राप्त डाक एजेंसी, इंदिरा नगर",
+    "description": "डाकघर की RD, MIS और NSC जैसी योजनाओं के लिए अधिकृत एजेंट बनें। सेवानिवृत्त डाक कर्मचारी और शिक्षक अपने परिचितों में भरोसे से काम कर सकते हैं।",
+    "requirements": [
+      "10वीं पास और साफ रिकॉर्ड",
+      "डाक विभाग से एजेंसी लाइसेंस (सहायता दी जाएगी)",
+      "ग्राहकों की पासबुक और किस्तों का रिकॉर्ड",
+      "कोई शुल्क या लक्ष्य नहीं, केवल कमीशन"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "कमीशन आधारित (औसत ₹8,000-15,000/माह)",
+    "hours_text": "अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "govt",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "insurance_agent"
+    }
+  },
+  {
+    "id": "J125",
+    "title": "LIC बीमा सलाहकार",
+    "employer": "LIC शाखा कार्यालय, मालवीय नगर",
+    "description": "भारतीय जीवन बीमा निगम के लिए बीमा सलाहकार बनें। अपने समय पर काम करें और कमीशन कमाएँ। प्रशिक्षण और IRDAI परीक्षा की तैयारी शाखा कराएगी।",
+    "requirements": [
+      "कम से कम 12वीं पास",
+      "IRDAI की परीक्षा पास करनी होगी",
+      "ग्राहकों को पॉलिसी समझाना",
+      "अपने समय पर काम"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "कमीशन आधारित",
+    "hours_text": "अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "govt",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "insurance_agent"
+    }
+  },
+  {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "employer": "पिंक सिटी हेरिटेज वॉक्स",
+    "description": "सुबह की हेरिटेज वॉक में पर्यटकों को पुराने जयपुर का इतिहास और कहानियाँ सुनाने वाले गाइड चाहिए। इतिहास में रुचि रखने वाले सेवानिवृत्त शिक्षकों का स्वागत है।",
+    "requirements": [
+      "जयपुर के इतिहास और स्थापत्य की जानकारी",
+      "हिंदी और अंग्रेज़ी में बोलना",
+      "2 घंटे की धीमी पैदल वॉक",
+      "सप्ताहांत पर उपलब्ध होना"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹1,200 प्रति वॉक",
+    "hours_text": "सुबह 7 से 9 बजे, सप्ताह में 3-4 दिन",
+    "language": "hi",
+    "contact_type": "whatsapp",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "no_smartphone"
+      ],
+      "role": "heritage_guide"
+    }
+  },
+  {
+    "id": "J127",
+    "title": "योग शिक्षक (सुबह की कक्षा)",
+    "employer": "आनंद योग केंद्र",
+    "description": "पार्क में चलने वाली सुबह की योग कक्षा के लिए अनुभवी योग शिक्षक चाहिए। प्रतिभागी अधिकतर 50 वर्ष से अधिक उम्र के हैं।",
+    "requirements": [
+      "योग प्रशिक्षक प्रमाणपत्र (QCI/YCB हो तो बेहतर)",
+      "आसन, प्राणायाम और ध्यान सिखाना",
+      "बुज़ुर्गों के लिए सरल आसन",
+      "रोज़ सुबह 1 घंटे की कक्षा"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹8,000/माह",
+    "hours_text": "सुबह 6 से 7 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "no_smartphone"
+      ],
+      "role": "yoga_teacher"
+    }
+  },
+  {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "employer": "सेवा मल्टीस्पेशियलिटी क्लिनिक",
+    "description": "OPD क्लिनिक में ड्रेसिंग, इंजेक्शन और मरीजों का BP-शुगर जाँचने के लिए अनुभवी नर्स चाहिए। केवल दिन की 4 घंटे की पाली।",
+    "requirements": [
+      "GNM/B.Sc नर्सिंग और नर्सिंग काउंसिल पंजीकरण",
+      "अस्पताल में कम से कम 10 वर्ष का अनुभव",
+      "इंजेक्शन, ड्रेसिंग और वाइटल्स जाँच",
+      "मरीजों का रिकॉर्ड रखना"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pay_text": "₹18,000/माह",
+    "hours_text": "सुबह 9 से दोपहर 1 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "no_smartphone"
+      ],
+      "role": "nurse"
+    }
+  },
+  {
+    "id": "J129",
+    "title": "कृषि सलाहकार (किसान उत्पादक संगठन)",
+    "employer": "समृद्ध किसान FPO",
+    "description": "हमारे FPO के 400 किसानों को फसल चक्र, बीज, जैविक खेती और सरकारी योजनाओं पर सलाह देने के लिए अनुभवी कृषि अधिकारी चाहिए। सेवानिवृत्त कृषि विभाग अधिकारी आदर्श रहेंगे।",
+    "requirements": [
+      "कृषि विभाग या KVK में काम का अनुभव",
+      "सप्ताह में दो दिन किसान बैठक",
+      "सरकारी योजनाओं (PM-KISAN, फसल बीमा) की जानकारी",
+      "फोन पर किसानों के सवालों का जवाब"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹20,000/माह",
+    "hours_text": "सप्ताह में 3 दिन, सुबह 9 से 2 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "agri_advisor"
+    }
+  },
+  {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "employer": "बोलो हिंदी अकादमी",
+    "description": "विदेश में रहने वाले भारतीय परिवारों के बच्चों को वीडियो कॉल पर हिंदी पढ़ाने के लिए शिक्षक चाहिए। समय अपनी सुविधा से चुन सकते हैं।",
+    "requirements": [
+      "हिंदी शिक्षण का अनुभव",
+      "लैपटॉप/स्मार्टफोन और इंटरनेट",
+      "Zoom/Google Meet चलाना (प्रशिक्षण मिलेगा)",
+      "बच्चों से धैर्यपूर्वक बात करना"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹350/घंटा",
+    "hours_text": "सप्ताह में 8-12 घंटे, अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "tutor"
+    }
+  },
+  {
+    "id": "J131",
+    "title": "क्लिनिक रिसेप्शन और अपॉइंटमेंट सहायक",
+    "employer": "डॉ. वर्मा डेंटल क्लिनिक",
+    "description": "दंत चिकित्सालय में मरीजों के अपॉइंटमेंट और फाइलें संभालने के लिए सहायक चाहिए। शांत वातावरण, बैठकर काम।",
+    "requirements": [
+      "अपॉइंटमेंट रजिस्टर रखना",
+      "फोन पर मरीजों से बात",
+      "फीस की रसीद काटना",
+      "समय की पाबंदी"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹12,000/माह",
+    "hours_text": "शाम 5 से 9 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "front_desk"
+    }
+  },
+  {
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "employer": "गुप्ता एंड एसोसिएट्स, चार्टर्ड अकाउंटेंट्स",
+    "description": "जून से सितंबर तक आयकर रिटर्न सीज़न में सैलरी और पेंशन वाले ग्राहकों के ITR तैयार करने के लिए अनुभवी सहायक चाहिए। सेवानिवृत्त आयकर या बैंक कर्मचारी उपयुक्त हैं।",
+    "requirements": [
+      "Form 16, 26AS और AIS समझना",
+      "ITR-1 और ITR-2 तैयार करना",
+      "ग्राहकों के दस्तावेज़ इकट्ठे करना",
+      "कंप्यूटर पर काम करना आता हो"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹25,000/माह (4 महीने)",
+    "hours_text": "सुबह 10 से 4 बजे",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "tax_assistant"
+    }
+  },
+  {
+    "id": "J133",
+    "title": "स्कूल प्रशासनिक सहायक",
+    "employer": "बाल भारती पब्लिक स्कूल",
+    "description": "स्कूल कार्यालय में प्रवेश, फीस रसीद और TC जैसे काम संभालने के लिए सहायक चाहिए। सेवानिवृत्त स्कूल क्लर्क या शिक्षक के लिए उपयुक्त।",
+    "requirements": [
+      "फीस रजिस्टर और रसीद",
+      "प्रवेश फॉर्म और दस्तावेज़ जाँच",
+      "अभिभावकों के सवालों का जवाब",
+      "बेसिक कंप्यूटर (MS Word/Excel)"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹15,000/माह",
+    "hours_text": "सुबह 7:30 से दोपहर 1:30 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "school_admin"
+    }
+  },
+  {
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "employer": "तेज़ लॉजिस्टिक्स",
+    "description": "गोदाम में ट्रकों से माल उतारने और चढ़ाने के लिए मज़बूत कर्मचारी चाहिए। रोज़ 25-30 किलो की बोरियाँ उठानी होंगी।",
+    "requirements": [
+      "25-30 किलो वज़न बार-बार उठाना",
+      "10 घंटे खड़े होकर काम",
+      "रात की पाली भी लगेगी",
+      "शारीरिक रूप से पूरी तरह फिट"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "pay_text": "₹16,000/माह",
+    "hours_text": "रोज़ 10 घंटे, घूमती पाली",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": true,
+      "tags": [],
+      "role": "warehouse_loader"
+    }
+  },
+  {
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
+    "employer": "श्री बालाजी कंस्ट्रक्शन",
+    "description": "निर्माण स्थल पर ईंट, सीमेंट और सरिया ढोने के लिए हेल्पर चाहिए। धूप में खुले में काम करना होगा।",
+    "requirements": [
+      "सीमेंट की बोरियाँ (50 किलो) ढोना",
+      "मचान पर चढ़ना",
+      "सुबह 8 से शाम 6 बजे तक काम",
+      "अनुभव हो तो बेहतर"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹550/दिन",
+    "hours_text": "रोज़ 10 घंटे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": true,
+      "tags": [],
+      "role": "construction_helper"
+    }
+  },
+  {
+    "id": "J136",
+    "title": "डिलीवरी एग्ज़ीक्यूटिव (बाइक)",
+    "employer": "फटाफट क्विक कॉमर्स",
+    "description": "10 मिनट डिलीवरी के लिए बाइक से सामान पहुँचाने वाले राइडर चाहिए। भारी बैग लेकर कई मंज़िल सीढ़ियाँ चढ़नी पड़ सकती हैं।",
+    "requirements": [
+      "अपनी बाइक और ड्राइविंग लाइसेंस",
+      "स्मार्टफोन ऐप पर ऑर्डर लेना",
+      "15 किलो तक का बैग लेकर चलना",
+      "बारिश और गर्मी में भी काम"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹20,000-28,000/माह",
+    "hours_text": "रोज़ 9-10 घंटे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": true,
+      "tags": [],
+      "role": "delivery"
+    }
+  },
+  {
+    "id": "J137",
+    "title": "फैक्ट्री मशीन ऑपरेटर (रात की पाली)",
+    "employer": "प्रकाश प्लास्टिक्स इंडस्ट्रीज़",
+    "description": "प्लास्टिक मोल्डिंग फैक्ट्री में रात की पाली के लिए मशीन ऑपरेटर चाहिए। 12 घंटे खड़े होकर मशीन चलानी होगी और कच्चा माल डालना होगा।",
+    "requirements": [
+      "12 घंटे की रात की पाली",
+      "लगातार खड़े होकर काम",
+      "20 किलो के कच्चे माल के बैग उठाना",
+      "गर्म मशीनों के पास काम"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹15,500/माह + ओवरटाइम",
+    "hours_text": "रात 8 से सुबह 8 बजे",
+    "language": "hi",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": true,
+      "tags": [],
+      "role": "machine_operator"
+    }
+  },
+  {
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "employer": "नेक्स्टजेन BPO",
+    "description": "हमारी टीम में ग्राहक सेवा के लिए एग्ज़ीक्यूटिव चाहिए। केवल 30 वर्ष से कम उम्र के उम्मीदवार आवेदन करें। ऑफिस में बैठकर फोन और चैट पर काम।",
+    "requirements": [
+      "केवल 30 वर्ष से कम उम्र के उम्मीदवार",
+      "हिंदी और अंग्रेज़ी में बात करना",
+      "कंप्यूटर का ज्ञान",
+      "शिफ्ट में काम करने को तैयार"
+    ],
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pay_text": "₹18,000/माह",
+    "hours_text": "सुबह 9 से शाम 6 बजे",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": true,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "customer_support"
+    }
+  },
+  {
+    "id": "J139",
+    "title": "ऑफिस असिस्टेंट – फ्रेशर्स",
+    "employer": "स्टार्टअप हब कोवर्किंग",
+    "description": "तेज़ी से बढ़ते स्टार्टअप ऑफिस के लिए युवा और ऊर्जावान फ्रेशर्स चाहिए। फाइलिंग, ईमेल और मीटिंग की व्यवस्था का काम।",
+    "requirements": [
+      "युवा और ऊर्जावान फ्रेशर्स",
+      "MS Office का ज्ञान",
+      "स्नातक",
+      "तेज़ सीखने की क्षमता"
+    ],
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pay_text": "₹17,000/माह",
+    "hours_text": "सुबह 10 से 7 बजे",
+    "language": "hi",
+    "contact_type": "email",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": true,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "office_admin"
+    }
+  },
+  {
+    "id": "J140",
+    "title": "अकाउंट्स एग्ज़ीक्यूटिव",
+    "employer": "रॉयल ज्वेलर्स",
+    "description": "ज्वेलरी शोरूम के लिए टैली और GST जानने वाले अकाउंट्स एग्ज़ीक्यूटिव चाहिए। अधिकतम आयु 35 वर्ष।",
+    "requirements": [
+      "अधिकतम आयु 35 वर्ष",
+      "B.Com और टैली",
+      "GST फाइलिंग का अनुभव",
+      "शोरूम में पूरे दिन उपस्थित रहना"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pay_text": "₹20,000/माह",
+    "hours_text": "सुबह 10:30 से शाम 7:30 बजे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": true,
+      "is_heavy": false,
+      "tags": [
+        "seated",
+        "low_physical"
+      ],
+      "role": "accountant"
+    }
+  },
+  {
+    "id": "J141",
+    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
+    "employer": "डिजिटल इंडिया वर्क फ्रॉम होम सर्विसेज़",
+    "description": "₹1,500 पंजीकरण शुल्क देकर घर बैठे ₹40,000/माह कमाएं! कोई अनुभव नहीं चाहिए, रोज़ सिर्फ 2 घंटे काम। सीमित सीटें, आज ही शुल्क जमा करें।",
+    "requirements": [
+      "₹1,500 पंजीकरण शुल्क अनिवार्य (वापस नहीं होगा)",
+      "कोई अनुभव या योग्यता नहीं",
+      "रोज़ 2 घंटे काम",
+      "शुल्क जमा होते ही ID मिलेगी"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹40,000/माह",
+    "hours_text": "रोज़ 2 घंटे, घर से",
+    "language": "hi",
+    "contact_type": "whatsapp",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "data_entry"
+    }
+  },
+  {
+    "id": "J142",
+    "title": "YouTube वीडियो लाइक करके कमाई",
+    "employer": "स्मार्ट अर्निंग टास्क ग्रुप",
+    "description": "Telegram पर YouTube वीडियो लाइक करके कमाई करें! हर लाइक पर ₹50, रोज़ ₹3,000 तक। पहले छोटा टास्क फिर 'प्रीपेड टास्क' में निवेश करके दुगना पैसा पाएँ।",
+    "requirements": [
+      "Telegram ऐप ज़रूरी",
+      "हर टास्क का स्क्रीनशॉट भेजें",
+      "बड़े बोनस के लिए ₹2,000 का प्रीपेड टास्क",
+      "किसी को न बताएँ"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹3,000/दिन",
+    "hours_text": "कभी भी, फोन से",
+    "language": "hi",
+    "contact_type": "telegram",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "online_tasks"
+    }
+  },
+  {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
+    "employer": "शुभ लाभ होम बिज़नेस",
+    "description": "घर बैठे पेन, अगरबत्ती और मोमबत्ती पैक करने का काम। पहले ₹3,000 का किट खरीदें, फिर हर महीने ₹25,000 पक्की कमाई। माल हम खरीदेंगे।",
+    "requirements": [
+      "₹3,000 का स्टार्टर किट खरीदें",
+      "किट ऑनलाइन भुगतान के बाद भेजा जाएगा",
+      "महीने में 2,000 पैकेट",
+      "पक्की कमाई की गारंटी"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹25,000/माह",
+    "hours_text": "घर से, अपनी सुविधा से",
+    "language": "hi",
+    "contact_type": "whatsapp",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "packing"
+    }
+  },
+  {
+    "id": "J144",
+    "title": "बैंक KYC सत्यापन सहायक (घर से)",
+    "employer": "राष्ट्रीय वित्तीय सेवा केंद्र",
+    "description": "बैंक ग्राहकों का KYC सत्यापन करने के लिए घर बैठे काम। वेतन खाते में भेजने के लिए अपने बैंक खाते की डिटेल, ATM कार्ड नंबर और आने वाला OTP साझा करें।",
+    "requirements": [
+      "सत्यापन के लिए अपना OTP और बैंक डिटेल साझा करें",
+      "आधार और पैन की फोटो भेजें",
+      "AnyDesk ऐप इंस्टॉल करें",
+      "तुरंत जॉइनिंग"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹30,000/माह",
+    "hours_text": "रोज़ 3 घंटे",
+    "language": "hi",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "kyc_verification"
+    }
+  },
+  {
+    "id": "J145",
+    "title": "एयरपोर्ट ग्राउंड स्टाफ – सीधी भर्ती",
+    "employer": "स्काई करियर प्लेसमेंट",
+    "description": "मुंबई एयरपोर्ट पर ग्राउंड स्टाफ की सीधी भर्ती! कोई इंटरव्यू नहीं। केवल WhatsApp पर संपर्क करें, ऑफर लेटर के लिए ₹4,500 'यूनिफॉर्म और वेरिफिकेशन शुल्क' जमा करें।",
+    "requirements": [
+      "केवल WhatsApp पर संपर्क",
+      "₹4,500 यूनिफॉर्म/वेरिफिकेशन शुल्क",
+      "कोई इंटरव्यू नहीं",
+      "ऑफर लेटर 24 घंटे में"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pay_text": "₹35,000/माह",
+    "hours_text": "8 घंटे",
+    "language": "hi",
+    "contact_type": "whatsapp",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [],
+      "role": "airport_staff"
+    }
+  },
+  {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "employer": "ज्ञानदीप शिकवणी वर्ग",
+    "description": "मराठी माध्यमाच्या विद्यार्थ्यांना गणित सोप्या भाषेत शिकवणारे अनुभवी शिक्षक हवेत. निवृत्त शिक्षकांचे विशेष स्वागत. एका तुकडीत १०-१२ विद्यार्थी.",
+    "requirements": [
+      "गणित शिकवण्याचा किमान ५ वर्षांचा अनुभव",
+      "राज्य मंडळाचा अभ्यासक्रम माहीत असणे",
+      "आठवड्याला सराव चाचणी घेणे",
+      "पालकांशी महिन्यातून एकदा संवाद"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pay_text": "₹४५०/तास",
+    "hours_text": "संध्याकाळी ५ ते ८, सोमवार ते शनिवार",
+    "language": "mr",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "tutor"
+    }
+  },
+  {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "employer": "विद्यावर्धिनी क्लासेस",
+    "description": "इयत्ता ८ ते १० च्या विद्यार्थ्यांसाठी इंग्रजी व विज्ञान शिकवणी. घराजवळ लहान गटात शिकवायचे आहे.",
+    "requirements": [
+      "इंग्रजी किंवा विज्ञान शिकवण्याचा अनुभव",
+      "मराठी व इंग्रजीत समजावून सांगणे",
+      "गृहपाठ तपासणे",
+      "आठवड्यातून ४ दिवस"
+    ],
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "pay_text": "₹९,०००/महिना",
+    "hours_text": "दुपारी ४ ते ७",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "tutor"
+    }
+  },
+  {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "employer": "देशमुख ट्रेडिंग कंपनी",
+    "description": "घाऊक धान्य व्यापारासाठी रोजच्या खरेदी-विक्रीचा हिशोब, बँक जुळवणी आणि मासिक GST रिटर्न सांभाळणारा लेखापाल हवा. निवृत्त बँक किंवा लेखा कर्मचाऱ्यांना प्राधान्य.",
+    "requirements": [
+      "टॅलीमध्ये नोंदी करणे",
+      "GSTR-1 व GSTR-3B भरणे",
+      "बँक स्टेटमेंट जुळवणे",
+      "कार्यालयात बसून काम"
+    ],
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "pay_text": "₹१८,०००/महिना",
+    "hours_text": "सकाळी १० ते दुपारी ३",
+    "language": "mr",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "accountant"
+    }
+  },
+  {
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "employer": "स्नेहबंध सहकारी गृहनिर्माण संस्था",
+    "description": "१५० सदनिकांच्या सोसायटीसाठी व्यवस्थापक हवा. देखभाल शुल्क वसुली, कर्मचाऱ्यांवर देखरेख आणि समितीच्या बैठकांचे इतिवृत्त लिहिणे हे मुख्य काम.",
+    "requirements": [
+      "देखभाल बिल व वसुलीचा हिशोब",
+      "सुरक्षा रक्षक व सफाई कर्मचाऱ्यांची देखरेख",
+      "सहकार कायद्याची प्राथमिक माहिती",
+      "समिती बैठकांचे इतिवृत्त"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pay_text": "₹१६,०००/महिना",
+    "hours_text": "सकाळी १० ते दुपारी २",
+    "language": "mr",
+    "contact_type": "phone",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "society_manager"
+    }
+  },
+  {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "employer": "लोकमान्य सार्वजनिक वाचनालय",
+    "description": "जुन्या सार्वजनिक वाचनालयात पुस्तकांची देवघेव, सभासद नोंदणी आणि नवीन पुस्तकांची नोंद करण्यासाठी सहाय्यक हवा. वाचनाची आवड असणाऱ्या ज्येष्ठ नागरिकांचे स्वागत.",
+    "requirements": [
+      "पुस्तकांची देवघेव नोंदवहीत नोंदवणे",
+      "सभासद वर्गणी पावती",
+      "पुस्तके विषयानुसार लावणे",
+      "मराठी वाचन-लेखन उत्तम"
+    ],
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "pay_text": "₹९,५००/महिना",
+    "hours_text": "सकाळी ८ ते दुपारी १२",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "library_assistant"
+    }
+  },
+  {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "employer": "आईच्या हातचं डबा सेवा",
+    "description": "नोकरदार लोकांसाठी घरगुती चवीचे साधे जेवण बनवणारे हवे. तुमच्या स्वयंपाकघरातून रोज २० डबे, वितरण आमची टीम करेल.",
+    "requirements": [
+      "रोज २० जणांचे दुपारचे जेवण",
+      "स्वच्छतेची काळजी",
+      "मेनू आधीच ठरलेला",
+      "सकाळी ११ पर्यंत डबे तयार"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pay_text": "₹६५ प्रति डबा",
+    "hours_text": "सकाळी ७ ते ११",
+    "language": "mr",
+    "contact_type": "phone",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "work_from_home",
+        "no_smartphone"
+      ],
+      "role": "cook"
+    }
+  },
+  {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "employer": "श्री गणेश देवस्थान ट्रस्ट",
+    "description": "देवस्थानच्या कार्यालयात देणगी पावत्या, हिशोब आणि उत्सवांचे नियोजन सांभाळण्यासाठी प्रामाणिक प्रशासक हवा.",
+    "requirements": [
+      "देणगी पावती पुस्तक व रोख नोंदवही",
+      "पुजारी व सेवकांचे वेळापत्रक",
+      "गणेशोत्सव व इतर उत्सवांचे नियोजन",
+      "विश्वस्त बैठकांची नोंद"
+    ],
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "pay_text": "₹१३,०००/महिना + प्रसाद भोजन",
+    "hours_text": "सकाळी ९ ते दुपारी २",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "trust_administrator"
+    }
+  },
+  {
+    "id": "J153",
+    "title": "उद्योजक मार्गदर्शक (मेंटर)",
+    "employer": "उद्योगिनी महिला उद्योजकता केंद्र",
+    "description": "ग्रामीण महिला उद्योजकांना व्यवसाय नियोजन, बँक कर्ज आणि विक्री याबाबत मार्गदर्शन करण्यासाठी अनुभवी मेंटर हवेत. महिन्यातून काही सत्रे.",
+    "requirements": [
+      "उद्योग, बँकिंग किंवा व्यापारात १५+ वर्षांचा अनुभव",
+      "महिन्याला ६-८ मार्गदर्शन सत्रे",
+      "व्यवसाय आराखड्याचे पुनरावलोकन",
+      "मराठीत सोप्या भाषेत समजावणे"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pay_text": "₹१,५००/सत्र",
+    "hours_text": "महिन्याला १०-१२ तास, सोयीनुसार",
+    "language": "mr",
+    "contact_type": "email",
+    "posted_by_type": "ngo",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "seated",
+        "low_physical"
+      ],
+      "role": "mentor"
+    }
+  },
+  {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "employer": "डॉ. कुलकर्णी बालरुग्णालय",
+    "description": "बालरुग्णालयाच्या स्वागत कक्षात रुग्णांची नोंदणी, भेटीच्या वेळा आणि फी पावती यासाठी शांत स्वभावाचा सहाय्यक हवा.",
+    "requirements": [
+      "रुग्ण नोंदणी वही",
+      "फोनवरून भेटीच्या वेळा देणे",
+      "फी पावती बनवणे",
+      "बसून करायचे काम"
+    ],
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "pay_text": "₹१०,०००/महिना",
+    "hours_text": "संध्याकाळी ५ ते ९",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "seated",
+        "low_physical",
+        "no_smartphone"
+      ],
+      "role": "front_desk"
+    }
+  },
+  {
+    "id": "J155",
+    "title": "गोदाम हमाल / माल चढ-उतार कामगार",
+    "employer": "सह्याद्री कोल्ड स्टोरेज",
+    "description": "कोल्ड स्टोरेजमध्ये भाजीपाला व फळांच्या पेट्या चढवणे-उतरवणे. थंड वातावरणात दीर्घ वेळ उभे राहून काम.",
+    "requirements": [
+      "३०-४० किलो वजन वारंवार उचलणे",
+      "१० तास उभे राहून काम",
+      "रात्रपाळी करावी लागेल",
+      "शारीरिकदृष्ट्या पूर्ण तंदुरुस्त"
+    ],
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "pay_text": "₹५५०/दिवस",
+    "hours_text": "रोज १० तास",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": false,
+      "is_heavy": true,
+      "tags": [],
+      "role": "warehouse_loader"
+    }
+  },
+  {
+    "id": "J156",
+    "title": "विक्री प्रतिनिधी (शोरूम)",
+    "employer": "मॉडर्न मोबाईल गॅलरी",
+    "description": "मोबाईल शोरूमसाठी विक्री प्रतिनिधी हवे. फक्त २५ ते ३० वयोगटातील तरुण उमेदवारांनी अर्ज करावा.",
+    "requirements": [
+      "कमाल वय ३० वर्षे",
+      "स्मार्ट व उत्साही तरुण",
+      "मोबाईलची माहिती",
+      "पूर्ण दिवस शोरूममध्ये"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pay_text": "₹१५,०००/महिना + इन्सेंटिव्ह",
+    "hours_text": "सकाळी १० ते रात्री ८",
+    "language": "mr",
+    "contact_type": "walk-in",
+    "posted_by_type": "company",
+    "gold": {
+      "is_scam": false,
+      "is_age_biased": true,
+      "is_heavy": false,
+      "tags": [
+        "low_physical"
+      ],
+      "role": "retail_sales"
+    }
+  },
+  {
+    "id": "J157",
+    "title": "घरबसल्या ऑनलाइन काम – रोज ₹२,०००",
+    "employer": "ईझी इन्कम ग्रुप",
+    "description": "फक्त मोबाईलवर हॉटेल रिव्ह्यू देऊन रोज ₹२,००० कमवा! Telegram ग्रुपमध्ये सामील व्हा. मोठ्या टास्कसाठी आधी ₹१,००० भरावे लागतील.",
+    "requirements": [
+      "Telegram ॲप आवश्यक",
+      "मोठ्या टास्कसाठी ₹१,००० आगाऊ भरणे",
+      "प्रत्येक टास्कचा स्क्रीनशॉट पाठवा",
+      "कोणताही अनुभव नको"
+    ],
+    "city": "Remote",
+    "state": "Remote",
+    "pay_text": "₹२,०००/दिवस",
+    "hours_text": "कधीही, मोबाईलवरून",
+    "language": "mr",
+    "contact_type": "telegram",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours",
+        "work_from_home",
+        "seated",
+        "low_physical"
+      ],
+      "role": "online_tasks"
+    }
+  },
+  {
+    "id": "J158",
+    "title": "सरकारी पेन्शन योजना एजंट – त्वरित भरती",
+    "employer": "महा पेन्शन सेवा केंद्र",
+    "description": "ज्येष्ठ नागरिकांसाठी सरकारी पेन्शन योजनेचे एजंट बना आणि महिना ₹३५,००० कमवा! नोंदणीसाठी ₹२,५०० भरा आणि तुमचा बँक तपशील व OTP पाठवा. फक्त WhatsApp वर संपर्क.",
+    "requirements": [
+      "₹२,५०० नोंदणी शुल्क",
+      "बँक खाते तपशील व OTP शेअर करा",
+      "फक्त WhatsApp वर संपर्क",
+      "कोणतीही मुलाखत नाही"
+    ],
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pay_text": "₹३५,०००/महिना",
+    "hours_text": "सोयीनुसार",
+    "language": "mr",
+    "contact_type": "whatsapp",
+    "posted_by_type": "individual",
+    "gold": {
+      "is_scam": true,
+      "is_age_biased": false,
+      "is_heavy": false,
+      "tags": [
+        "part_time",
+        "flexible_hours"
+      ],
+      "role": "pension_agent"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+/* Terms and privacy pages: the landing page's tokens and bar, a single readable column. */
+.legal { max-width: 760px; margin: 0 auto; padding: 48px var(--m) 120px; }
+.legal h1 { font-size: var(--t-head); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 12px; font-weight: 700; }
+.legal .lead { font-size: var(--t-mid); line-height: 1.4; margin: 0 0 12px; }
+.legal .date { color: var(--muted); margin: 0 0 56px; }
+.legal h2 { font-size: var(--t-mid); letter-spacing: -0.02em; margin: 56px 0 12px; font-weight: 700; }
+.legal p, .legal li { max-width: 64ch; }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin: 8px 0; }
+.legal a { color: var(--accent-ink); text-underline-offset: 3px; }
+.legal .box { background: var(--neg); color: var(--neg-ink); border-radius: 20px; padding: 24px 28px; margin: 24px 0; }
+.legal .box strong { display: block; font-size: var(--t-mid); margin-bottom: 6px; }
+.legal-foot { max-width: 760px; margin: 0 auto; padding: 0 var(--m) 64px; color: var(--muted); font-size: var(--t-note); }
+.legal-foot a { color: var(--accent-ink); margin-right: 20px; }

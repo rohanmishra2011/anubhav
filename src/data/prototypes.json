@@ -1,0 +1,184 @@
+{
+  "part_time": {
+    "label_en": "Part-time",
+    "pos": [
+      "Part-time job, only 4 hours a day",
+      "Work 3 days a week, morning shift only",
+      "Half-day job from 9 am to 1 pm",
+      "Weekend-only position, Saturday and Sunday",
+      "रोज़ाना सिर्फ़ 3-4 घंटे का काम",
+      "हफ्ते में तीन दिन पार्ट-टाइम नौकरी",
+      "ದಿನಕ್ಕೆ ಕೇವಲ 4 ಗಂಟೆಗಳ ಅರೆಕಾಲಿಕ ಕೆಲಸ",
+      "ವಾರಕ್ಕೆ ಮೂರು ದಿನ ಮಾತ್ರ ಕೆಲಸ",
+      "Part-time role, 20 hours per week"
+    ],
+    "neg": [
+      "Full-time job, 9 hours a day, 6 days a week",
+      "Rotational shifts including night shifts, 48 hours a week",
+      "Overtime required during peak season",
+      "पूरे समय की नौकरी, सुबह 9 से शाम 7 बजे तक",
+      "ಪೂರ್ಣಾವಧಿ ಕೆಲಸ, ವಾರಕ್ಕೆ ಆರು ದಿನ",
+      "12-hour shifts, all days of the week"
+    ]
+  },
+  "flexible_hours": {
+    "label_en": "Flexible hours",
+    "pos": [
+      "Flexible working hours, choose your own schedule",
+      "Work whenever you are free, no fixed timing",
+      "Choose your shifts according to your convenience",
+      "Timings can be adjusted as per your needs",
+      "अपनी सुविधा के अनुसार समय चुनें",
+      "काम का कोई तय समय नहीं, जब चाहें तब करें",
+      "ನಿಮಗೆ ಅನುಕೂಲವಾದ ಸಮಯದಲ್ಲಿ ಕೆಲಸ ಮಾಡಿ",
+      "ಸಮಯದ ನಿರ್ಬಂಧವಿಲ್ಲ, ಹೊಂದಿಕೊಳ್ಳುವ ಸಮಯ",
+      "Flexible days, take leave when needed"
+    ],
+    "neg": [
+      "Strict reporting time of 8 am sharp",
+      "Fixed shift timings, no changes allowed",
+      "Late arrival will lead to salary deduction",
+      "सुबह 8 बजे समय पर पहुँचना अनिवार्य",
+      "ನಿಗದಿತ ಸಮಯಕ್ಕೆ ಹಾಜರಾಗುವುದು ಕಡ್ಡಾಯ",
+      "Must be available on call 24x7"
+    ]
+  },
+  "work_from_home": {
+    "label_en": "Work from home",
+    "pos": [
+      "Work from home, no need to travel to office",
+      "Fully remote role, work from anywhere",
+      "Phone-based work you can do from your house",
+      "Home-based tailoring orders, materials delivered to you",
+      "घर बैठे काम करें, ऑफिस आने की ज़रूरत नहीं",
+      "घर से फ़ोन पर ग्राहकों से बात करनी है",
+      "ಮನೆಯಿಂದಲೇ ಕೆಲಸ ಮಾಡಬಹುದು",
+      "ಕಚೇರಿಗೆ ಬರುವ ಅಗತ್ಯವಿಲ್ಲ, ಮನೆಯಿಂದ ಕೆಲಸ",
+      "Online tutoring from your home"
+    ],
+    "neg": [
+      "Must report to our office daily",
+      "On-site job at the factory",
+      "Field work, travel across the city every day",
+      "रोज़ ऑफिस आना ज़रूरी है",
+      "ಪ್ರತಿದಿನ ಕಚೇರಿಗೆ ಬರಬೇಕು",
+      "Job at our warehouse, no remote option"
+    ]
+  },
+  "seated": {
+    "label_en": "Mostly seated",
+    "pos": [
+      "Desk job, you will be sitting most of the day",
+      "Seated work at the reception counter",
+      "Office work on a chair, data entry and registers",
+      "Billing counter job, sitting arrangement provided",
+      "बैठकर करने वाला काम, कुर्सी-मेज़ उपलब्ध",
+      "दफ़्तर में बैठकर हिसाब-किताब का काम",
+      "ಕುಳಿತುಕೊಂಡು ಮಾಡುವ ಕಚೇರಿ ಕೆಲಸ",
+      "ಕೌಂಟರ್‌ನಲ್ಲಿ ಕುಳಿತು ಬಿಲ್ ಮಾಡುವ ಕೆಲಸ",
+      "Sitting job in an air-conditioned office"
+    ],
+    "neg": [
+      "Standing for long hours",
+      "Heavy lifting required",
+      "Walking door to door all day",
+      "पूरे दिन खड़े रहकर काम करना होगा",
+      "ದಿನವಿಡೀ ನಿಂತು ಕೆಲಸ ಮಾಡಬೇಕು",
+      "Constant movement on the shop floor",
+      "Climbing stairs and ladders frequently"
+    ]
+  },
+  "low_physical": {
+    "label_en": "Light physical work",
+    "pos": [
+      "Light work, no heavy lifting involved",
+      "Not physically demanding, suitable for all ages",
+      "Easy job, mainly talking to customers",
+      "Supervisory role, no manual labour",
+      "हल्का काम, भारी सामान नहीं उठाना",
+      "शारीरिक मेहनत कम, आरामदायक काम",
+      "ಭಾರ ಎತ್ತುವ ಕೆಲಸವಿಲ್ಲ, ಹಗುರವಾದ ಕೆಲಸ",
+      "ದೈಹಿಕ ಶ್ರಮ ಕಡಿಮೆ ಇರುವ ಕೆಲಸ",
+      "Gentle work suitable for people with knee problems"
+    ],
+    "neg": [
+      "Loading and unloading of 50 kg sacks",
+      "Physically demanding construction site work",
+      "Must be physically fit and able to run",
+      "भारी सामान उठाना और ढोना होगा",
+      "ಭಾರವಾದ ಚೀಲಗಳನ್ನು ಎತ್ತಬೇಕು",
+      "Climbing poles and working at heights",
+      "Delivery job, cycling 40 km daily"
+    ]
+  },
+  "no_smartphone": {
+    "label_en": "No smartphone needed",
+    "pos": [
+      "No smartphone or computer needed",
+      "Work is done on paper registers",
+      "Simple keypad phone is enough",
+      "No technical knowledge required, training on the job",
+      "स्मार्टफोन या कंप्यूटर की ज़रूरत नहीं",
+      "सारा काम रजिस्टर में हाथ से लिखना है",
+      "ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್ ಬೇಕಾಗಿಲ್ಲ",
+      "ಕಾಗದದ ಪುಸ್ತಕದಲ್ಲಿ ಲೆಕ್ಕ ಬರೆಯುವ ಕೆಲಸ",
+      "Handwritten accounts, no software used"
+    ],
+    "neg": [
+      "Must use our mobile app daily",
+      "Smartphone with internet compulsory",
+      "Computer skills and MS Office mandatory",
+      "स्मार्टफोन और इंटरनेट होना अनिवार्य",
+      "ಆಂಡ್ರಾಯ್ಡ್ ಫೋನ್ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಕಡ್ಡಾಯ",
+      "Attendance marked through selfie on app",
+      "Must be comfortable with online video calls and email"
+    ]
+  },
+  "scam": {
+    "label_en": "Possible scam",
+    "pos": [
+      "Pay ₹1,500 registration fee to confirm your job",
+      "Earn ₹50,000 per month from home doing nothing",
+      "Buy our starter kit for ₹3,000 to begin packing work",
+      "Share your OTP and bank details to receive salary advance",
+      "Earn daily by liking YouTube videos, join our Telegram group",
+      "Guaranteed income, refundable security deposit required",
+      "Contact only on WhatsApp, no interview needed",
+      "नौकरी पक्की करने के लिए ₹2,000 रजिस्ट्रेशन फीस जमा करें",
+      "घर बैठे रोज़ ₹5,000 कमाएँ, बिना किसी मेहनत के",
+      "ಕೆಲಸ ಖಚಿತಪಡಿಸಲು ₹1,000 ನೋಂದಣಿ ಶುಲ್ಕ ಪಾವತಿಸಿ"
+    ],
+    "neg": [
+      "Salary paid monthly by bank transfer, no fees charged",
+      "Interview at our office, bring your documents",
+      "Registered company, offer letter given after interview",
+      "We never ask for any payment from candidates",
+      "वेतन हर महीने बैंक खाते में, कोई शुल्क नहीं",
+      "ಕಚೇರಿಯಲ್ಲಿ ಸಂದರ್ಶನ, ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ",
+      "PF and ESI benefits as per government rules"
+    ]
+  },
+  "age_biased": {
+    "label_en": "Age restriction",
+    "pos": [
+      "Candidates below 30 years only",
+      "Young and energetic freshers wanted",
+      "Maximum age 35 years",
+      "Age limit 18 to 28 years",
+      "उम्र 25 से 30 वर्ष के बीच",
+      "केवल युवा उम्मीदवार आवेदन करें",
+      "ವಯಸ್ಸು 30 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಬೇಕು",
+      "ಯುವ ಅಭ್ಯರ್ಥಿಗಳು ಮಾತ್ರ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "Recent graduates preferred, under 25"
+    ],
+    "neg": [
+      "Experienced and retired candidates welcome",
+      "No age limit",
+      "Senior citizens encouraged to apply",
+      "सेवानिवृत्त और अनुभवी लोग आवेदन करें",
+      "कोई उम्र सीमा नहीं",
+      "ನಿವೃತ್ತರು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಸ್ವಾಗತ",
+      "Ex-servicemen and retired staff preferred"
+    ]
+  }
+}

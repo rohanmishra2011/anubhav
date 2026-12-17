@@ -1,0 +1,34 @@
+{
+ "part_time": {
+  "method": "unit_pos_minus_job_neg",
+  "threshold": 0.02
+ },
+ "flexible_hours": {
+  "method": "unit_pos_minus_job_neg",
+  "threshold": 0.153
+ },
+ "work_from_home": {
+  "method": "unit_pos_minus_unit_neg",
+  "threshold": 0.131
+ },
+ "seated": {
+  "method": "job_doc",
+  "threshold": 0.009
+ },
+ "low_physical": {
+  "method": "job_doc",
+  "threshold": -0.022
+ },
+ "no_smartphone": {
+  "method": "job_doc",
+  "threshold": -0.038
+ },
+ "scam": {
+  "method": "unit_pos",
+  "threshold": 0.804
+ },
+ "age_biased": {
+  "method": "unit_pos",
+  "threshold": 0.824
+ }
+}

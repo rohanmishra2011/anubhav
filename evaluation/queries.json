@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "H001",
+  "batch_id": "A01",
+  "language": "en",
+  "text": "I was a government medical officer in Kolkata for 31 years, seeing fifty or sixty patients every morning in the outpatient department. I have retired but still have my registration, and I would gladly sit with poor patients a few evenings a week.",
+  "relevant_job_ids": [
+   "J077"
+  ],
+  "note": "Retired MBBS doctor in Kolkata; evening charitable OPD for retired doctors"
+ },
+ {
+  "id": "H002",
+  "batch_id": "A02",
+  "language": "en",
+  "text": "I spent 34 years with Northern Railway, the last twelve as station master of a big goods yard, so I know how wagons are indented and how the divisional office works. I live in Delhi and can give three days a week to a company that sends cargo by train.",
+  "relevant_job_ids": [
+   "J043"
+  ],
+  "note": "Retired station master in Delhi; rail freight advisor role in Delhi wants exactly this"
+ },
+ {
+  "id": "H003",
+  "batch_id": "A03",
+  "language": "en",
+  "text": "I looked after the boilers and electrical systems at the Bhilai steel plant for 30 years and made sure nobody got hurt on my watch. Now I live with my son in Hyderabad and could visit factories a few days a month to check how they work safely.",
+  "relevant_job_ids": [
+   "J002"
+  ],
+  "note": "Ex-PSU plant engineer in Hyderabad; part-time plant safety consultant, Hyderabad"
+ },
+ {
+  "id": "H004",
+  "batch_id": "A04",
+  "language": "en",
+  "text": "For 28 years I worked in the sub-registrar's office in Bengaluru, registering land and flat sales and checking that the papers were genuine. I want a weekday office job where that experience is still useful.",
+  "relevant_job_ids": [
+   "J014"
+  ],
+  "note": "Registration department background; property document verification, Bengaluru"
+ },
+ {
+  "id": "H005",
+  "batch_id": "A05",
+  "language": "en",
+  "text": "I retired as a Major after 22 years in the Army, commanding men in Kashmir and the Northeast. I would like to talk to young corporate people about discipline, planning and taking hard decisions, a few sessions a month in Bengaluru.",
+  "relevant_job_ids": [
+   "J033"
+  ],
+  "note": "Retired commissioned officer; leadership workshop mentor, Bengaluru"
+ },
+ {
+  "id": "H006",
+  "batch_id": "A06",
+  "language": "en",
+  "text": "I retired as a head constable from Karnataka police after 30 years, mostly in Mangaluru city. I want a day-time job where I can manage a team of guards and keep the registers, no night duty please.",
+  "relevant_job_ids": [
+   "J165"
+  ],
+  "note": "Retired police in Mangaluru; Kannada post for day security supervisor in Mangaluru asking for ex-army or retired police"
+ },
+ {
+  "id": "H007",
+  "batch_id": "A07",
+  "language": "en",
+  "text": "I grew ragi and paddy on our family land near Mandya all my life, and people in the village still come to me about seeds and fertiliser. My knees are bad now so I cannot go out to the fields, but I can talk on the phone in Kannada from home.",
+  "relevant_job_ids": [
+   "J015"
+  ],
+  "note": "Farming background, Kannada, needs home-based phone work; Krishi helpline can be done from home"
+ },
+ {
+  "id": "H008",
+  "batch_id": "A08",
+  "language": "en",
+  "text": "I was a branch officer in State Bank for 30 years, and on weekends I used to help colleagues' children prepare for the clerk and officer recruitment tests, especially the maths part. I live in Lucknow and would enjoy teaching that properly on weekends.",
+  "relevant_job_ids": [
+   "J032"
+  ],
+  "note": "Retired bank officer in Lucknow; weekend IBPS/SBI quant coaching faculty, Lucknow"
+ },
+ {
+  "id": "H009",
+  "batch_id": "A09",
+  "language": "en",
+  "text": "I worked in the income tax office for 30 years, and every July my neighbours in Noida bring me their salary and pension papers to sort out their returns. I would like to do that for a few months a year and be paid for it.",
+  "relevant_job_ids": [
+   "J132"
+  ],
+  "note": "Retired income tax staff in Noida; seasonal ITR assistant posted in Hindi, Noida"
+ },
+ {
+  "id": "H010",
+  "batch_id": "A10",
+  "language": "en",
+  "text": "I have done fine white thread work on kurtas and dupattas since I was a girl in Lucknow, and the ladies of my mohalla still give me their pieces. I want to keep doing it at home; I only have a simple phone, not a smartphone.",
+  "relevant_job_ids": [
+   "J092"
+  ],
+  "note": "Chikankari skill, home-based, no smartphone; J092 says no smartphone needed, Lucknow"
+ },
+ {
+  "id": "H011",
+  "batch_id": "A11",
+  "language": "en",
+  "text": "My mango avakaya and gongura preparations are famous in our whole family; every summer I make big jars for relatives in Hyderabad. I would like to earn a little by making them in my own kitchen.",
+  "relevant_job_ids": [
+   "J026"
+  ],
+  "note": "Homemaker pickle maker in Hyderabad; home-based pickle/papad maker, Hyderabad"
+ },
+ {
+  "id": "H012",
+  "batch_id": "A12",
+  "language": "en",
+  "text": "I taught history at a school near Chandni Chowk for 30 years and I can tell you a story about every haveli and gali in Old Delhi. On weekend mornings I would love to walk slowly with small groups of visitors and share them.",
+  "relevant_job_ids": [
+   "J020"
+  ],
+  "note": "History teacher in Delhi; Old Delhi weekend heritage walk guide"
+ },
+ {
+  "id": "H013",
+  "batch_id": "A13",
+  "language": "en",
+  "text": "For 25 years I visited doctors for a pharma company, so I know medicine names, salts and substitutes by heart. I live in Noida and want a sitting job in a chemist shop in the morning.",
+  "relevant_job_ids": [
+   "J113"
+  ],
+  "note": "Ex-medical representative in Noida; Hindi pharmacy assistant post in Noida explicitly welcomes medical reps"
+ },
+ {
+  "id": "H014",
+  "batch_id": "A14",
+  "language": "en",
+  "text": "I have stitched blouses and churidars for the women of our street in Coimbatore for 35 years on my own machine. My eyes are still good, and I want regular orders that I can sew at home.",
+  "relevant_job_ids": [
+   "J186"
+  ],
+  "note": "Home tailor in Coimbatore; Tamil post for home-based blouse/churidar tailoring, Coimbatore"
+ },
+ {
+  "id": "H015",
+  "batch_id": "A15",
+  "language": "en",
+  "text": "I have cooked for a joint family of fourteen in Kolkata for forty years, everything from shukto to kosha mangsho, and my daughters-in-law say I explain recipes better than any book. I would like to show young people how to cook our food on weekends.",
+  "relevant_job_ids": [
+   "J098"
+  ],
+  "note": "Bengali home cook in Kolkata; weekend Bengali cooking class instructor"
+ },
+ {
+  "id": "H016",
+  "batch_id": "A16",
+  "language": "en",
+  "text": "I ran the establishment and administration section of a PSU office in Delhi for 26 years, handling files, minutes of meetings, staff tour bookings and supplier bills. I can use email and Excel and want a regular weekday office job in Delhi.",
+  "relevant_job_ids": [
+   "J086"
+  ],
+  "note": "PSU administration in Delhi; NGO head office coordinator values govt/PSU admin, Delhi"
+ },
+ {
+  "id": "H017",
+  "batch_id": "A17",
+  "language": "en",
+  "text": "I taught mathematics and science in a government high school in Mysuru for 30 years, preparing children for the SSLC exam in both Kannada and English medium. I would like to take evening classes for small groups.",
+  "relevant_job_ids": [
+   "J163"
+  ],
+  "note": "Retired SSLC teacher in Mysuru; Kannada post for evening maths/science tutor in Mysuru"
+ },
+ {
+  "id": "H018",
+  "batch_id": "A18",
+  "language": "en",
+  "text": "I worked 30 years in the children's ward of a government hospital, giving injections and keeping the immunisation cards of babies; I am a GNM and still registered. I live in Noida and want morning work only.",
+  "relevant_job_ids": [
+   "J071"
+  ],
+  "note": "Retired paediatric nurse in Noida; morning paediatric vaccination clinic, Noida"
+ },
+ {
+  "id": "H019",
+  "batch_id": "A19",
+  "language": "en",
+  "text": "I was a translator in the Kerala government secretariat for 28 years, turning orders and circulars from English into Malayalam and back. I can type Malayalam on the computer and want to do this work from home.",
+  "relevant_job_ids": [
+   "J203"
+  ],
+  "note": "Malayalam-English govt translator, home-based; Malayalam post for remote translator"
+ },
+ {
+  "id": "H020",
+  "batch_id": "A20",
+  "language": "en",
+  "text": "I kept the seva receipts and daily cash of a temple in Udupi for 20 years and speak Kannada and Tulu. We have now moved to Mangaluru and I want a similar morning job.",
+  "relevant_job_ids": [
+   "J166"
+  ],
+  "note": "Temple office clerk, Tulu speaker, Mangaluru; Kannada temple clerk post in Mangaluru requires Kannada and Tulu"
+ },
+ {
+  "id": "H021",
+  "batch_id": "A21",
+  "language": "en",
+  "text": "I was a bank branch manager in villages around Mysuru for many years. It hurts me to see women lose their savings to phone frauds, so I want to teach self-help group women in simple Kannada about saving, loans and staying safe.",
+  "relevant_job_ids": [
+   "J160"
+  ],
+  "note": "Retired banker in Mysuru; Kannada financial literacy trainer for SHG women incl. digital fraud"
+ },
+ {
+  "id": "H022",
+  "batch_id": "A22",
+  "language": "en",
+  "text": "I checked cloth for defects at a silk mill in Mysuru for 30 years, so I have a sharp eye for faults. My knees are gone and I cannot stand for long, so I need a job where I can sit.",
+  "relevant_job_ids": [
+   "J038"
+  ],
+  "note": "Inspection eye, needs seated work in Mysuru; seated packet quality checker, no lifting"
+ },
+ {
+  "id": "H023",
+  "batch_id": "A23",
+  "language": "en",
+  "text": "I was a sub-editor at a Marathi daily in Pune for 32 years, correcting copy with a red pen every night. I never learnt computers or smartphones, but my Marathi is still perfect.",
+  "relevant_job_ids": [
+   "J060"
+  ],
+  "note": "Retired Marathi journalist, no computer; Pune Marathi proofreader welcomes journalists and says no computer needed"
+ },
+ {
+  "id": "H024",
+  "batch_id": "A24",
+  "language": "en",
+  "text": "I was a telephone operator at the BSNL exchange in Kolkata for 30 years and I speak Bengali and Hindi clearly. I cannot travel any more because of my health, so I want some calling work I can do from my own home.",
+  "relevant_job_ids": [
+   "J222"
+  ],
+  "note": "Phone skills, Bengali/Hindi, must work from home; Bengali remote telecaller using ordinary phone"
+ },
+ {
+  "id": "H025",
+  "batch_id": "A25",
+  "language": "en",
+  "text": "I taught Hindi and Sanskrit at an inter college in Lucknow for 33 years. I would happily teach children again a few evenings a week, at their home or even over video if someone shows me how.",
+  "relevant_job_ids": [
+   "J047",
+   "J130"
+  ],
+  "note": "Hindi/Sanskrit teacher in Lucknow; home tutor in Lucknow and remote Hindi teaching for diaspora kids"
+ },
+ {
+  "id": "H026",
+  "batch_id": "B01",
+  "language": "hi",
+  "text": "मैंने सरकारी अस्पताल में 30 साल GNM नर्स का काम किया, बच्चों के वार्ड में टीके भी लगाती थी। अब नोएडा में बेटे के पास रहती हूँ और सुबह के कुछ घंटे क्लिनिक में काम करना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J071"
+  ],
+  "note": "Retired GNM paediatric nurse in Noida; morning vaccination clinic in Noida (English post)"
+ },
+ {
+  "id": "H027",
+  "batch_id": "B02",
+  "language": "hi",
+  "text": "मैं लखनऊ की हूँ, 35 साल से घर पर चिकनकारी की कढ़ाई करती आई हूँ। अब भी घर बैठे ही कढ़ाई का काम चाहिए, बाहर जाना मुश्किल है।",
+  "relevant_job_ids": [
+   "J092"
+  ],
+  "note": "Chikankari embroiderer in Lucknow wanting home-based work; Lucknow home embroidery post is in English"
+ },
+ {
+  "id": "H028",
+  "batch_id": "B03",
+  "language": "hi",
+  "text": "मैं आयकर विभाग से रिटायर्ड इंस्पेक्टर हूँ, Form 16 और रिटर्न की जाँच बरसों की है। नोएडा में रहता हूँ, सीज़न में कुछ महीने ITR बनाने का काम मिल जाए तो अच्छा।",
+  "relevant_job_ids": [
+   "J132"
+  ],
+  "note": "Retired income tax inspector in Noida; seasonal ITR assistant in Noida"
+ },
+ {
+  "id": "H029",
+  "batch_id": "B04",
+  "language": "hi",
+  "text": "केंद्रीय विद्यालय में 28 साल हिंदी और संस्कृत पढ़ाया है। गोमती नगर, लखनऊ में रहती हूँ, शाम को बच्चों को घर पर पढ़ाना चाहूँगी।",
+  "relevant_job_ids": [
+   "J047"
+  ],
+  "note": "Retired Hindi/Sanskrit teacher in Gomti Nagar; Lucknow Hindi-Sanskrit home tutor post is in English"
+ },
+ {
+  "id": "H030",
+  "batch_id": "B05",
+  "language": "hi",
+  "text": "जिला अस्पताल के दवा भंडार में फार्मासिस्ट था, D.Pharm किया है। लखनऊ में ही किसी दवा की दुकान पर बैठकर सुबह की पाली में काम चाहिए।",
+  "relevant_job_ids": [
+   "J053"
+  ],
+  "note": "Retired hospital pharmacist in Lucknow; Lucknow pharmacy assistant (retired pharmacists welcome) is in English"
+ },
+ {
+  "id": "H031",
+  "batch_id": "B06",
+  "language": "hi",
+  "text": "मैंने 32 साल इतिहास पढ़ाया है और पुरानी दिल्ली की गलियों की कहानियाँ मुझे ज़बानी याद हैं। हफ्ते के आख़िर में सुबह पर्यटकों को घुमाने का काम मिले तो बढ़िया।",
+  "relevant_job_ids": [
+   "J020"
+  ],
+  "note": "Retired history teacher in Delhi; weekend Old Delhi heritage walk guide (English post)"
+ },
+ {
+  "id": "H032",
+  "batch_id": "B07",
+  "language": "hi",
+  "text": "मैं डाकिया था, 33 साल जयपुर में चिट्ठियाँ और मनीऑर्डर बाँटे, मोहल्ले के सब लोग मुझे जानते हैं। अब अपने इलाके में ही RD और बचत खाते का कुछ काम करना चाहता हूँ।",
+  "relevant_job_ids": [
+   "J089"
+  ],
+  "note": "Retired postman in Jaipur, trusted locally; Jaipur post office savings agent post is in English"
+ },
+ {
+  "id": "H033",
+  "batch_id": "B08",
+  "language": "hi",
+  "text": "मैं MBBS डॉक्टर हूँ, रेलवे अस्पताल से रिटायर हुआ और अब कोलकाता में रहता हूँ। शाम को कुछ घंटे किसी धर्मार्थ क्लिनिक में मरीज़ देखना चाहता हूँ।",
+  "relevant_job_ids": [
+   "J077"
+  ],
+  "note": "Retired MBBS doctor in Kolkata; evening OPD at charitable clinic (English post)"
+ },
+ {
+  "id": "H034",
+  "batch_id": "B09",
+  "language": "hi",
+  "text": "बैंक में राजभाषा अधिकारी था, 25 साल सर्कुलर और दस्तावेज़ों का हिंदी-अंग्रेज़ी अनुवाद किया। कंप्यूटर पर यूनिकोड हिंदी टाइप कर लेता हूँ, घर से अनुवाद का काम चाहिए।",
+  "relevant_job_ids": [
+   "J117",
+   "J028"
+  ],
+  "note": "Bank official-language (translation) officer; remote Hindi-English translation jobs (one Hindi, one English)"
+ },
+ {
+  "id": "H035",
+  "batch_id": "B10",
+  "language": "hi",
+  "text": "मैं SBI से ब्रांच मैनेजर रिटायर हुआ हूँ, लखनऊ में रहता हूँ। नौजवानों को पढ़ाने का शौक है, शनिवार-रविवार बैंक परीक्षा की तैयारी करवा सकता हूँ।",
+  "relevant_job_ids": [
+   "J032"
+  ],
+  "note": "Retired SBI manager in Lucknow wanting weekend teaching; bank exam coaching faculty in Lucknow (English)"
+ },
+ {
+  "id": "H036",
+  "batch_id": "B11",
+  "language": "hi",
+  "text": "गुड़गाँव के एक स्कूल में 30 साल हेड क्लर्क रहा, फीस, दाखिले और TC सब मैं ही देखता था। अब सुबह की पाली में स्कूल ऑफिस का काम मिल जाए तो ठीक।",
+  "relevant_job_ids": [
+   "J133"
+  ],
+  "note": "Retired school head clerk in Gurugram; school admin assistant in Gurugram"
+ },
+ {
+  "id": "H037",
+  "batch_id": "B12",
+  "language": "hi",
+  "text": "मैंने अपने तीन पोते-पोतियों को छोटे से पाला है, बच्चों को खाना खिलाना, कहानी सुनाना और सुलाना मुझे अच्छे से आता है। गुरुग्राम में सुबह के समय किसी क्रेच में काम करना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J085"
+  ],
+  "note": "Grandmother in Gurugram wanting creche work; Gurugram daycare helper (grandmothers welcome) is in English"
+ },
+ {
+  "id": "H038",
+  "batch_id": "B13",
+  "language": "hi",
+  "text": "सरकारी इंटर कॉलेज से रिटायर्ड प्रधानाचार्य हूँ, बोर्ड परीक्षाओं में कई बार केंद्र अधीक्षक रहा। नोएडा में रहता हूँ, कभी-कभार छुट्टी के दिन परीक्षा में निगरानी का काम कर सकता हूँ।",
+  "relevant_job_ids": [
+   "J074"
+  ],
+  "note": "Retired principal and exam superintendent in Noida; weekend exam invigilator in Noida (English)"
+ },
+ {
+  "id": "H039",
+  "batch_id": "B14",
+  "language": "hi",
+  "text": "मैं तहसील और रजिस्ट्री दफ़्तर में 30 साल बाबू रहा, बैनामे और खसरा-खतौनी जाँचना रोज़ का काम था। अब बेटे के पास बेंगलुरु आ गया हूँ, वहीं दिन में कुछ घंटे का काम चाहिए।",
+  "relevant_job_ids": [
+   "J014"
+  ],
+  "note": "Retired registration/revenue office clerk now in Bengaluru; property document verification assistant (English)"
+ },
+ {
+  "id": "H040",
+  "batch_id": "B15",
+  "language": "hi",
+  "text": "यूपी पुलिस से सब-इंस्पेक्टर रिटायर हुआ हूँ, लखनऊ में रहता हूँ। घुटनों की वजह से ज़्यादा खड़ा नहीं रह सकता, दिन में गार्डों की निगरानी और रिपोर्ट लिखने वाला काम ठीक रहेगा।",
+  "relevant_job_ids": [
+   "J111"
+  ],
+  "note": "Retired police SI in Lucknow, can't stand long; Lucknow day security supervisor with seated monitoring-room work"
+ },
+ {
+  "id": "H041",
+  "batch_id": "B16",
+  "language": "mr",
+  "text": "मी ३० वर्षे मराठी शाळेत शिक्षक होतो आणि वर्तमानपत्रात स्तंभही लिहायचो. पुण्यात राहतो, घरी बसून मराठी पुस्तकांचं मुद्रितशोधन करायला आवडेल.",
+  "relevant_job_ids": [
+   "J060"
+  ],
+  "note": "Retired Marathi teacher and columnist in Pune; Marathi proofreader in Pune (English post)"
+ },
+ {
+  "id": "H042",
+  "batch_id": "B17",
+  "language": "mr",
+  "text": "मी पुण्यात बालवाडी आणि पहिली-दुसरीच्या मुलांना २५ वर्षे शिकवलं, गोष्टी सांगणं आणि हस्तकला माझी आवड आहे. आता सकाळी काही तास लहान मुलांसोबत काम करायचं आहे.",
+  "relevant_job_ids": [
+   "J096"
+  ],
+  "note": "Retired pre-primary teacher in Pune; Pune primary school activity assistant (English)"
+ },
+ {
+  "id": "H043",
+  "batch_id": "B18",
+  "language": "mr",
+  "text": "नाशिकला ३५ वर्षे द्राक्ष आणि भाजीपाल्याची शेती केली. आता मुलाकडे पुण्यात राहतो, लोकांच्या गच्चीवर बाग कशी करायची याचा सल्ला देऊ शकतो.",
+  "relevant_job_ids": [
+   "J061"
+  ],
+  "note": "Lifelong farmer now in Pune; terrace garden consultant in Pune (English)"
+ },
+ {
+  "id": "H044",
+  "batch_id": "B19",
+  "language": "mr",
+  "text": "मी नागपूरला एका धान्य व्यापाऱ्याकडे २० वर्षे लेखापाल होतो, टॅली आणि GST रिटर्न भरता येतात. आता दुपारपर्यंत ऑफिसमध्ये बसून हिशोबाचं काम हवं आहे.",
+  "relevant_job_ids": [
+   "J148"
+  ],
+  "note": "Grain-trade accountant in Nagpur; Nagpur grain wholesaler accountant post (Marathi)"
+ },
+ {
+  "id": "H045",
+  "batch_id": "B20",
+  "language": "mr",
+  "text": "बँक ऑफ महाराष्ट्रमधून शाखा व्यवस्थापक म्हणून निवृत्त झाले, बचत गटांना आणि छोट्या उद्योजिकांना कर्ज दिलं आहे. पुण्यात राहते, महिला उद्योजकांना मार्गदर्शन करायला आवडेल.",
+  "relevant_job_ids": [
+   "J153",
+   "J044"
+  ],
+  "note": "Retired bank branch manager in Pune; Pune women entrepreneur mentor (Marathi) and remote startup credit mentor (English)"
+ },
+ {
+  "id": "H046",
+  "batch_id": "B21",
+  "language": "mr",
+  "text": "मी सैन्यातून कर्नल म्हणून निवृत्त झालो, आता बेंगळुरूला मुलीकडे राहतो. तरुण मॅनेजर्सना नेतृत्व आणि शिस्त याबद्दल माझे अनुभव सांगायला आवडतील.",
+  "relevant_job_ids": [
+   "J033"
+  ],
+  "note": "Retired army colonel in Bengaluru; leadership mentor workshops for ex-army officers (English)"
+ },
+ {
+  "id": "H047",
+  "batch_id": "B22",
+  "language": "mr",
+  "text": "नाशिकमधल्या दवाखान्यात १५ वर्षे स्वागत कक्षावर काम केलं, रुग्णांची नोंद आणि फी पावती करायचे. आता संध्याकाळी बसून करता येईल असं काम पाहिजे.",
+  "relevant_job_ids": [
+   "J154"
+  ],
+  "note": "Clinic receptionist in Nashik wanting evening seated work; Nashik evening clinic reception (Marathi)"
+ },
+ {
+  "id": "H048",
+  "batch_id": "B23",
+  "language": "mr",
+  "text": "मी NTPC मध्ये ३२ वर्षे बॉयलर आणि इलेक्ट्रिकल सुरक्षा विभागात इंजिनिअर होतो. आता हैदराबादला स्थायिक झालोय, महिन्यातून काही दिवस सल्लागार म्हणून काम करू शकतो.",
+  "relevant_job_ids": [
+   "J002"
+  ],
+  "note": "Retired NTPC safety engineer now in Hyderabad; plant safety consultant retainer (English)"
+ },
+ {
+  "id": "H049",
+  "batch_id": "B24",
+  "language": "mr",
+  "text": "घरी ४० वर्षे लोणची, पापड आणि कुरडया बनवते, सगळ्या नातेवाईकांना माझंच लोणचं लागतं. आता हैदराबादला मुलीकडे असते, घरूनच हे काम करायचं आहे.",
+  "relevant_job_ids": [
+   "J026"
+  ],
+  "note": "Homemaker skilled in pickles and papad, living in Hyderabad; home-based pickle/papad maker (English)"
+ },
+ {
+  "id": "H050",
+  "batch_id": "B25",
+  "language": "mr",
+  "text": "मुंबईच्या महापालिका रुग्णालयात ३० वर्षे स्टाफ नर्स होते, इंजेक्शन, ड्रेसिंग, BP सगळं करते. आता फक्त सकाळी चार तास एखाद्या क्लिनिकमध्ये काम हवं.",
+  "relevant_job_ids": [
+   "J128"
+  ],
+  "note": "Retired staff nurse in Mumbai; Mumbai morning OPD clinic nurse (Hindi post)"
+ },
+ {
+  "id": "H051",
+  "batch_id": "C01",
+  "language": "kn",
+  "text": "ನಾನು ಮೂವತ್ತು ವರ್ಷ ಉಪನೋಂದಣಾಧಿಕಾರಿ ಕಚೇರಿಯಲ್ಲಿ ಗುಮಾಸ್ತನಾಗಿದ್ದೆ, ಕ್ರಯಪತ್ರ, EC ಎಲ್ಲಾ ದಿನಾ ಪರಿಶೀಲಿಸ್ತಿದ್ದೆ. ಈಗ ಬೆಂಗಳೂರಿನಲ್ಲಿ ವಾರದ ದಿನಗಳಲ್ಲಿ ಕೆಲವು ಗಂಟೆ ಮಾತ್ರ, ಕುಳಿತು ಮಾಡುವ ದಾಖಲೆ ಪರಿಶೀಲನೆ ಕೆಲಸ ಸಿಕ್ಕರೆ ಸಾಕು.",
+  "relevant_job_ids": [
+   "J014"
+  ],
+  "note": "Sub-registrar clerk; J014 (English) is property document verification in Bengaluru wanting registration experience."
+ },
+ {
+  "id": "H052",
+  "batch_id": "C02",
+  "language": "kn",
+  "text": "ನಾನು ಸೇನೆಯಲ್ಲಿ ಮೇಜರ್ ಆಗಿ ಇಪ್ಪತ್ತು ವರ್ಷ ಸೇವೆ ಸಲ್ಲಿಸಿ ನಿವೃತ್ತನಾದೆ, ಯುವ ಅಧಿಕಾರಿಗಳಿಗೆ ತರಬೇತಿ ಕೊಡುವುದು ನನಗೆ ತುಂಬಾ ಇಷ್ಟ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ತಿಂಗಳಿಗೆ ಕೆಲವು ಬಾರಿ ನಾಯಕತ್ವ, ಶಿಸ್ತು ಬಗ್ಗೆ ಮಾತಾಡುವ ಕೆಲಸ ಇದ್ದರೆ ಹೇಳಿ; ಸೆಕ್ಯೂರಿಟಿ ಕೆಲಸ ಬೇಡ.",
+  "relevant_job_ids": [
+   "J033"
+  ],
+  "note": "Retired commissioned officer wanting occasional leadership sessions in Bengaluru, explicitly not security; J033 (English)."
+ },
+ {
+  "id": "H053",
+  "batch_id": "C03",
+  "language": "kn",
+  "text": "ನಾನು ಗೊಬ್ಬರ ಕಂಪನಿಯಲ್ಲಿ ಕೃಷಿ ಅಧಿಕಾರಿಯಾಗಿ 28 ವರ್ಷ ರೈತರ ಜೊತೆ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ, ಬೆಳೆ, ಬೀಜ, ಗೊಬ್ಬರದ ಬಗ್ಗೆ ಚೆನ್ನಾಗಿ ಗೊತ್ತು. ಮಂಡಿ ನೋವಿನಿಂದ ಹೊಲ ತಿರುಗಾಟ ಆಗಲ್ಲ, ಮನೆಯಲ್ಲೇ ಕೂತು ಫೋನ್‌ನಲ್ಲಿ ರೈತರಿಗೆ ಸಲಹೆ ಕೊಡುವ ಕೆಲಸ ಬೇಕು.",
+  "relevant_job_ids": [
+   "J015"
+  ],
+  "note": "Agri background, wants phone advisory from home; J015 (English) Krishi helpline accepts Kannada, from home."
+ },
+ {
+  "id": "H054",
+  "batch_id": "C04",
+  "language": "kn",
+  "text": "ನಾನು ಮೈಸೂರಿನವಳು, ಮೂವತ್ತು ವರ್ಷ ಮಣ್ಣಿನ ಗೊಂಬೆ, ಕಾಗದದ ಕರಕುಶಲ ವಸ್ತುಗಳನ್ನು ಮಾಡಿ ಮಾರುತ್ತಿದ್ದೆ. ವಾರಾಂತ್ಯದಲ್ಲಿ ಮಕ್ಕಳಿಗೆ ಈ ಕಲೆ ಕಲಿಸುವ ಅವಕಾಶ ಇದ್ದರೆ ಖುಷಿಯಾಗುತ್ತೆ.",
+  "relevant_job_ids": [
+   "J004"
+  ],
+  "note": "Clay and paper craftswoman in Mysuru, weekends; J004 (English) weekend craft instructor in Mysuru."
+ },
+ {
+  "id": "H055",
+  "batch_id": "C05",
+  "language": "kn",
+  "text": "ಮೈಸೂರಿನ ಬಿಸ್ಕತ್ ಫ್ಯಾಕ್ಟರಿಯ ಪ್ಯಾಕಿಂಗ್ ವಿಭಾಗದಲ್ಲಿ 22 ವರ್ಷ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ, ಪ್ಯಾಕೆಟ್ ತೂಕ, ಸೀಲ್, ಎಕ್ಸ್‌ಪೈರಿ ದಿನಾಂಕ ಎಲ್ಲಾ ನೋಡ್ತಿದ್ದೆ. ಈಗ ಭಾರ ಎತ್ತೋಕೆ ಆಗಲ್ಲ, ಕುಳಿತು ಮಾಡುವ ಬೆಳಗಿನ ಪಾಳಿ ಕೆಲಸ ಬೇಕು.",
+  "relevant_job_ids": [
+   "J038"
+  ],
+  "note": "Food packing line checker, seated morning work in Mysuru; J038 (English) snack quality checker, seated, 8-2."
+ },
+ {
+  "id": "H056",
+  "batch_id": "C06",
+  "language": "kn",
+  "text": "ನಾನು ಪೊಲೀಸ್ ಇಲಾಖೆಯಲ್ಲಿ ಹೆಡ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ ಆಗಿ ನಿವೃತ್ತನಾದೆ, ಮಂಗಳೂರಿನಲ್ಲೇ ಮನೆ ಇದೆ. ರಾತ್ರಿ ಡ್ಯೂಟಿ ಬೇಡ, ಹಗಲು ಹೊತ್ತು ಗಾರ್ಡ್‌ಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಮೇಲ್ವಿಚಾರಣೆ ಕೆಲಸ ಸಿಕ್ಕರೆ ಒಳ್ಳೆಯದು.",
+  "relevant_job_ids": [
+   "J165"
+  ],
+  "note": "Retired police, Mangaluru, day-only; J165 day security supervisor in Mangaluru prefers police background."
+ },
+ {
+  "id": "H057",
+  "batch_id": "C07",
+  "language": "kn",
+  "text": "ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕಿನಲ್ಲಿ 30 ವರ್ಷ ಕ್ಯಾಷಿಯರ್ ಮತ್ತು ಫೀಲ್ಡ್ ಆಫೀಸರ್ ಆಗಿದ್ದೆ, ಹಳ್ಳಿ ಹೆಂಗಸರಿಗೆ ಉಳಿತಾಯ, ಬಡ್ಡಿ ಲೆಕ್ಕ ಎಲ್ಲಾ ಸರಳವಾಗಿ ತಿಳಿಸಿಕೊಡ್ತಿದ್ದೆ. ಈಗ ಮೈಸೂರಿನಲ್ಲಿ ವಾರಕ್ಕೆ ಎರಡು ಮೂರು ದಿನ ಅಂಥದೇ ತಿಳುವಳಿಕೆ ಕೊಡುವ ಕೆಲಸ ಮಾಡಬೇಕು ಅಂತ ಆಸೆ.",
+  "relevant_job_ids": [
+   "J160"
+  ],
+  "note": "Rural banker who explained savings to village women; J160 financial literacy trainer for SHG women in Mysuru, 3 days a week."
+ },
+ {
+  "id": "H058",
+  "batch_id": "C08",
+  "language": "kn",
+  "text": "ಜಯನಗರದ ಒಂದು ಡಾಕ್ಟರ್ ಕ್ಲಿನಿಕ್‌ನಲ್ಲಿ 18 ವರ್ಷ ರಿಸೆಪ್ಷನ್‌ನಲ್ಲಿ ಕೂತು ರೋಗಿಗಳ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್, ಫೀಸ್ ರಸೀದಿ ಎಲ್ಲಾ ನೋಡ್ಕೊಳ್ತಿದ್ದೆ. ಬೆಂಗಳೂರಿನಲ್ಲೇ ಅದೇ ತರಹ ಕುಳಿತು ಮಾಡುವ ರಿಸೆಪ್ಷನ್ ಕೆಲಸ ಬೇಕು.",
+  "relevant_job_ids": [
+   "J093"
+  ],
+  "note": "Clinic receptionist in Bengaluru; J093 (English) dental clinic front desk, seated. Kannada J179 is Mysuru, so excluded."
+ },
+ {
+  "id": "H059",
+  "batch_id": "C09",
+  "language": "ta",
+  "text": "நான் 30 வருடம் ஒரு தமிழ் நாளிதழில் துணை ஆசிரியராக இருந்தேன், தமிழும் ஆங்கிலமும் நன்றாகத் தெரியும். இப்போது வீட்டிலிருந்தே கம்ப்யூட்டரில் பிழை திருத்தம், சினிமா சப்டைட்டில் சரிபார்ப்பு போன்ற வேலை கிடைத்தால் நல்லது.",
+  "relevant_job_ids": [
+   "J016",
+   "J195"
+  ],
+  "note": "Tamil sub-editor, bilingual, from home; J016 (English) subtitle reviewer and J195 Tamil proofreader/translator, both remote."
+ },
+ {
+  "id": "H060",
+  "batch_id": "C10",
+  "language": "ta",
+  "text": "BSNL வாடிக்கையாளர் சேவை மையத்தில் 25 வருடம் போனில் புகார்களைக் கேட்டு தீர்த்து வைத்தேன். வீட்டில் லேப்டாப் இருக்கிறது, காலை நேரத்தில் மட்டும் வீட்டிலிருந்தே தமிழில் போன் அழைப்புகளை எடுக்கும் வேலை வேண்டும்.",
+  "relevant_job_ids": [
+   "J100"
+  ],
+  "note": "Phone support veteran wanting Tamil calls from home; J100 (English) Tamil voice support WFH, morning shift option. J187 is office-based."
+ },
+ {
+  "id": "H061",
+  "batch_id": "C11",
+  "language": "ta",
+  "text": "நான் இந்தியன் வங்கியில் 32 வருடம் அதிகாரியாக இருந்து ஓய்வு பெற்றேன், கணக்கு, வங்கி சமன்செய்தல், Tally எல்லாம் தெரியும். சென்னையில் திங்கள் முதல் வெள்ளி வரை பகல் நேரத்தில் கணக்கு வேலை செய்ய விரும்புகிறேன்.",
+  "relevant_job_ids": [
+   "J083"
+  ],
+  "note": "Retired bank officer, accounts, Chennai Mon-Fri; J083 (English) CA firm accounts assistant welcomes bank staff. J184 is Madurai."
+ },
+ {
+  "id": "H062",
+  "batch_id": "C12",
+  "language": "ta",
+  "text": "மயிலாப்பூரில் 15 வருடம் சொந்தமாக மெஸ் நடத்தினேன், மெனு போடுவது, சமையல்காரர்களை வேலை வாங்குவது, மாதக் கணக்கு முடிப்பது எல்லாம் நானே. இப்போது சென்னையில் காலை நேரத்தில் டிஃபின் சேவையை நிர்வகிக்கும் வேலை கிடைத்தால் நல்லது.",
+  "relevant_job_ids": [
+   "J181"
+  ],
+  "note": "Ran a mess business; J181 Chennai tiffin service coordinator, mornings, prefers tiffin-business experience."
+ },
+ {
+  "id": "H063",
+  "batch_id": "C13",
+  "language": "ta",
+  "text": "40 வருடமாக பிளவுஸ், சுடிதார் தைத்து வருகிறேன், வீட்டில் சொந்த மெஷின் இருக்கிறது. கோயம்புத்தூரில் வீட்டிலிருந்தே தைத்துக் கொடுக்கும் ஆர்டர் வேலை வேண்டும்.",
+  "relevant_job_ids": [
+   "J186"
+  ],
+  "note": "Blouse/churidar tailor with own machine in Coimbatore; J186 home-based tailoring in Coimbatore."
+ },
+ {
+  "id": "H064",
+  "batch_id": "C14",
+  "language": "ta",
+  "text": "அரசுப் பள்ளியில் 33 வருடம் ஆங்கிலம் மற்றும் கணக்கு ஆசிரியையாக இருந்தேன். கோயம்புத்தூரில் வீட்டுக்கு அருகில் மாலை நேரம் பிள்ளைகளுக்கு டியூஷன் எடுக்க ஆசை.",
+  "relevant_job_ids": [
+   "J183"
+  ],
+  "note": "Retired English and maths teacher, Coimbatore evenings; J183 English and maths tuition in Coimbatore."
+ },
+ {
+  "id": "H065",
+  "batch_id": "C15",
+  "language": "ta",
+  "text": "சென்னை அரசு மருத்துவமனையின் மருந்து ஸ்டோரில் 26 வருடம் ஸ்டாக் பதிவு, பேட்ச் நம்பர், காலாவதி தேதி எல்லாம் கணினியில் ஏற்றினேன். இப்போது சென்னையில் மதியம் முதல் மாலை வரை உட்கார்ந்து பில் போடும் வேலை கிடைத்தால் போதும்.",
+  "relevant_job_ids": [
+   "J008"
+  ],
+  "note": "Hospital medical store stock entry, Chennai afternoons; J008 (English) pharmacy billing and inventory, 2-8 PM Chennai."
+ },
+ {
+  "id": "H066",
+  "batch_id": "C16",
+  "language": "te",
+  "text": "నేను BHEL లో 34 సంవత్సరాలు ఎలక్ట్రికల్ ఇంజినీర్‌గా పనిచేసి రిటైర్ అయ్యాను, బాయిలర్, ఎలక్ట్రికల్ సేఫ్టీ ఆడిట్లు చేసేవాడిని. హైదరాబాద్‌లో నెలకు కొన్ని రోజులు మాత్రమే కన్సల్టెంట్‌గా పనిచేయాలని ఉంది.",
+  "relevant_job_ids": [
+   "J002"
+  ],
+  "note": "Ex-BHEL engineer, safety audits; J002 (English) plant safety consultant in Hyderabad, 8 days a month."
+ },
+ {
+  "id": "H067",
+  "batch_id": "C17",
+  "language": "te",
+  "text": "మా ఇంట్లో ముప్పై ఏళ్లుగా ఆవకాయ, గోంగూర పచ్చళ్లు, అప్పడాలు చేసి బంధువులకు పంపుతుంటాను. హైదరాబాద్‌లో ఇంటి నుంచే పచ్చళ్లు తయారు చేసే పని దొరికితే బాగుంటుంది.",
+  "relevant_job_ids": [
+   "J026"
+  ],
+  "note": "Home pickle and papad maker in Hyderabad; J026 (English) home-based pickle/papad maker in Hyderabad."
+ },
+ {
+  "id": "H068",
+  "batch_id": "C18",
+  "language": "te",
+  "text": "నేను నిజాం కాలేజీలో చరిత్ర లెక్చరర్‌గా పనిచేశాను, తెలుగు, ఇంగ్లీష్, హిందీ, ఉర్దూ నాలుగూ మాట్లాడగలను. హైదరాబాద్‌లో మధ్యమధ్యలో కూర్చునే వీలున్న గైడ్ పని, మ్యూజియం లాంటి చోట కావాలి.",
+  "relevant_job_ids": [
+   "J057"
+  ],
+  "note": "History lecturer, multilingual, Hyderabad; J057 (English) museum gallery guide with seating, needs English/Hindi/Telugu or Urdu."
+ },
+ {
+  "id": "H069",
+  "batch_id": "C19",
+  "language": "te",
+  "text": "ప్రభుత్వ ప్రాథమిక పాఠశాలలో 30 ఏళ్లు టీచర్‌గా పనిచేశాను, చిన్న పిల్లలంటే చాలా ఇష్టం. హైదరాబాద్‌లో మధ్యాహ్నం తర్వాత స్కూల్ పిల్లలకు హోంవర్క్ చేయించి చూసుకునే పని కావాలి.",
+  "relevant_job_ids": [
+   "J052"
+  ],
+  "note": "Primary teacher wanting afternoon childcare/homework help in Hyderabad; J052 (English) after-school care companion."
+ },
+ {
+  "id": "H070",
+  "batch_id": "C20",
+  "language": "te",
+  "text": "జూనియర్ కాలేజీలో 28 ఏళ్లు ఫిజిక్స్ లెక్చరర్‌గా ఇంటర్ విద్యార్థులకు పాఠాలు చెప్పాను. హైదరాబాద్‌లో సాయంత్రం రెండు గంటలు ట్యూషన్ చెప్పాలని ఉంది.",
+  "relevant_job_ids": [
+   "J196"
+  ],
+  "note": "Intermediate physics lecturer; J196 maths and physics tuition for Intermediate students in Hyderabad, evenings."
+ },
+ {
+  "id": "H071",
+  "batch_id": "C21",
+  "language": "ml",
+  "text": "ഞാൻ 30 വർഷം ഹൈസ്കൂളിൽ ഇംഗ്ലീഷ് അധ്യാപികയായിരുന്നു, ഗ്രാമറും ഉച്ചാരണവും നന്നായി പഠിപ്പിക്കും. വീട്ടിൽ ലാപ്ടോപ്പും നല്ല ഇന്റർനെറ്റും ഉണ്ട്, മുതിർന്നവർക്ക് ഓൺലൈനായി ഇംഗ്ലീഷ് ക്ലാസ് എടുക്കാൻ ആഗ്രഹമുണ്ട്.",
+  "relevant_job_ids": [
+   "J011"
+  ],
+  "note": "English teacher with laptop wanting online classes for adults; J011 (English) online English tutor for adults."
+ },
+ {
+  "id": "H072",
+  "batch_id": "C22",
+  "language": "ml",
+  "text": "തൃശ്ശൂരിലെ ഒരു ഹോൾസെയിൽ കടയിൽ 25 വർഷം അക്കൗണ്ടന്റായിരുന്നു, വൗച്ചർ എൻട്രി, ബാങ്ക് റീകൺസിലിയേഷൻ, GST എല്ലാം ചെയ്തിട്ടുണ്ട്. ഇപ്പോൾ വീട്ടിലിരുന്ന് ലാപ്ടോപ്പിൽ ദിവസം കുറച്ച് മണിക്കൂർ കണക്കെഴുതുന്ന ജോലി വേണം.",
+  "relevant_job_ids": [
+   "J095"
+  ],
+  "note": "Accountant in Thrissur wanting remote bookkeeping; J095 (English) remote bookkeeper, 5+ yrs, laptop. Other Tally jobs are city-bound."
+ },
+ {
+  "id": "H073",
+  "batch_id": "C23",
+  "language": "ml",
+  "text": "സെക്രട്ടേറിയറ്റിലെ ഔദ്യോഗിക ഭാഷാ വിഭാഗത്തിൽ 27 വർഷം സർക്കാർ ഉത്തരവുകൾ ഇംഗ്ലീഷിൽ നിന്ന് മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയിരുന്നു. കമ്പ്യൂട്ടറിൽ മലയാളം ടൈപ്പ് ചെയ്യാനറിയാം, വീട്ടിലിരുന്ന് ചെയ്യാവുന്ന വിവർത്തന ജോലി നോക്കുന്നു.",
+  "relevant_job_ids": [
+   "J203"
+  ],
+  "note": "Government translator, Malayalam typing; J203 Malayalam-English translator from home."
+ },
+ {
+  "id": "H074",
+  "batch_id": "C24",
+  "language": "ml",
+  "text": "കൊച്ചിയിൽ 25 വർഷമായി യോഗയും പ്രാണായാമവും ധ്യാനവും പഠിപ്പിക്കുന്നു. ഇപ്പോൾ യാത്ര ബുദ്ധിമുട്ടാണ്, വീട്ടിലിരുന്ന് ലാപ്ടോപ്പ് വഴി രാവിലെ ഇംഗ്ലീഷിൽ ഓൺലൈൻ പ്രാണായാമ ക്ലാസുകൾ എടുക്കാം.",
+  "relevant_job_ids": [
+   "J024"
+  ],
+  "note": "Pranayama teacher in Kochi wanting online morning sessions; J024 (English) remote pranayama/meditation teacher. J206 is in-person Thiruvananthapuram."
+ },
+ {
+  "id": "H075",
+  "batch_id": "C25",
+  "language": "ml",
+  "text": "KSEB ഓഫീസിൽ 30 വർഷം ബില്ലിംഗ് ക്ലർക്കായിരുന്നു, Excel-ൽ ടൈപ്പ് ചെയ്യാൻ നല്ല വേഗതയും കൃത്യതയുമുണ്ട്. വീട്ടിൽ കമ്പ്യൂട്ടറും ഇന്റർനെറ്റുമുണ്ട്, വീട്ടിലിരുന്ന് ചെയ്യാവുന്ന ഡാറ്റാ എൻട്രി ജോലി വേണം, പണം മുൻകൂർ അടയ്ക്കേണ്ട തട്ടിപ്പുകൾ വേണ്ട.",
+  "relevant_job_ids": [
+   "J051"
+  ],
+  "note": "Billing clerk with Excel typing, remote, no fees; J051 (English) per-form survey data entry from home. Excludes fee scams J018/J141; J122 needs Hindi typing."
+ },
+ {
+  "id": "H076",
+  "batch_id": "D01",
+  "language": "bn",
+  "text": "আমি হাওড়ায় থাকি, তিরিশ বছর ধরে পাড়ার মেয়েদের ব্লাউজ আর কুর্তি সেলাই করেছি। এখন হাঁটুতে ব্যথা, তাই বাড়িতে বসে নিজের মেশিনে সেলাইয়ের কাজ চাই।",
+  "relevant_job_ids": [
+   "J220"
+  ],
+  "note": "Howrah home-based blouse/kurti tailoring with own machine"
+ },
+ {
+  "id": "H077",
+  "batch_id": "D02",
+  "language": "bn",
+  "text": "আমি পঁচিশ বছর একটা বিমা কোম্পানির অফিসে গ্রাহকদের ফোন করে প্রিমিয়ামের কথা মনে করিয়ে দিতাম। এখন বাইরে যেতে পারি না, বাড়ি থেকে সাধারণ ফোনে দিনে কয়েক ঘণ্টা কাজ করতে চাই। বাংলা আর হিন্দি দুটোই বলতে পারি।",
+  "relevant_job_ids": [
+   "J222"
+  ],
+  "note": "Insurance renewal reminder calls from home on ordinary phone, Bengali+Hindi; office-based J055 excluded"
+ },
+ {
+  "id": "H078",
+  "batch_id": "D03",
+  "language": "bn",
+  "text": "সারা জীবন যৌথ পরিবারে কুড়ি-পঁচিশ জনের রান্না করেছি — শুক্তো, মাছের ঝোল, পায়েস সব হাতে শেখা। কলকাতায় সপ্তাহের শেষে কাউকে বাঙালি রান্না শেখাতে পারলে খুব ভালো লাগবে।",
+  "relevant_job_ids": [
+   "J098"
+  ],
+  "note": "Weekend Bengali cooking class instructor in Kolkata (English posting)"
+ },
+ {
+  "id": "H079",
+  "batch_id": "D04",
+  "language": "bn",
+  "text": "চালের আড়তে ত্রিশ বছর হিসাবের খাতা আর পরে Tally-তে কাজ করেছি, GST রিটার্নও আমিই দিতাম। এখন অর্ধেক বেলার কাজ চাই, হাওড়ায় বাড়ির কাছে হলে ভালো, না হলে বাড়িতে নিজের ল্যাপটপে করতেও পারি।",
+  "relevant_job_ids": [
+   "J215",
+   "J095"
+  ],
+  "note": "Tally/GST accountant: Howrah part-day post, or remote bookkeeping (has laptop, 30 yrs)"
+ },
+ {
+  "id": "H080",
+  "batch_id": "D05",
+  "language": "bn",
+  "text": "আমি উত্তর ২৪ পরগনার একটা সরকারি স্কুলের প্রধান শিক্ষক ছিলাম, মিড-ডে মিলের খাতা আর রান্নার তদারকিও দেখতাম। অবসরের পর কলকাতায় থাকি; স্কুলে স্কুলে ঘুরে কাজ দেখাশোনার মতো কিছু পেলে করব, গাড়ির ব্যবস্থা থাকলে ভালো।",
+  "relevant_job_ids": [
+   "J082"
+  ],
+  "note": "Kolkata mid-day meal field coordinator visiting schools by provided vehicle"
+ },
+ {
+  "id": "H081",
+  "batch_id": "D06",
+  "language": "bn",
+  "text": "সরকারি হাসপাতালে মেডিসিন বিভাগে পঁয়ত্রিশ বছর ডাক্তারি করে অবসর নিয়েছি, MBBS রেজিস্ট্রেশন এখনও চালু। কলকাতায় সন্ধ্যার দিকে কয়েক ঘণ্টা রোগী দেখতে চাই, দাতব্য চিকিৎসালয় হলে আরও ভালো।",
+  "relevant_job_ids": [
+   "J077"
+  ],
+  "note": "Retired MBBS for evening OPD at Kolkata charitable clinic"
+ },
+ {
+  "id": "H082",
+  "batch_id": "D07",
+  "language": "gu",
+  "text": "હું અમદાવાદની ગુજરાતી માધ્યમની શાળામાં 32 વર્ષ ગણિત ભણાવતો હતો. હવે સાંજે બે કલાક નાના બાળકોના બેચને ટ્યુશન આપવું છે, ઘરની નજીક હોય તો સારું.",
+  "relevant_job_ids": [
+   "J209"
+  ],
+  "note": "Ahmedabad evening maths/English tuition, retired teachers welcome"
+ },
+ {
+  "id": "H083",
+  "batch_id": "D08",
+  "language": "gu",
+  "text": "સુરતની એક કાપડ મિલની ઓફિસમાં 28 વર્ષ ક્લાર્ક હતો - ફાઇલો, પત્રો, હાજરી પત્રક બધું હું સંભાળતો. Excel થોડું આવડે છે. સુરતમાં જ ઓફિસમાં બેસીને કરવાનું કામ જોઈએ છે.",
+  "relevant_job_ids": [
+   "J210"
+  ],
+  "note": "Surat office admin: files, letters, attendance register, Excel"
+ },
+ {
+  "id": "H084",
+  "batch_id": "D09",
+  "language": "gu",
+  "text": "છેલ્લા દસ વર્ષથી હું અમદાવાદના એક વૃદ્ધાશ્રમમાં સ્વયંસેવક છું - ભજન સંધ્યા, આરોગ્ય શિબિર અને સ્વયંસેવકોના વારા ગોઠવું છું. હવે આ જ કામ થોડા પગાર સાથે, દિવસના સમયમાં કરવું છે.",
+  "relevant_job_ids": [
+   "J211"
+  ],
+  "note": "Ahmedabad NGO coordinator for old-age home: volunteer schedules, health/cultural camps"
+ },
+ {
+  "id": "H085",
+  "batch_id": "D10",
+  "language": "gu",
+  "text": "હું વડોદરાની કેન્દ્ર સરકારની ઓફિસમાં રાજભાષા અધિકારી હતો, પરિપત્રો અને અહેવાલોનો હિન્દી-અંગ્રેજી અનુવાદ કરતો. કમ્પ્યુટર પર યુનિકોડ હિન્દી ટાઇપ કરી શકું છું; હવે ઘરેથી અનુવાદનું કામ જોઈએ.",
+  "relevant_job_ids": [
+   "J117",
+   "J028"
+  ],
+  "note": "Remote Hindi-English translation (govt docs; legal docs), Unicode Hindi typing"
+ },
+ {
+  "id": "H086",
+  "batch_id": "D11",
+  "language": "gu",
+  "text": "ચાલીસ વર્ષથી ઘરે કેરી, લીંબુનું અથાણું અને પાપડ બનાવું છું, આખી સોસાયટી મારા અથાણાં લઈ જાય. હવે દીકરા સાથે હૈદરાબાદ રહું છું; મારા જ રસોડામાંથી અથાણાં-પાપડ બનાવીને આપવાનું કામ મળે તો સારું.",
+  "relevant_job_ids": [
+   "J026"
+  ],
+  "note": "Home-based pickle and papad maker in Hyderabad (English posting)"
+ },
+ {
+  "id": "H087",
+  "batch_id": "D12",
+  "language": "pa",
+  "text": "ਮੈਂ ਪੰਦਰਾਂ ਸਾਲ ਆਪਣੇ ਮੁਹੱਲੇ ਦੇ ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਲੰਗਰ ਦੀ ਰਸਦ ਤੇ ਦਾਨ ਦਾ ਹਿਸਾਬ ਰੱਖਿਆ ਅਤੇ ਸੇਵਾਦਾਰਾਂ ਦੀਆਂ ਡਿਊਟੀਆਂ ਲਾਈਆਂ। ਹੁਣ ਦਿੱਲੀ ਵਿੱਚ ਇਹੋ ਜਿਹਾ ਦਫ਼ਤਰ ਦਾ ਕੰਮ ਚਾਹੀਦਾ ਹੈ, ਥੋੜ੍ਹਾ ਮਾਣ-ਭੱਤਾ ਮਿਲ ਜਾਵੇ ਤਾਂ ਵਧੀਆ।",
+  "relevant_job_ids": [
+   "J012"
+  ],
+  "note": "Delhi gurudwara langar accounts and volunteer-schedule coordinator (honorarium)"
+ },
+ {
+  "id": "H088",
+  "batch_id": "D13",
+  "language": "pa",
+  "text": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਤੀਹ ਸਾਲ ਸੂਟ, ਕੁੜਤੇ ਤੇ ਬਲਾਊਜ਼ ਸੀਤੇ ਨੇ। ਹੁਣ ਧੀ ਕੋਲ ਜੈਪੁਰ ਆ ਗਈ ਹਾਂ; ਆਪਣੀ ਮਸ਼ੀਨ ਹੈ, ਘਰ ਬੈਠ ਕੇ ਜਾਂ ਨੇੜੇ ਕਿਸੇ ਬੁਟੀਕ ਵਿੱਚ ਬੈਠ ਕੇ ਸਿਲਾਈ ਦਾ ਕੰਮ ਚਾਹੀਦਾ।",
+  "relevant_job_ids": [
+   "J118",
+   "J050"
+  ],
+  "note": "Jaipur tailoring: home-based boutique piecework (own machine) or seated boutique alterations"
+ },
+ {
+  "id": "H089",
+  "batch_id": "D14",
+  "language": "pa",
+  "text": "ਮੈਂ ਆਮਦਨ ਕਰ ਵਿਭਾਗ ਵਿੱਚ ਇੰਸਪੈਕਟਰ ਰਿਹਾ, Form 16 ਤੇ ਰਿਟਰਨਾਂ ਦਾ ਸਾਰਾ ਕੰਮ ਜਾਣਦਾ ਹਾਂ। ਹੁਣ ਨੋਇਡਾ ਵਿੱਚ ਪੁੱਤਰ ਕੋਲ ਰਹਿੰਦਾ ਹਾਂ, ਕੁਝ ਮਹੀਨਿਆਂ ਲਈ ਲੋਕਾਂ ਦੀਆਂ ITR ਭਰਨ ਦਾ ਕੰਮ ਮਿਲ ਜਾਵੇ ਤਾਂ ਕਰ ਲਵਾਂਗਾ।",
+  "relevant_job_ids": [
+   "J132"
+  ],
+  "note": "Noida seasonal ITR preparation assistant; retired income tax staff preferred"
+ },
+ {
+  "id": "H090",
+  "batch_id": "D15",
+  "language": "pa",
+  "text": "ਮੈਂ ਆਪਣੇ ਪੋਤੇ-ਪੋਤੀਆਂ ਨੂੰ ਜੰਮਣ ਤੋਂ ਪਾਲਿਆ - ਖਵਾਉਣਾ, ਕਹਾਣੀਆਂ ਸੁਣਾਉਣੀਆਂ, ਸੁਆਉਣਾ। ਹੁਣ ਉਹ ਸਕੂਲ ਜਾਂਦੇ ਨੇ; ਗੁੜਗਾਓਂ ਵਿੱਚ ਸਵੇਰ ਵੇਲੇ ਛੋਟੇ ਬੱਚਿਆਂ ਦੀ ਦੇਖਭਾਲ ਦਾ ਕੋਈ ਕੰਮ ਮਿਲੇ ਤਾਂ ਚੰਗਾ।",
+  "relevant_job_ids": [
+   "J085"
+  ],
+  "note": "Gurugram creche helper for toddlers, morning hours, grandmothers welcome"
+ },
+ {
+  "id": "H091",
+  "batch_id": "D16",
+  "language": "pa",
+  "text": "ਮੈਂ ਪਟਿਆਲੇ ਦੇ ਸਰਕਾਰੀ ਸਕੂਲ ਵਿੱਚ 30 ਸਾਲ ਹਿੰਦੀ ਪੜ੍ਹਾਈ। ਮੇਰੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੇ ਬੱਚੇ ਕੈਨੇਡਾ ਵਿੱਚ ਨੇ ਤੇ ਹਿੰਦੀ ਭੁੱਲ ਰਹੇ ਨੇ; ਘਰੋਂ ਵੀਡੀਓ ਕਾਲ 'ਤੇ ਬਾਹਰਲੇ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਦਾ ਕੰਮ ਚਾਹੀਦਾ।",
+  "relevant_job_ids": [
+   "J130"
+  ],
+  "note": "Online Hindi teacher for diaspora children over video call"
+ },
+ {
+  "id": "H092",
+  "batch_id": "D17",
+  "language": "or",
+  "text": "ମୁଁ ତାଳଚେର NTPCରେ ବଏଲର ଓ ବିଦ୍ୟୁତ୍ ସୁରକ୍ଷା ବିଭାଗରେ 33 ବର୍ଷ ଇଞ୍ଜିନିୟର ଥିଲି। ଏବେ ପୁଅ ପାଖରେ ହାଇଦ୍ରାବାଦରେ ଅଛି; ମାସରେ କିଛି ଦିନ ସୁରକ୍ଷା ଅଡିଟ୍ କିମ୍ବା ପରାମର୍ଶ କାମ ମିଳିଲେ ଭଲ।",
+  "relevant_job_ids": [
+   "J002"
+  ],
+  "note": "Ex-NTPC engineer as part-time boiler/electrical safety consultant in Hyderabad"
+ },
+ {
+  "id": "H093",
+  "batch_id": "D18",
+  "language": "or",
+  "text": "ମୁଁ ନୌସେନାରେ କମାଣ୍ଡର ଭାବେ ଅବସର ନେଇଛି, 28 ବର୍ଷ ଲୋକଙ୍କୁ ନେତୃତ୍ୱ ଦେଇଛି। ଏବେ ବେଙ୍ଗାଲୁରୁରେ ରହୁଛି; ଯୁବକ ମ୍ୟାନେଜରମାନଙ୍କୁ ଅନୁଶାସନ ଓ ନିଷ୍ପତ୍ତି ନେବା ବିଷୟରେ ମାସରେ କିଛି କର୍ମଶାଳା ନେବାକୁ ଚାହେଁ।",
+  "relevant_job_ids": [
+   "J033"
+  ],
+  "note": "Retired commissioned officer running leadership workshops in Bengaluru"
+ },
+ {
+  "id": "H094",
+  "batch_id": "D19",
+  "language": "or",
+  "text": "ମୁଁ ତହସିଲ ଅଫିସରେ ରାଜସ୍ୱ ନିରୀକ୍ଷକ ଥିଲି, ଜମି ପଟ୍ଟା, ବିକ୍ରି କବଲା ଓ ରେକର୍ଡ ଯାଞ୍ଚ ମୋର ରୋଜର କାମ ଥିଲା। ଝିଅ ପାଖରେ ବେଙ୍ଗାଲୁରୁ ଆସିଛି, ସପ୍ତାହ ଦିନରେ ଅଧା ବେଳା କାଗଜପତ୍ର ଯାଞ୍ଚ କାମ ଚାହେଁ।",
+  "relevant_job_ids": [
+   "J014"
+  ],
+  "note": "Revenue dept experience -> Bengaluru property document verification, weekdays 10-3"
+ },
+ {
+  "id": "H095",
+  "batch_id": "D20",
+  "language": "or",
+  "text": "ମୁଁ ଭୁବନେଶ୍ୱର ସଚିବାଳୟରେ 30 ବର୍ଷ ଟାଇପିଷ୍ଟ ଥିଲି, Excel ବି ଜାଣେ। ଘରେ ମୋର ଲାପଟପ୍ ଓ ଇଣ୍ଟରନେଟ୍ ଅଛି; ବାହାରକୁ ନ ଯାଇ ଘରୁ ଟାଇପିଂ କିମ୍ବା ଡାଟା ଏଣ୍ଟ୍ରି କାମ କରିବାକୁ ଚାହେଁ।",
+  "relevant_job_ids": [
+   "J051"
+  ],
+  "note": "Remote survey-form data entry into Excel, own laptop; scam typing jobs excluded"
+ },
+ {
+  "id": "H096",
+  "batch_id": "D21",
+  "language": "ur",
+  "text": "میں نے حیدرآباد کے ایک کالج میں پینتیس سال تاریخ پڑھائی، دکن اور قطب شاہی دور میرا خاص مضمون رہا۔ اردو، تیلگو اور انگریزی بول لیتا ہوں؛ اب حیدرآباد میں ہی کوئی ایسا کام چاہیے جس میں لوگوں کو تاریخ اور فن کے بارے میں بتا سکوں، بہت زیادہ چلنا نہ ہو۔",
+  "relevant_job_ids": [
+   "J057"
+  ],
+  "note": "Hyderabad museum gallery guide, Urdu/Telugu, seating between tours"
+ },
+ {
+  "id": "H097",
+  "batch_id": "D22",
+  "language": "ur",
+  "text": "میں لکھنؤ کی رہنے والی ہوں اور چالیس سال سے چکن کاری کی کڑھائی کر رہی ہوں۔ اب گھر سے باہر نکلنا مشکل ہے، گھر بیٹھے کپڑے پر کڑھائی کا کام مل جائے تو اچھا ہے۔ میرے پاس اسمارٹ فون نہیں ہے۔",
+  "relevant_job_ids": [
+   "J092"
+  ],
+  "note": "Home-based chikankari embroidery in Lucknow, no smartphone needed"
+ },
+ {
+  "id": "H098",
+  "batch_id": "D23",
+  "language": "ur",
+  "text": "میں لکھنؤ میں محکمہ آبپاشی کے دفتر میں تیس سال ٹائپسٹ اور ریکارڈ کلرک رہا۔ ٹائپنگ تیز ہے اور کمپیوٹر چلا لیتا ہوں؛ اب لکھنؤ میں صبح کے وقت بیٹھ کر کرنے والا کمپیوٹر اندراج کا کام چاہیے۔",
+  "relevant_job_ids": [
+   "J006"
+  ],
+  "note": "Lucknow seated hospital records data entry, morning shift"
+ },
+ {
+  "id": "H099",
+  "batch_id": "D24",
+  "language": "as",
+  "text": "মই ত্ৰিশ বছৰ ডিব্ৰুগড়ৰ এখন চাহ বাগিচাত ফিল্ড অফিচাৰ আছিলোঁ, খেতিৰ পোক-পতংগ, সাৰ আৰু বীজৰ কথা ভালদৰে জানো। হিন্দী ভালকৈ ক'ব পাৰো; এতিয়া ঘৰৰ পৰা ফোনত খেতিয়কক পৰামৰ্শ দিয়া কাম বিচাৰিছোঁ।",
+  "relevant_job_ids": [
+   "J015"
+  ],
+  "note": "Remote Krishi phone helpline, agriculture background + fluent Hindi"
+ },
+ {
+  "id": "H100",
+  "batch_id": "D25",
+  "language": "as",
+  "text": "মই গুৱাহাটীৰ এখন কলেজত পঁচিশ বছৰ সংস্কৃত পঢ়ালোঁ, হিন্দীও ভালকৈ জানো। এতিয়া জীয়েকৰ ওচৰত লক্ষ্ণৌত থাকো; সন্ধিয়া কেইটামান দিন ল'ৰা-ছোৱালীক ঘৰলৈ গৈ পঢ়োৱাৰ কাম পালে ভাল।",
+  "relevant_job_ids": [
+   "J047"
+  ],
+  "note": "Lucknow Hindi and Sanskrit home tutor, three evenings a week"
+ }
+]

@@ -1,0 +1,613 @@
+[
+ {
+  "id": "Q01",
+  "language": "en",
+  "text": "For a quarter of a century I noted every rupee that came into and went out of my husband's provisions shop, and settled dues with the wholesalers. I would like to do the same for another shopkeeper for a few hours each morning.",
+  "relevant_job_ids": [
+   "J090",
+   "J095"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Shop bookkeeping paraphrase: small-business books, part-time"
+ },
+ {
+  "id": "Q02",
+  "language": "en",
+  "text": "I served 22 years with the Maratha Light Infantry and afterwards looked after the watchmen at a big factory, making sure nobody slipped in unchecked and every man was where he should be. I want that kind of work again, but I'd like to be home before dark.",
+  "relevant_job_ids": [
+   "J066",
+   "J099",
+   "J041"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Ex-serviceman wants a daytime security supervisor role"
+ },
+ {
+  "id": "Q03",
+  "language": "en",
+  "text": "All my life I have grown roses, curry leaves and tomatoes up on my roof, and neighbours come to me whenever their saplings wilt. I would enjoy helping people turn bare rooftops and balconies green.",
+  "relevant_job_ids": [
+   "J061",
+   "J037"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Lifelong home gardener wants garden advisory work"
+ },
+ {
+  "id": "Q04",
+  "language": "en",
+  "text": "For years I looked after the stacks at our college, lending out volumes, chasing late returns and putting the magazines back in their racks. Somewhere quiet like that would suit me now.",
+  "relevant_job_ids": [
+   "J070",
+   "J087"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Former college librarian wants library work"
+ },
+ {
+  "id": "Q05",
+  "language": "en",
+  "text": "I steered a Fiat taxi through Chennai traffic for three and a half decades without a single scrape. Now I'd only like to be behind the wheel while it's light out.",
+  "relevant_job_ids": [
+   "J079",
+   "J084"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Veteran taxi driver wants daytime-only driving"
+ },
+ {
+  "id": "Q06",
+  "language": "en",
+  "text": "After retiring from the PWD I was honorary secretary of our 200-flat complex for nine years: getting every household to pay up, calling plumbers when pipes burst, and calming neighbours' quarrels. I'd be glad to do that as a paid job.",
+  "relevant_job_ids": [
+   "J029",
+   "J076",
+   "J069"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Volunteer RWA secretary wants paid housing society manager role"
+ },
+ {
+  "id": "Q07",
+  "language": "en",
+  "text": "Since my mother passed away I miss looking after an old person. I'm gentle and unhurried, I enjoy going through the newspaper aloud and playing carrom, and I could sit a few hours each afternoon with someone who is lonely.",
+  "relevant_job_ids": [
+   "J034",
+   "J019"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Wants daytime elder companion / caregiver work"
+ },
+ {
+  "id": "Q08",
+  "language": "en",
+  "text": "I kept the appointment book at the reception of a Delhi eye hospital for 22 years. I'd like a daytime front-desk job at a clinic somewhere in Delhi or Gurugram.",
+  "relevant_job_ids": [
+   "J131",
+   "J108"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Clinic receptionist in Delhi NCR; matching NCR clinic desks are posted in Hindi"
+ },
+ {
+  "id": "Q09",
+  "language": "en",
+  "text": "I was a ward sister at a Kolkata government hospital and retired last year with my registration still valid. I'd like part-time nursing, either at a clinic or visiting patients at home in south Kolkata.",
+  "relevant_job_ids": [
+   "J212",
+   "J213"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Retired nurse in Kolkata; the Kolkata nursing jobs are posted in Bengali"
+ },
+ {
+  "id": "Q10",
+  "language": "en",
+  "text": "I was a cashier at a cooperative bank in Surat for 28 years, handling the counter and the day-end cash tally. Now I want light counter or office work in Surat itself.",
+  "relevant_job_ids": [
+   "J208",
+   "J210"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Ex-bank cashier in Surat; Surat counter/office jobs are posted in Gujarati"
+ },
+ {
+  "id": "Q11",
+  "language": "en",
+  "text": "I taught maths and science in a Marathi-medium school in Pune for 32 years. Children understand me best in Marathi, and I'd like to take tuition batches again.",
+  "relevant_job_ids": [
+   "J146",
+   "J147"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Marathi-medium teacher wants tuition; the Marathi-medium tutor jobs are posted in Marathi"
+ },
+ {
+  "id": "Q12",
+  "language": "en",
+  "text": "I was a lecturer in English at a degree college in Lucknow and I am equally at home in Hindi. I'd like work I can do from my study, either teaching grown-ups or translating.",
+  "relevant_job_ids": [
+   "J011",
+   "J117",
+   "J028"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Bilingual English lecturer wants remote teaching or Hindi-English translation"
+ },
+ {
+  "id": "Q13",
+  "language": "en",
+  "text": "I was the principal of a government higher-secondary school until last year. What I enjoyed most was sitting in on young teachers' classes and helping them improve, and I'd like to keep doing that.",
+  "relevant_job_ids": [
+   "J062",
+   "J115"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Retired principal wants to mentor and guide teachers"
+ },
+ {
+  "id": "Q14",
+  "language": "en",
+  "text": "For twenty years I sat at the reception of a heritage hotel in Jaipur, checking guests in and taking bookings on the phone. I'd like similar daytime work in Jaipur, maybe at a smaller place.",
+  "relevant_job_ids": [
+   "J045",
+   "J088"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Hotel front desk veteran in Jaipur wants guest house / dharamshala desk"
+ },
+ {
+  "id": "Q15",
+  "language": "hi",
+  "text": "पच्चीस साल तक मैंने अपने पति के परचून के धंधे में हर आने-जाने वाले पैसे को लिखा और थोक वालों से लेन-देन बराबर किया। अब घर के पास रोज़ कुछ घंटे यही काम करना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J105",
+   "J090",
+   "J106"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Grocery-business bookkeeping paraphrase; wants part-time accounts work"
+ },
+ {
+  "id": "Q16",
+  "language": "hi",
+  "text": "मैंने 24 साल फ़ौज में नौकरी की, फिर एक फ़ैक्ट्री में चौकीदारों की टोली संभाली — कौन कहाँ खड़ा है, कोई बिना पूछे अंदर न आए। अब फिर यही ज़िम्मेदारी चाहिए, बस अँधेरा होने से पहले घर लौट आऊँ।",
+  "relevant_job_ids": [
+   "J110",
+   "J111",
+   "J066"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Ex-army man wants day-only security supervisor role"
+ },
+ {
+  "id": "Q17",
+  "language": "hi",
+  "text": "चालीस बरस से अपने संयुक्त परिवार के बीस जनों की रसोई मैं ही चलाती आई हूँ — दाल, सब्ज़ी, फुलके सब। अब दफ़्तर वालों के डिब्बे पकाकर कुछ कमाई करना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J119",
+   "J021"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Home cook for a large family wants tiffin cooking work"
+ },
+ {
+  "id": "Q18",
+  "language": "hi",
+  "text": "मेरी सास बारह बरस बिस्तर पर रहीं और उनकी सेवा मैंने ही की — गोलियाँ वक़्त पर देना, अख़बार पढ़कर सुनाना। अब किसी अकेले बड़े-बूढ़े के पास रोज़ थोड़ी देर बैठना चाहूँगी।",
+  "relevant_job_ids": [
+   "J121",
+   "J034",
+   "J019"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Experienced family carer wants elder companion work"
+ },
+ {
+  "id": "Q19",
+  "language": "hi",
+  "text": "तीस वर्ष मैं एक कॉलेज के ग्रंथालय में रहा, जहाँ हर पोथी का लेखा-जोखा मेरे ज़िम्मे था। अब शांत माहौल में, बच्चों के बीच कोई काम मिले तो अच्छा लगेगा।",
+  "relevant_job_ids": [
+   "J104",
+   "J087",
+   "J070"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Former college librarian wants (school) library work"
+ },
+ {
+  "id": "Q20",
+  "language": "hi",
+  "text": "बीस साल से मोहल्ले के शिवालय की कमेटी में चढ़ावे का लेखा मैं ही रखता हूँ और शिवरात्रि-जन्माष्टमी का पूरा इंतज़ाम भी देखता हूँ। अब यही ज़िम्मेदारी तनख़्वाह वाली नौकरी के रूप में निभाना चाहता हूँ।",
+  "relevant_job_ids": [
+   "J114",
+   "J012",
+   "J017"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": true,
+  "note": "Temple committee volunteer wants paid temple/trust office admin"
+ },
+ {
+  "id": "Q21",
+  "language": "hi",
+  "text": "मैं रेलवे में 33 साल गुड्स क्लर्क और फिर चीफ़ कमर्शियल इंस्पेक्टर रहा, रेक बुकिंग और माल-गोदाम का सारा काम जानता हूँ। अब किसी कंपनी को सलाह देने या हिसाब की जाँच जैसा बैठकर करने वाला काम चाहिए।",
+  "relevant_job_ids": [
+   "J043",
+   "J048"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Railway commercial retiree; both railway-retiree roles are posted in English"
+ },
+ {
+  "id": "Q22",
+  "language": "hi",
+  "text": "मैं सरकारी स्कूल में तीस साल कला और शिल्प पढ़ाती रही — काग़ज़ के खिलौने, मिट्टी के दीये, रंगोली। अब छोटे बच्चों के साथ यही गतिविधियाँ करवाना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J004",
+   "J096"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Retired art and craft teacher wants craft/activity work with children"
+ },
+ {
+  "id": "Q23",
+  "language": "hi",
+  "text": "मैं एक चीनी मिल में बीस साल स्टोर इंचार्ज रहा — माल आने-जाने का रजिस्टर, हर महीने स्टॉक की गिनती। अब ऐसी ही कोई नौकरी चाहिए।",
+  "relevant_job_ids": [
+   "J058",
+   "J001"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Mill store-in-charge wants store keeping / dispatch register work"
+ },
+ {
+  "id": "Q24",
+  "language": "hi",
+  "text": "एक संस्था के साथ पंद्रह साल गाँव-गाँव जाकर मैंने महिलाओं के स्वयं सहायता समूह बनवाए, उनकी बैठकें करवाईं और बैंक खाते खुलवाए। अब फिर से इसी तरह औरतों के बीच काम करना चाहती हूँ।",
+  "relevant_job_ids": [
+   "J075",
+   "J040"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "NGO field worker with women's SHGs; matching roles are posted in English"
+ },
+ {
+  "id": "Q25",
+  "language": "hi",
+  "text": "मैं चालीस साल कचहरी में एक वकील साहब का मुंशी रहा — हलफ़नामे टाइप करना, मुक़दमों की फ़ाइलें और तारीख़ें संभालना, रजिस्ट्री के कागज़ पढ़ना। अब किसी दफ़्तर में यही काम चाहिए।",
+  "relevant_job_ids": [
+   "J080",
+   "J014"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Lawyer's clerk wants legal documentation work"
+ },
+ {
+  "id": "Q26",
+  "language": "hi",
+  "text": "मैं ग्रामीण बैंक में शाखा प्रबंधक रहा और बरसों तक गाँव की महिलाओं के समूहों को कर्ज़ दिलवाया। अब उन्हें बचत और किस्तों का हिसाब समझाने में मदद करना चाहता हूँ।",
+  "relevant_job_ids": [
+   "J101",
+   "J040"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Rural bank manager wants SHG / microfinance mentoring"
+ },
+ {
+  "id": "Q27",
+  "language": "kn",
+  "text": "ನಾನು ಕೆನರಾ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ 33 ವರ್ಷ ಕೆಲಸ ಮಾಡಿ ಸಾಲ ವಿಭಾಗದ ಮುಖ್ಯಸ್ಥನಾಗಿ ನಿವೃತ್ತನಾದೆ. ಹೊಸದಾಗಿ ಉದ್ಯಮ ಆರಂಭಿಸುವ ಯುವಕರಿಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ವ್ಯವಹಾರ ಯೋಜನೆಯ ಬಗ್ಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡಲು ಇಷ್ಟ.",
+  "relevant_job_ids": [
+   "J044",
+   "J116"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Retired credit manager wants to mentor new entrepreneurs (Kannada loan-recovery/literacy roles are a different job)"
+ },
+ {
+  "id": "Q28",
+  "language": "kn",
+  "text": "ನಾನು 30 ವರ್ಷ KSRTC ಬಸ್ ಚಾಲಕನಾಗಿದ್ದೆ, ಒಂದೂ ಅಪಘಾತ ಮಾಡಿಲ್ಲ. ಈಗ ರಾತ್ರಿ ಡ್ಯೂಟಿ ಇಲ್ಲದ, ಹಗಲು ಹೊತ್ತಿನಲ್ಲಿ ಮಾತ್ರ ವಾಹನ ಓಡಿಸುವ ಕೆಲಸ ಬೇಕು.",
+  "relevant_job_ids": [
+   "J084",
+   "J079"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Ex-KSRTC driver wants daytime driving; driving jobs exist only in English"
+ },
+ {
+  "id": "Q29",
+  "language": "kn",
+  "text": "ನಾನು BSNL ಕಚೇರಿಯಲ್ಲಿ ಗ್ರಾಹಕರ ದೂರುಗಳನ್ನು ಫೋನಿನಲ್ಲಿ ಸ್ವೀಕರಿಸುವ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದೆ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕುಳಿತುಕೊಂಡು ಕನ್ನಡದಲ್ಲಿ ಕರೆಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಕೆಲಸ ಸಿಗಬಹುದೇ?",
+  "relevant_job_ids": [
+   "J046",
+   "J056"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Wants Kannada phone support in Bengaluru; both such jobs are posted in English"
+ },
+ {
+  "id": "Q30",
+  "language": "kn",
+  "text": "HAL ನಲ್ಲಿ 28 ವರ್ಷ ಗುಣಮಟ್ಟ ವಿಭಾಗದಲ್ಲಿದ್ದೆ, ವರ್ನಿಯರ್ ಮತ್ತು ಮೈಕ್ರೋಮೀಟರ್‌ನಿಂದ ಬಿಡಿಭಾಗಗಳನ್ನು ಅಳೆಯುತ್ತಿದ್ದೆ. ಈಗ ವಾರದಲ್ಲಿ ಕೆಲವು ದಿನ ತಪಾಸಣೆ ಕೆಲಸ ಮಾಡಬೇಕೆಂದಿದ್ದೇನೆ.",
+  "relevant_job_ids": [
+   "J068",
+   "J038"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Retired QC inspector wants part-time inspection work"
+ },
+ {
+  "id": "Q31",
+  "language": "kn",
+  "text": "ನಾನು ವಿದ್ಯುತ್ ಕಚೇರಿಯಲ್ಲಿ ಗುಮಾಸ್ತನಾಗಿ ಬಿಲ್ಲುಗಳ ವಿವರಗಳನ್ನು ಕಂಪ್ಯೂಟರ್‌ಗೆ ತುಂಬುತ್ತಿದ್ದೆ. ಎಕ್ಸೆಲ್ ಗೊತ್ತು, ಟೈಪಿಂಗ್ ವೇಗವೂ ಚೆನ್ನಾಗಿದೆ; ಅಂಥದೇ ಕೆಲಸ ಬೇಕು.",
+  "relevant_job_ids": [
+   "J174",
+   "J051"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Clerk with typing and Excel wants data entry"
+ },
+ {
+  "id": "Q32",
+  "language": "kn",
+  "text": "ಹದಿನೈದು ವರ್ಷಗಳಿಂದ ಮೈಸೂರಿನ ಉದ್ಯಾನದಲ್ಲಿ ಹಿರಿಯರಿಗೆ ಉಚಿತವಾಗಿ ಯೋಗ ಮತ್ತು ಪ್ರಾಣಾಯಾಮ ಹೇಳಿಕೊಡುತ್ತಿದ್ದೇನೆ. ಇದನ್ನೇ ಸಂಬಳದ ಕೆಲಸವಾಗಿ, ಬೇಕಾದರೆ ಆನ್‌ಲೈನ್‌ನಲ್ಲೂ ಮಾಡಲು ಸಿದ್ಧ.",
+  "relevant_job_ids": [
+   "J171",
+   "J024"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Volunteer yoga teacher for seniors in Mysuru wants paid or online classes"
+ },
+ {
+  "id": "Q33",
+  "language": "kn",
+  "text": "ನಾನು ಮಹಾರಾಜ ಕಾಲೇಜಿನಲ್ಲಿ ಇತಿಹಾಸ ಉಪನ್ಯಾಸಕನಾಗಿದ್ದೆ; ಮೈಸೂರು ಅರಮನೆಯ ಕಥೆಗಳನ್ನು ಹೇಳುವುದು ನನಗೆ ತುಂಬಾ ಇಷ್ಟ. ಪ್ರವಾಸಿಗರಿಗೆ ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ವಿವರಿಸಬಲ್ಲೆ.",
+  "relevant_job_ids": [
+   "J173",
+   "J007"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "History lecturer wants heritage guide work in Mysuru"
+ },
+ {
+  "id": "Q34",
+  "language": "kn",
+  "text": "ಬೆಂಗಳೂರಿನ ನಮ್ಮ ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ಸಂಘದ ಖಜಾಂಚಿಯಾಗಿ ಆರು ವರ್ಷ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ — ನಿರ್ವಹಣಾ ಶುಲ್ಕ, ಕಾವಲುಗಾರರು, ಲಿಫ್ಟ್ ರಿಪೇರಿ ಎಲ್ಲವನ್ನೂ ನೋಡಿಕೊಂಡಿದ್ದೇನೆ. ಈಗ ಇದನ್ನೇ ಸಂಬಳದ ಕೆಲಸವಾಗಿ ಮಾಡಲು ಬಯಸುತ್ತೇನೆ.",
+  "relevant_job_ids": [
+   "J164",
+   "J029"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Apartment association treasurer wants paid society manager role in Bengaluru"
+ },
+ {
+  "id": "Q35",
+  "language": "ta",
+  "text": "நான் 24 ஆண்டுகள் ராணுவத்தில் ஹவில்தாராக இருந்தேன். இப்போது மகனுடன் ஹைதராபாத்தில் வசிக்கிறேன்; பகல் நேரத்தில் பாதுகாவலர்களை மேற்பார்வை செய்யும் வேலை வேண்டும்.",
+  "relevant_job_ids": [
+   "J041",
+   "J198"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Ex-army man now in Hyderabad wants day security supervisor role"
+ },
+ {
+  "id": "Q36",
+  "language": "ta",
+  "text": "நான் அரசு மருத்துவமனை மருந்தகத்தில் 30 ஆண்டுகள் மருந்தாளராக இருந்தேன். மருந்துச் சீட்டைப் படித்து மருந்து கொடுப்பது, காலாவதி தேதி பார்ப்பது எல்லாம் எனக்குத் தெரியும்; பகுதி நேர வேலை வேண்டும்.",
+  "relevant_job_ids": [
+   "J053",
+   "J008"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Retired pharmacist wants pharmacy assistant work; no Tamil-language pharmacy posts exist"
+ },
+ {
+  "id": "Q37",
+  "language": "ta",
+  "text": "திருப்பூரில் ஒரு ஏற்றுமதி ஆடை நிறுவனத்தில் 20 ஆண்டுகள் தையல் தரத்தைச் சரிபார்க்கும் வேலை செய்தேன். உட்கார்ந்து செய்யக்கூடிய தர ஆய்வு வேலை கிடைத்தால் நல்லது.",
+  "relevant_job_ids": [
+   "J064",
+   "J038"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Garment-export QC checker wants seated quality inspection"
+ },
+ {
+  "id": "Q38",
+  "language": "ta",
+  "text": "மதுரையில் 30 ஆண்டுகள் திருமணங்களுக்கு சமையல் ஒப்பந்தம் எடுத்து நடத்தினேன், 500 பேருக்கு அளவு போடுவது எனக்கு எளிது. இப்போது பாரம் தூக்க முடியாது, ஆனால் சமையல் குழுவை வழிநடத்த முடியும்.",
+  "relevant_job_ids": [
+   "J194",
+   "J182",
+   "J181"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Wedding caterer wants to supervise a kitchen, not lift loads"
+ },
+ {
+  "id": "Q39",
+  "language": "ta",
+  "text": "எங்கள் ஊர் கோயிலின் அறங்காவலர் குழுவில் பத்து ஆண்டுகள் கணக்கு பார்த்தேன், திருவிழா ஏற்பாடுகளையும் கவனித்தேன். கோயில் அலுவலகத்தில் முழுநேர வேலை செய்ய விரும்புகிறேன்.",
+  "relevant_job_ids": [
+   "J185",
+   "J017"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Temple committee accounts volunteer wants temple office job"
+ },
+ {
+  "id": "Q40",
+  "language": "ta",
+  "text": "ஒரு ஜவுளிக் கடையில் 25 ஆண்டுகள் கணக்காளராக இருந்தேன்; Tally-யும் GST தாக்கலும் தெரியும். வீட்டருகில் பகுதி நேரமாகக் கணக்கு எழுத விரும்புகிறேன்.",
+  "relevant_job_ids": [
+   "J184",
+   "J083"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Textile-shop accountant wants part-time Tally/GST work"
+ },
+ {
+  "id": "Q41",
+  "language": "mr",
+  "text": "मी तीस वर्षे एका सहकारी साखर कारखान्याच्या कार्यालयात लिपिक होतो — फायली, पत्रव्यवहार, किरकोळ रोख खर्च सगळे पाहिले. आता अर्धवेळ कार्यालयीन काम हवे आहे.",
+  "relevant_job_ids": [
+   "J027",
+   "J086",
+   "J107"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Office clerk wants part-time office admin; no Marathi office-admin posts"
+ },
+ {
+  "id": "Q42",
+  "language": "mr",
+  "text": "गेली वीस वर्षे मी नियमित योग करतो आणि माझ्याकडे योग शिक्षकाचे प्रमाणपत्र आहे. गुडघेदुखी, पाठदुखी असलेल्या ज्येष्ठ नागरिकांना सकाळी योग शिकवायला आवडेल.",
+  "relevant_job_ids": [
+   "J094",
+   "J127"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Certified yoga practitioner wants morning classes for seniors"
+ },
+ {
+  "id": "Q43",
+  "language": "mr",
+  "text": "माझ्या हातच्या पोळी-भाजीचे सगळे कौतुक करतात; मुलांच्या शाळेचे डबे मी वीस वर्षे केले. आता रोज काही लोकांसाठी दुपारचे डबे बनवायचे आहेत.",
+  "relevant_job_ids": [
+   "J151",
+   "J119",
+   "J021"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Home cook wants tiffin cooking"
+ },
+ {
+  "id": "Q44",
+  "language": "mr",
+  "text": "पुण्यातील आमच्या सोसायटीचा मी आठ वर्षे सचिव होतो — देखभाल वर्गणी, रखवालदार, सभांचे इतिवृत्त सगळे सांभाळले. आता हेच काम पगारी व्यवस्थापक म्हणून करायचे आहे.",
+  "relevant_job_ids": [
+   "J149",
+   "J076"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Society secretary in Pune wants paid housing society manager role"
+ },
+ {
+  "id": "Q45",
+  "language": "bn",
+  "text": "আমি রেলে ৩২ বছর বুকিং ক্লার্ক ছিলাম, দিনের শেষে টিকিট আর টাকার হিসাব মেলানো আমার কাজ ছিল। এখন বসে করার মতো কোনো হিসাব পরীক্ষার কাজ চাই।",
+  "relevant_job_ids": [
+   "J048",
+   "J102"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Railway booking clerk wants seated ticket/cash audit work"
+ },
+ {
+  "id": "Q46",
+  "language": "bn",
+  "text": "স্কুলের গ্রন্থাগারে ২৫ বছর কাজ করেছি — বই দেওয়া-নেওয়া, তাক গোছানো, ছাত্রদের দরকারি বই খুঁজে দেওয়া। আবার শান্ত পরিবেশে বইয়ের মধ্যে কাজ করতে চাই।",
+  "relevant_job_ids": [
+   "J087",
+   "J070"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "School librarian wants library work; library posts are in English/Hindi/Marathi"
+ },
+ {
+  "id": "Q47",
+  "language": "bn",
+  "text": "আমি ডাকঘরে ৩০ বছর সঞ্চয় বিভাগে ছিলাম, আরডি আর পাসবইয়ের কাজ ভালো জানি। পাড়ার লোকেরা আমাকে বিশ্বাস করে, তাই সঞ্চয় প্রকল্পের এজেন্ট হতে চাই।",
+  "relevant_job_ids": [
+   "J089",
+   "J124"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Post office savings clerk wants to be a small savings agent"
+ },
+ {
+  "id": "Q48",
+  "language": "bn",
+  "text": "কলেজ স্ট্রিটে একটা বইয়ের দোকানে ৩৫ বছর ক্যাশ কাউন্টার সামলেছি, কোন বই কোথায় আছে মুখস্থ। কলকাতাতেই বই বা পত্রিকার মাঝে কোনো কাজ পেলে ভালো হয়।",
+  "relevant_job_ids": [
+   "J003",
+   "J070"
+  ],
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "note": "Bookshop cashier in Kolkata wants bookshop counter or reading-room work"
+ },
+ {
+  "id": "Q49",
+  "language": "te",
+  "text": "నేను వ్యవసాయ శాఖలో 32 సంవత్సరాలు విస్తరణ అధికారిగా పనిచేశాను. రైతులకు మట్టి పరీక్షలు, పంట బీమా గురించి సలహా ఇచ్చే పని చేయాలనుకుంటున్నాను.",
+  "relevant_job_ids": [
+   "J201",
+   "J091"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Retired agriculture extension officer wants farmer advisory work"
+ },
+ {
+  "id": "Q50",
+  "language": "ml",
+  "text": "സർക്കാർ ആശുപത്രിയിൽ 30 വർഷം നഴ്സായി ജോലി ചെയ്തു, രജിസ്ട്രേഷൻ ഇപ്പോഴും സാധുവാണ്. രാത്രി ഡ്യൂട്ടി ഇല്ലാത്ത ഒരു ക്ലിനിക് ജോലി വേണം.",
+  "relevant_job_ids": [
+   "J202",
+   "J128"
+  ],
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "note": "Retired government nurse wants a day clinic shift"
+ }
+]

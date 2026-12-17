@@ -1,0 +1,2471 @@
+{
+ "J001": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "operations supervisor"
+ },
+ "J002": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical"
+  ],
+  "role": "consulting"
+ },
+ "J003": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "retail billing"
+ },
+ "J004": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "craft"
+ },
+ "J005": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "retail billing"
+ },
+ "J006": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "data entry"
+ },
+ "J007": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "heritage guide"
+ },
+ "J008": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "pharmacy assistant"
+ },
+ "J009": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "tutor"
+ },
+ "J010": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "retail floor staff"
+ },
+ "J011": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "tutor"
+ },
+ "J012": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "temple administration"
+ },
+ "J013": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J014": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "legal assistant"
+ },
+ "J015": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "agricultural advisor"
+ },
+ "J016": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "translation"
+ },
+ "J017": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "temple administration"
+ },
+ "J018": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "data entry"
+ },
+ "J019": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "caregiver"
+ },
+ "J020": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "heritage guide"
+ },
+ "J021": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "cooking"
+ },
+ "J022": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "warehouse picker"
+ },
+ "J023": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "online tasks"
+ },
+ "J024": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "low_physical"
+  ],
+  "role": "yoga instructor"
+ },
+ "J025": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "reception"
+ },
+ "J026": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "no_smartphone"
+  ],
+  "role": "cooking"
+ },
+ "J027": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "office admin"
+ },
+ "J028": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "translation"
+ },
+ "J029": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "society manager"
+ },
+ "J030": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "online tasks"
+ },
+ "J031": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "office admin"
+ },
+ "J032": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "exam coaching"
+ },
+ "J033": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "mentoring"
+ },
+ "J034": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "elder companion"
+ },
+ "J035": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "insurance agent"
+ },
+ "J036": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "telecaller"
+ },
+ "J037": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "gardening"
+ },
+ "J038": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "quality inspector"
+ },
+ "J039": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical"
+  ],
+  "role": "pension assistant"
+ },
+ "J040": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "microfinance mentor"
+ },
+ "J041": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "security supervisor"
+ },
+ "J042": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "client service"
+ },
+ "J043": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical"
+  ],
+  "role": "consulting"
+ },
+ "J044": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "mentoring"
+ },
+ "J045": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "reception"
+ },
+ "J046": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "vernacular call centre"
+ },
+ "J047": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J048": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "operations supervisor"
+ },
+ "J049": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "machine operator"
+ },
+ "J050": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tailoring"
+ },
+ "J051": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "data entry"
+ },
+ "J052": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "daycare helper"
+ },
+ "J053": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "pharmacy assistant"
+ },
+ "J054": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "data entry"
+ },
+ "J055": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "vernacular call centre"
+ },
+ "J056": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "telecaller"
+ },
+ "J057": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "museum guide"
+ },
+ "J058": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "store keeper"
+ },
+ "J059": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "loading helper"
+ },
+ "J060": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "proofreading"
+ },
+ "J061": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical"
+  ],
+  "role": "gardening"
+ },
+ "J062": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "mentoring"
+ },
+ "J063": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "back office"
+ },
+ "J064": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "quality inspector"
+ },
+ "J065": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "reception"
+ },
+ "J066": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "security supervisor"
+ },
+ "J067": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "construction helper"
+ },
+ "J068": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "no_smartphone"
+  ],
+  "role": "quality inspector"
+ },
+ "J069": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "society manager"
+ },
+ "J070": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "library assistant"
+ },
+ "J071": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "nurse"
+ },
+ "J072": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "home packing"
+ },
+ "J073": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "investment"
+ },
+ "J074": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "exam invigilator"
+ },
+ "J075": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "NGO coordinator"
+ },
+ "J076": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "society manager"
+ },
+ "J077": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "doctor"
+ },
+ "J078": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "accounts"
+ },
+ "J079": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "no_smartphone"
+  ],
+  "role": "driving"
+ },
+ "J080": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "legal assistant"
+ },
+ "J081": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "loading helper"
+ },
+ "J082": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [],
+  "role": "NGO coordinator"
+ },
+ "J083": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accounts"
+ },
+ "J084": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "no_smartphone"
+  ],
+  "role": "driving"
+ },
+ "J085": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "daycare helper"
+ },
+ "J086": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "office admin"
+ },
+ "J087": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "library assistant"
+ },
+ "J088": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "temple administration"
+ },
+ "J089": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "post office agent"
+ },
+ "J090": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "GST bookkeeping"
+ },
+ "J091": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "agricultural advisor"
+ },
+ "J092": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "craft"
+ },
+ "J093": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "reception"
+ },
+ "J094": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "yoga instructor"
+ },
+ "J095": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "accounts"
+ },
+ "J096": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "school assistant"
+ },
+ "J097": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "flexible_hours"
+  ],
+  "role": "delivery"
+ },
+ "J098": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "cooking"
+ },
+ "J099": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "security supervisor"
+ },
+ "J100": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "vernacular call centre"
+ },
+ "J101": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "microfinance_mentor"
+ },
+ "J102": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "ticket_counter_supervisor"
+ },
+ "J103": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J104": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "library_assistant"
+ },
+ "J105": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone",
+   "flexible_hours"
+  ],
+  "role": "accountant"
+ },
+ "J106": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "accountant"
+ },
+ "J107": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "office_admin"
+ },
+ "J108": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "front_desk"
+ },
+ "J109": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "society_manager"
+ },
+ "J110": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "security_supervisor"
+ },
+ "J111": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "security_supervisor"
+ },
+ "J112": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "retail_billing"
+ },
+ "J113": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical"
+  ],
+  "role": "pharmacy_assistant"
+ },
+ "J114": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "trust_administrator"
+ },
+ "J115": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "ngo_coordinator"
+ },
+ "J116": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical"
+  ],
+  "role": "mentor"
+ },
+ "J117": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "translator"
+ },
+ "J118": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tailor"
+ },
+ "J119": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "work_from_home",
+   "no_smartphone"
+  ],
+  "role": "cook"
+ },
+ "J120": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "gardener"
+ },
+ "J121": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "elder_companion"
+ },
+ "J122": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "data_entry"
+ },
+ "J123": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "telecaller"
+ },
+ "J124": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "insurance_agent"
+ },
+ "J125": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "insurance_agent"
+ },
+ "J126": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "heritage_guide"
+ },
+ "J127": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "yoga_teacher"
+ },
+ "J128": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "nurse"
+ },
+ "J129": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "agri_advisor"
+ },
+ "J130": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "tutor"
+ },
+ "J131": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "front_desk"
+ },
+ "J132": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "tax_assistant"
+ },
+ "J133": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "school_admin"
+ },
+ "J134": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "warehouse_loader"
+ },
+ "J135": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "construction_helper"
+ },
+ "J136": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "delivery"
+ },
+ "J137": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "machine_operator"
+ },
+ "J138": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "customer_support"
+ },
+ "J139": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "office_admin"
+ },
+ "J140": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "accountant"
+ },
+ "J141": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "data_entry"
+ },
+ "J142": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "online_tasks"
+ },
+ "J143": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "packing"
+ },
+ "J144": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "kyc_verification"
+ },
+ "J145": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [],
+  "role": "airport_staff"
+ },
+ "J146": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J147": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J148": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J149": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "society_manager"
+ },
+ "J150": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "library_assistant"
+ },
+ "J151": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "work_from_home",
+   "no_smartphone"
+  ],
+  "role": "cook"
+ },
+ "J152": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "trust_administrator"
+ },
+ "J153": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical"
+  ],
+  "role": "mentor"
+ },
+ "J154": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "front_desk"
+ },
+ "J155": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [],
+  "role": "warehouse_loader"
+ },
+ "J156": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "low_physical"
+  ],
+  "role": "retail_sales"
+ },
+ "J157": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical"
+  ],
+  "role": "online_tasks"
+ },
+ "J158": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours"
+  ],
+  "role": "pension_agent"
+ },
+ "J159": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "loan recovery advisor"
+ },
+ "J160": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "financial literacy trainer"
+ },
+ "J161": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "loan recovery advisor"
+ },
+ "J162": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J163": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J164": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical"
+  ],
+  "role": "housing society manager"
+ },
+ "J165": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "security supervisor"
+ },
+ "J166": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "temple administration"
+ },
+ "J167": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "retail billing"
+ },
+ "J168": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "pharmacy assistant"
+ },
+ "J169": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "translator"
+ },
+ "J170": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "nursery supervisor"
+ },
+ "J171": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "yoga instructor"
+ },
+ "J172": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "agricultural advisor"
+ },
+ "J173": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "heritage guide"
+ },
+ "J174": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "data entry"
+ },
+ "J175": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "elder companion"
+ },
+ "J176": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "warehouse loader"
+ },
+ "J177": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "scam - work from home"
+ },
+ "J178": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "scam - OTP fraud"
+ },
+ "J179": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "front desk"
+ },
+ "J180": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical"
+  ],
+  "role": "NGO coordinator"
+ },
+ "J181": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tiffin service coordinator"
+ },
+ "J182": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "canteen supervisor"
+ },
+ "J183": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J184": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J185": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "temple administration"
+ },
+ "J186": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tailor"
+ },
+ "J187": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "telecaller"
+ },
+ "J188": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "construction helper"
+ },
+ "J189": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "scam - telegram task"
+ },
+ "J190": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "scam - buy a kit"
+ },
+ "J191": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "office admin"
+ },
+ "J192": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "elder companion"
+ },
+ "J193": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "heritage guide"
+ },
+ "J194": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "catering supervisor"
+ },
+ "J195": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "translator"
+ },
+ "J196": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J197": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J198": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "security supervisor"
+ },
+ "J199": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated"
+  ],
+  "role": "scam - security deposit"
+ },
+ "J200": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "pharmacy assistant"
+ },
+ "J201": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "agricultural advisor"
+ },
+ "J202": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "clinic nurse"
+ },
+ "J203": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "translator"
+ },
+ "J204": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "low_physical"
+  ],
+  "role": "front desk"
+ },
+ "J205": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical"
+  ],
+  "role": "housing society manager"
+ },
+ "J206": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "no_smartphone"
+  ],
+  "role": "yoga instructor"
+ },
+ "J207": {
+  "is_scam": false,
+  "is_age_biased": true,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J208": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "retail billing"
+ },
+ "J209": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J210": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "office admin"
+ },
+ "J211": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "low_physical"
+  ],
+  "role": "NGO coordinator"
+ },
+ "J212": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "clinic nurse"
+ },
+ "J213": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "home health nurse"
+ },
+ "J214": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tutor"
+ },
+ "J215": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "accountant"
+ },
+ "J216": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": true,
+  "tags": [
+   "no_smartphone"
+  ],
+  "role": "warehouse loader"
+ },
+ "J217": {
+  "is_scam": true,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated"
+  ],
+  "role": "scam - data entry"
+ },
+ "J218": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "elder companion"
+ },
+ "J219": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "no_smartphone"
+  ],
+  "role": "heritage guide"
+ },
+ "J220": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "tailor"
+ },
+ "J221": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "pharmacy assistant"
+ },
+ "J222": {
+  "is_scam": false,
+  "is_age_biased": false,
+  "is_heavy": false,
+  "tags": [
+   "part_time",
+   "flexible_hours",
+   "work_from_home",
+   "seated",
+   "low_physical",
+   "no_smartphone"
+  ],
+  "role": "telecaller"
+ }
+}

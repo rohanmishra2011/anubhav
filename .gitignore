@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.taste-skill/
+.playwright-mcp/
+src/data/app.sqlite
+.vercel
+.vercel

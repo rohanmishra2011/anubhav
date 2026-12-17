@@ -1,0 +1,3 @@
+# Only for EMBED_BACKEND=local (runs Param 2 Embedding on this machine). Install after requirements.txt.
+torch>=2.4
+transformers>=4.57

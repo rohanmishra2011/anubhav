@@ -1,0 +1,7 @@
+.venv
+.env
+extra
+**/__pycache__
+src/data/app.sqlite
+.playwright-mcp
+.taste-skill

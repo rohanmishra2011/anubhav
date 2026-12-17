@@ -1,0 +1,8709 @@
+[
+ {
+  "id": "H001",
+  "language": "en",
+  "query": "I was a government medical officer in Kolkata for 31 years, seeing fifty or sixty patients every morning in the outpatient department. I have retired but still have my registration, and I would gladly sit with poor patients a few evenings a week.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J077"
+  ],
+  "top10": [
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H002",
+  "language": "en",
+  "query": "I spent 34 years with Northern Railway, the last twelve as station master of a big goods yard, so I know how wagons are indented and how the divisional office works. I live in Delhi and can give three days a week to a company that sends cargo by train.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J043"
+  ],
+  "top10": [
+   {
+    "id": "J043",
+    "title": "Railway operations advisor for logistics startup",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J216",
+    "title": "গুদাম লোডিং কর্মী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J059",
+    "title": "Loading and unloading helper, warehouse",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J176",
+    "title": "ಗೋದಾಮು ಲೋಡಿಂಗ್ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J001",
+    "title": "Part-time operations supervisor, logistics hub",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J102",
+    "title": "बस डिपो/स्टेशन टिकट काउंटर पर्यवेक्षक (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J155",
+    "title": "गोदाम हमाल / माल चढ-उतार कामगार",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J022",
+    "title": "Night shift warehouse picker",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H003",
+  "language": "en",
+  "query": "I looked after the boilers and electrical systems at the Bhilai steel plant for 30 years and made sure nobody got hurt on my watch. Now I live with my son in Hyderabad and could visit factories a few days a month to check how they work safely.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J002"
+  ],
+  "top10": [
+   {
+    "id": "J002",
+    "title": "Ex-PSU engineer as plant safety consultant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J137",
+    "title": "फैक्ट्री मशीन ऑपरेटर (रात की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J067",
+    "title": "Construction site helper",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J068",
+    "title": "Incoming material inspector (part-time)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J188",
+    "title": "கட்டுமான தள உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J216",
+    "title": "গুদাম লোডিং কর্মী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J058",
+    "title": "Store keeper, small factory",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H004",
+  "language": "en",
+  "query": "For 28 years I worked in the sub-registrar's office in Bengaluru, registering land and flat sales and checking that the papers were genuine. I want a weekday office job where that experience is still useful.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J014"
+  ],
+  "top10": [
+   {
+    "id": "J014",
+    "title": "Property document verification assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J080",
+    "title": "Legal documentation assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J063",
+    "title": "Back-office executive – refundable security deposit",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J031",
+    "title": "Office assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J164",
+    "title": "ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ವಸತಿ ಸಂಘ ವ್ಯವಸ್ಥಾಪಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H005",
+  "language": "en",
+  "query": "I retired as a Major after 22 years in the Army, commanding men in Kashmir and the Northeast. I would like to talk to young corporate people about discipline, planning and taking hard decisions, a few sessions a month in Bengaluru.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J033"
+  ],
+  "top10": [
+   {
+    "id": "J033",
+    "title": "Leadership mentor for young managers (ex-army officer)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J063",
+    "title": "Back-office executive – refundable security deposit",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H006",
+  "language": "en",
+  "query": "I retired as a head constable from Karnataka police after 30 years, mostly in Mangaluru city. I want a day-time job where I can manage a team of guards and keep the registers, no night duty please.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J165"
+  ],
+  "top10": [
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J111",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H007",
+  "language": "en",
+  "query": "I grew ragi and paddy on our family land near Mandya all my life, and people in the village still come to me about seeds and fertiliser. My knees are bad now so I cannot go out to the fields, but I can talk on the phone in Kannada from home.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J015"
+  ],
+  "top10": [
+   {
+    "id": "J015",
+    "title": "Krishi helpline expert (phone advisory)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J091",
+    "title": "Agricultural advisor for farmer producer group",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J172",
+    "title": "ಕೃಷಿ ಸಲಹೆಗಾರ (ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J201",
+    "title": "వ్యవసాయ సలహాదారు",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J129",
+    "title": "कृषि सलाहकार (किसान उत्पादक संगठन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H008",
+  "language": "en",
+  "query": "I was a branch officer in State Bank for 30 years, and on weekends I used to help colleagues' children prepare for the clerk and officer recruitment tests, especially the maths part. I live in Lucknow and would enjoy teaching that properly on weekends.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J032"
+  ],
+  "top10": [
+   {
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H009",
+  "language": "en",
+  "query": "I worked in the income tax office for 30 years, and every July my neighbours in Noida bring me their salary and pension papers to sort out their returns. I would like to do that for a few months a year and be paid for it.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J132"
+  ],
+  "top10": [
+   {
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J039",
+    "title": "Senior citizen pension assistant – salary advance",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J124",
+    "title": "डाकघर बचत योजना एजेंट",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J158",
+    "title": "सरकारी पेन्शन योजना एजंट – त्वरित भरती",
+    "language": "mr",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J073",
+    "title": "Investment partner – guaranteed monthly income",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J142",
+    "title": "YouTube वीडियो लाइक करके कमाई",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H010",
+  "language": "en",
+  "query": "I have done fine white thread work on kurtas and dupattas since I was a girl in Lucknow, and the ladies of my mohalla still give me their pieces. I want to keep doing it at home; I only have a simple phone, not a smartphone.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J092"
+  ],
+  "top10": [
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H011",
+  "language": "en",
+  "query": "My mango avakaya and gongura preparations are famous in our whole family; every summer I make big jars for relatives in Hyderabad. I would like to earn a little by making them in my own kitchen.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J026"
+  ],
+  "top10": [
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J181",
+    "title": "வீட்டு உணவு டிஃபின் சேவை ஒருங்கிணைப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H012",
+  "language": "en",
+  "query": "I taught history at a school near Chandni Chowk for 30 years and I can tell you a story about every haveli and gali in Old Delhi. On weekend mornings I would love to walk slowly with small groups of visitors and share them.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J020"
+  ],
+  "top10": [
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H013",
+  "language": "en",
+  "query": "For 25 years I visited doctors for a pharma company, so I know medicine names, salts and substitutes by heart. I live in Noida and want a sitting job in a chemist shop in the morning.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J113"
+  ],
+  "top10": [
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J168",
+    "title": "ಔಷಧ ಅಂಗಡಿ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J200",
+    "title": "ఫార్మసీ అసిస్టెంట్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J221",
+    "title": "ফার্মেসি সহকারী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J008",
+    "title": "Pharmacy billing and inventory assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H014",
+  "language": "en",
+  "query": "I have stitched blouses and churidars for the women of our street in Coimbatore for 35 years on my own machine. My eyes are still good, and I want regular orders that I can sew at home.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J186"
+  ],
+  "top10": [
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H015",
+  "language": "en",
+  "query": "I have cooked for a joint family of fourteen in Kolkata for forty years, everything from shukto to kosha mangsho, and my daughters-in-law say I explain recipes better than any book. I would like to show young people how to cook our food on weekends.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J098"
+  ],
+  "top10": [
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H016",
+  "language": "en",
+  "query": "I ran the establishment and administration section of a PSU office in Delhi for 26 years, handling files, minutes of meetings, staff tour bookings and supplier bills. I can use email and Excel and want a regular weekday office job in Delhi.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J086"
+  ],
+  "top10": [
+   {
+    "id": "J086",
+    "title": "Office coordinator, NGO head office",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J191",
+    "title": "அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J031",
+    "title": "Office assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J210",
+    "title": "ઓફિસ એડમિન સહાયક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J027",
+    "title": "Office administrator, part-time",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J205",
+    "title": "ഫ്ലാറ്റ് അസോസിയേഷൻ മാനേജർ",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H017",
+  "language": "en",
+  "query": "I taught mathematics and science in a government high school in Mysuru for 30 years, preparing children for the SSLC exam in both Kannada and English medium. I would like to take evening classes for small groups.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J163"
+  ],
+  "top10": [
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H018",
+  "language": "en",
+  "query": "I worked 30 years in the children's ward of a government hospital, giving injections and keeping the immunisation cards of babies; I am a GNM and still registered. I live in Noida and want morning work only.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J071"
+  ],
+  "top10": [
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H019",
+  "language": "en",
+  "query": "I was a translator in the Kerala government secretariat for 28 years, turning orders and circulars from English into Malayalam and back. I can type Malayalam on the computer and want to do this work from home.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J203"
+  ],
+  "top10": [
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J060",
+    "title": "Proofreader, Marathi publications",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H020",
+  "language": "en",
+  "query": "I kept the seva receipts and daily cash of a temple in Udupi for 20 years and speak Kannada and Tulu. We have now moved to Mangaluru and I want a similar morning job.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J166"
+  ],
+  "top10": [
+   {
+    "id": "J166",
+    "title": "ದೇವಸ್ಥಾನ ಕಚೇರಿ ಗುಮಾಸ್ತ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J017",
+    "title": "Temple trust office administrator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J088",
+    "title": "Dharamshala manager",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J185",
+    "title": "கோயில் அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J114",
+    "title": "मंदिर ट्रस्ट प्रशासक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J012",
+    "title": "Gurudwara and community kitchen accounts volunteer-coordinator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H021",
+  "language": "en",
+  "query": "I was a bank branch manager in villages around Mysuru for many years. It hurts me to see women lose their savings to phone frauds, so I want to teach self-help group women in simple Kannada about saving, loans and staying safe.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J160"
+  ],
+  "top10": [
+   {
+    "id": "J160",
+    "title": "ಆರ್ಥಿಕ ಸಾಕ್ಷರತಾ ತರಬೇತುದಾರ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J040",
+    "title": "Self-help group and microfinance mentor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J161",
+    "title": "ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಸಾಲ ವಸೂಲಾತಿ ಮತ್ತು ಗುಂಪು ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J153",
+    "title": "उद्योजक मार्गदर्शक (मेंटर)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J075",
+    "title": "NGO field coordinator, women's livelihood",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J089",
+    "title": "Post office small savings agent",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H022",
+  "language": "en",
+  "query": "I checked cloth for defects at a silk mill in Mysuru for 30 years, so I have a sharp eye for faults. My knees are gone and I cannot stand for long, so I need a job where I can sit.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J038"
+  ],
+  "top10": [
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J137",
+    "title": "फैक्ट्री मशीन ऑपरेटर (रात की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J068",
+    "title": "Incoming material inspector (part-time)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J155",
+    "title": "गोदाम हमाल / माल चढ-उतार कामगार",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 0.0,
+  "recall@5": 0.0,
+  "recall@10": 0.0,
+  "mrr@10": 0.0,
+  "ndcg@10": 0.0
+ },
+ {
+  "id": "H023",
+  "language": "en",
+  "query": "I was a sub-editor at a Marathi daily in Pune for 32 years, correcting copy with a red pen every night. I never learnt computers or smartphones, but my Marathi is still perfect.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J060"
+  ],
+  "top10": [
+   {
+    "id": "J060",
+    "title": "Proofreader, Marathi publications",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H024",
+  "language": "en",
+  "query": "I was a telephone operator at the BSNL exchange in Kolkata for 30 years and I speak Bengali and Hindi clearly. I cannot travel any more because of my health, so I want some calling work I can do from my own home.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J222"
+  ],
+  "top10": [
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J222",
+    "title": "টেলিকলার (ঘর থেকে)",
+    "language": "bn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J036",
+    "title": "Telecaller for clinic appointments",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J123",
+    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J187",
+    "title": "டெலிகாலர் (வாடிக்கையாளர் சேவை)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.333,
+  "ndcg@10": 0.5
+ },
+ {
+  "id": "H025",
+  "language": "en",
+  "query": "I taught Hindi and Sanskrit at an inter college in Lucknow for 33 years. I would happily teach children again a few evenings a week, at their home or even over video if someone shows me how.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J047",
+   "J130"
+  ],
+  "top10": [
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H026",
+  "language": "hi",
+  "query": "मैंने सरकारी अस्पताल में 30 साल GNM नर्स का काम किया, बच्चों के वार्ड में टीके भी लगाती थी। अब नोएडा में बेटे के पास रहती हूँ और सुबह के कुछ घंटे क्लिनिक में काम करना चाहती हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J071"
+  ],
+  "top10": [
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J221",
+    "title": "ফার্মেসি সহকারী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H027",
+  "language": "hi",
+  "query": "मैं लखनऊ की हूँ, 35 साल से घर पर चिकनकारी की कढ़ाई करती आई हूँ। अब भी घर बैठे ही कढ़ाई का काम चाहिए, बाहर जाना मुश्किल है।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J092"
+  ],
+  "top10": [
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H028",
+  "language": "hi",
+  "query": "मैं आयकर विभाग से रिटायर्ड इंस्पेक्टर हूँ, Form 16 और रिटर्न की जाँच बरसों की है। नोएडा में रहता हूँ, सीज़न में कुछ महीने ITR बनाने का काम मिल जाए तो अच्छा।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J132"
+  ],
+  "top10": [
+   {
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J215",
+    "title": "হিসাবরক্ষক (Tally / GST)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H029",
+  "language": "hi",
+  "query": "केंद्रीय विद्यालय में 28 साल हिंदी और संस्कृत पढ़ाया है। गोमती नगर, लखनऊ में रहती हूँ, शाम को बच्चों को घर पर पढ़ाना चाहूँगी।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J047"
+  ],
+  "top10": [
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H030",
+  "language": "hi",
+  "query": "जिला अस्पताल के दवा भंडार में फार्मासिस्ट था, D.Pharm किया है। लखनऊ में ही किसी दवा की दुकान पर बैठकर सुबह की पाली में काम चाहिए।",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J053"
+  ],
+  "top10": [
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J200",
+    "title": "ఫార్మసీ అసిస్టెంట్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J221",
+    "title": "ফার্মেসি সহকারী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J168",
+    "title": "ಔಷಧ ಅಂಗಡಿ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J008",
+    "title": "Pharmacy billing and inventory assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H031",
+  "language": "hi",
+  "query": "मैंने 32 साल इतिहास पढ़ाया है और पुरानी दिल्ली की गलियों की कहानियाँ मुझे ज़बानी याद हैं। हफ्ते के आख़िर में सुबह पर्यटकों को घुमाने का काम मिले तो बढ़िया।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J020"
+  ],
+  "top10": [
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H032",
+  "language": "hi",
+  "query": "मैं डाकिया था, 33 साल जयपुर में चिट्ठियाँ और मनीऑर्डर बाँटे, मोहल्ले के सब लोग मुझे जानते हैं। अब अपने इलाके में ही RD और बचत खाते का कुछ काम करना चाहता हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J089"
+  ],
+  "top10": [
+   {
+    "id": "J089",
+    "title": "Post office small savings agent",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J124",
+    "title": "डाकघर बचत योजना एजेंट",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J042",
+    "title": "Customer relationship executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J073",
+    "title": "Investment partner – guaranteed monthly income",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J160",
+    "title": "ಆರ್ಥಿಕ ಸಾಕ್ಷರತಾ ತರಬೇತುದಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J035",
+    "title": "LIC insurance advisor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J178",
+    "title": "ಬ್ಯಾಂಕ್ ಸಾಲ ಏಜೆಂಟ್ – ತಕ್ಷಣ ನೇಮಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J158",
+    "title": "सरकारी पेन्शन योजना एजंट – त्वरित भरती",
+    "language": "mr",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J161",
+    "title": "ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಸಾಲ ವಸೂಲಾತಿ ಮತ್ತು ಗುಂಪು ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H033",
+  "language": "hi",
+  "query": "मैं MBBS डॉक्टर हूँ, रेलवे अस्पताल से रिटायर हुआ और अब कोलकाता में रहता हूँ। शाम को कुछ घंटे किसी धर्मार्थ क्लिनिक में मरीज़ देखना चाहता हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J077"
+  ],
+  "top10": [
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J079",
+    "title": "Personal driver for senior doctor (day only)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J036",
+    "title": "Telecaller for clinic appointments",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H034",
+  "language": "hi",
+  "query": "बैंक में राजभाषा अधिकारी था, 25 साल सर्कुलर और दस्तावेज़ों का हिंदी-अंग्रेज़ी अनुवाद किया। कंप्यूटर पर यूनिकोड हिंदी टाइप कर लेता हूँ, घर से अनुवाद का काम चाहिए।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J028",
+   "J117"
+  ],
+  "top10": [
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 0.877
+ },
+ {
+  "id": "H035",
+  "language": "hi",
+  "query": "मैं SBI से ब्रांच मैनेजर रिटायर हुआ हूँ, लखनऊ में रहता हूँ। नौजवानों को पढ़ाने का शौक है, शनिवार-रविवार बैंक परीक्षा की तैयारी करवा सकता हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J032"
+  ],
+  "top10": [
+   {
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J178",
+    "title": "ಬ್ಯಾಂಕ್ ಸಾಲ ಏಜೆಂಟ್ – ತಕ್ಷಣ ನೇಮಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J160",
+    "title": "ಆರ್ಥಿಕ ಸಾಕ್ಷರತಾ ತರಬೇತುದಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J040",
+    "title": "Self-help group and microfinance mentor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H036",
+  "language": "hi",
+  "query": "गुड़गाँव के एक स्कूल में 30 साल हेड क्लर्क रहा, फीस, दाखिले और TC सब मैं ही देखता था। अब सुबह की पाली में स्कूल ऑफिस का काम मिल जाए तो ठीक।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J133"
+  ],
+  "top10": [
+   {
+    "id": "J133",
+    "title": "स्कूल प्रशासनिक सहायक",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J115",
+    "title": "NGO फील्ड कोऑर्डिनेटर (शिक्षा कार्यक्रम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J084",
+    "title": "Daytime school van driver",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H037",
+  "language": "hi",
+  "query": "मैंने अपने तीन पोते-पोतियों को छोटे से पाला है, बच्चों को खाना खिलाना, कहानी सुनाना और सुलाना मुझे अच्छे से आता है। गुरुग्राम में सुबह के समय किसी क्रेच में काम करना चाहती हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J085"
+  ],
+  "top10": [
+   {
+    "id": "J085",
+    "title": "Daycare helper, creche",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J052",
+    "title": "After-school care companion",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J096",
+    "title": "Primary school activity assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J019",
+    "title": "Caregiver for elderly lady, daytime",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J084",
+    "title": "Daytime school van driver",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J115",
+    "title": "NGO फील्ड कोऑर्डिनेटर (शिक्षा कार्यक्रम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J218",
+    "title": "বয়স্কদের সঙ্গী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J121",
+    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H038",
+  "language": "hi",
+  "query": "सरकारी इंटर कॉलेज से रिटायर्ड प्रधानाचार्य हूँ, बोर्ड परीक्षाओं में कई बार केंद्र अधीक्षक रहा। नोएडा में रहता हूँ, कभी-कभार छुट्टी के दिन परीक्षा में निगरानी का काम कर सकता हूँ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J074"
+  ],
+  "top10": [
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H039",
+  "language": "hi",
+  "query": "मैं तहसील और रजिस्ट्री दफ़्तर में 30 साल बाबू रहा, बैनामे और खसरा-खतौनी जाँचना रोज़ का काम था। अब बेटे के पास बेंगलुरु आ गया हूँ, वहीं दिन में कुछ घंटे का काम चाहिए।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J014"
+  ],
+  "top10": [
+   {
+    "id": "J014",
+    "title": "Property document verification assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J079",
+    "title": "Personal driver for senior doctor (day only)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J168",
+    "title": "ಔಷಧ ಅಂಗಡಿ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J080",
+    "title": "Legal documentation assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J133",
+    "title": "स्कूल प्रशासनिक सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H040",
+  "language": "hi",
+  "query": "यूपी पुलिस से सब-इंस्पेक्टर रिटायर हुआ हूँ, लखनऊ में रहता हूँ। घुटनों की वजह से ज़्यादा खड़ा नहीं रह सकता, दिन में गार्डों की निगरानी और रिपोर्ट लिखने वाला काम ठीक रहेगा।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J111"
+  ],
+  "top10": [
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J111",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J102",
+    "title": "बस डिपो/स्टेशन टिकट काउंटर पर्यवेक्षक (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J216",
+    "title": "গুদাম লোডিং কর্মী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H041",
+  "language": "mr",
+  "query": "मी ३० वर्षे मराठी शाळेत शिक्षक होतो आणि वर्तमानपत्रात स्तंभही लिहायचो. पुण्यात राहतो, घरी बसून मराठी पुस्तकांचं मुद्रितशोधन करायला आवडेल.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J060"
+  ],
+  "top10": [
+   {
+    "id": "J060",
+    "title": "Proofreader, Marathi publications",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H042",
+  "language": "mr",
+  "query": "मी पुण्यात बालवाडी आणि पहिली-दुसरीच्या मुलांना २५ वर्षे शिकवलं, गोष्टी सांगणं आणि हस्तकला माझी आवड आहे. आता सकाळी काही तास लहान मुलांसोबत काम करायचं आहे.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J096"
+  ],
+  "top10": [
+   {
+    "id": "J096",
+    "title": "Primary school activity assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J085",
+    "title": "Daycare helper, creche",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J052",
+    "title": "After-school care companion",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J084",
+    "title": "Daytime school van driver",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J127",
+    "title": "योग शिक्षक (सुबह की कक्षा)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H043",
+  "language": "mr",
+  "query": "नाशिकला ३५ वर्षे द्राक्ष आणि भाजीपाल्याची शेती केली. आता मुलाकडे पुण्यात राहतो, लोकांच्या गच्चीवर बाग कशी करायची याचा सल्ला देऊ शकतो.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J061"
+  ],
+  "top10": [
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J172",
+    "title": "ಕೃಷಿ ಸಲಹೆಗಾರ (ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J201",
+    "title": "వ్యవసాయ సలహాదారు",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J015",
+    "title": "Krishi helpline expert (phone advisory)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J170",
+    "title": "ನರ್ಸರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J037",
+    "title": "Nursery supervisor, plant nursery",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J129",
+    "title": "कृषि सलाहकार (किसान उत्पादक संगठन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J091",
+    "title": "Agricultural advisor for farmer producer group",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H044",
+  "language": "mr",
+  "query": "मी नागपूरला एका धान्य व्यापाऱ्याकडे २० वर्षे लेखापाल होतो, टॅली आणि GST रिटर्न भरता येतात. आता दुपारपर्यंत ऑफिसमध्ये बसून हिशोबाचं काम हवं आहे.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J148"
+  ],
+  "top10": [
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J106",
+    "title": "अकाउंट्स असिस्टेंट (टैली/GST)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J215",
+    "title": "হিসাবরক্ষক (Tally / GST)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J184",
+    "title": "கணக்காளர் (Tally / GST)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J078",
+    "title": "Accounts executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H045",
+  "language": "mr",
+  "query": "बँक ऑफ महाराष्ट्रमधून शाखा व्यवस्थापक म्हणून निवृत्त झाले, बचत गटांना आणि छोट्या उद्योजिकांना कर्ज दिलं आहे. पुण्यात राहते, महिला उद्योजकांना मार्गदर्शन करायला आवडेल.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J044",
+   "J153"
+  ],
+  "top10": [
+   {
+    "id": "J153",
+    "title": "उद्योजक मार्गदर्शक (मेंटर)",
+    "language": "mr",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J040",
+    "title": "Self-help group and microfinance mentor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J161",
+    "title": "ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಸಾಲ ವಸೂಲಾತಿ ಮತ್ತು ಗುಂಪು ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J160",
+    "title": "ಆರ್ಥಿಕ ಸಾಕ್ಷರತಾ ತರಬೇತುದಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J159",
+    "title": "ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ ಸಾಲ ವಸೂಲಾತಿ ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J089",
+    "title": "Post office small savings agent",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J073",
+    "title": "Investment partner – guaranteed monthly income",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H046",
+  "language": "mr",
+  "query": "मी सैन्यातून कर्नल म्हणून निवृत्त झालो, आता बेंगळुरूला मुलीकडे राहतो. तरुण मॅनेजर्सना नेतृत्व आणि शिस्त याबद्दल माझे अनुभव सांगायला आवडतील.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J033"
+  ],
+  "top10": [
+   {
+    "id": "J033",
+    "title": "Leadership mentor for young managers (ex-army officer)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J063",
+    "title": "Back-office executive – refundable security deposit",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J076",
+    "title": "Housing society manager",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J109",
+    "title": "हाउसिंग सोसाइटी मैनेजर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H047",
+  "language": "mr",
+  "query": "नाशिकमधल्या दवाखान्यात १५ वर्षे स्वागत कक्षावर काम केलं, रुग्णांची नोंद आणि फी पावती करायचे. आता संध्याकाळी बसून करता येईल असं काम पाहिजे.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J154"
+  ],
+  "top10": [
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J093",
+    "title": "Front desk receptionist, dental clinic",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J131",
+    "title": "क्लिनिक रिसेप्शन और अपॉइंटमेंट सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J200",
+    "title": "ఫార్మసీ అసిస్టెంట్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H048",
+  "language": "mr",
+  "query": "मी NTPC मध्ये ३२ वर्षे बॉयलर आणि इलेक्ट्रिकल सुरक्षा विभागात इंजिनिअर होतो. आता हैदराबादला स्थायिक झालोय, महिन्यातून काही दिवस सल्लागार म्हणून काम करू शकतो.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J002"
+  ],
+  "top10": [
+   {
+    "id": "J002",
+    "title": "Ex-PSU engineer as plant safety consultant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J063",
+    "title": "Back-office executive – refundable security deposit",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J068",
+    "title": "Incoming material inspector (part-time)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H049",
+  "language": "mr",
+  "query": "घरी ४० वर्षे लोणची, पापड आणि कुरडया बनवते, सगळ्या नातेवाईकांना माझंच लोणचं लागतं. आता हैदराबादला मुलीकडे असते, घरूनच हे काम करायचं आहे.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J026"
+  ],
+  "top10": [
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J181",
+    "title": "வீட்டு உணவு டிஃபின் சேவை ஒருங்கிணைப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J038",
+    "title": "Food quality checker, packaged snacks",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H050",
+  "language": "mr",
+  "query": "मुंबईच्या महापालिका रुग्णालयात ३० वर्षे स्टाफ नर्स होते, इंजेक्शन, ड्रेसिंग, BP सगळं करते. आता फक्त सकाळी चार तास एखाद्या क्लिनिकमध्ये काम हवं.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J128"
+  ],
+  "top10": [
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J221",
+    "title": "ফার্মেসি সহকারী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H051",
+  "language": "kn",
+  "query": "ನಾನು ಮೂವತ್ತು ವರ್ಷ ಉಪನೋಂದಣಾಧಿಕಾರಿ ಕಚೇರಿಯಲ್ಲಿ ಗುಮಾಸ್ತನಾಗಿದ್ದೆ, ಕ್ರಯಪತ್ರ, EC ಎಲ್ಲಾ ದಿನಾ ಪರಿಶೀಲಿಸ್ತಿದ್ದೆ. ಈಗ ಬೆಂಗಳೂರಿನಲ್ಲಿ ವಾರದ ದಿನಗಳಲ್ಲಿ ಕೆಲವು ಗಂಟೆ ಮಾತ್ರ, ಕುಳಿತು ಮಾಡುವ ದಾಖಲೆ ಪರಿಶೀಲನೆ ಕೆಲಸ ಸಿಕ್ಕರೆ ಸಾಕು.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J014"
+  ],
+  "top10": [
+   {
+    "id": "J014",
+    "title": "Property document verification assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J080",
+    "title": "Legal documentation assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J144",
+    "title": "बैंक KYC सत्यापन सहायक (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J191",
+    "title": "அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J038",
+    "title": "Food quality checker, packaged snacks",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H052",
+  "language": "kn",
+  "query": "ನಾನು ಸೇನೆಯಲ್ಲಿ ಮೇಜರ್ ಆಗಿ ಇಪ್ಪತ್ತು ವರ್ಷ ಸೇವೆ ಸಲ್ಲಿಸಿ ನಿವೃತ್ತನಾದೆ, ಯುವ ಅಧಿಕಾರಿಗಳಿಗೆ ತರಬೇತಿ ಕೊಡುವುದು ನನಗೆ ತುಂಬಾ ಇಷ್ಟ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ತಿಂಗಳಿಗೆ ಕೆಲವು ಬಾರಿ ನಾಯಕತ್ವ, ಶಿಸ್ತು ಬಗ್ಗೆ ಮಾತಾಡುವ ಕೆಲಸ ಇದ್ದರೆ ಹೇಳಿ; ಸೆಕ್ಯೂರಿಟಿ ಕೆಲಸ ಬೇಡ.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J033"
+  ],
+  "top10": [
+   {
+    "id": "J033",
+    "title": "Leadership mentor for young managers (ex-army officer)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J032",
+    "title": "Bank exam coaching faculty, quantitative aptitude",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J127",
+    "title": "योग शिक्षक (सुबह की कक्षा)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J171",
+    "title": "ಯೋಗ ಶಿಕ್ಷಕ (ಹಿರಿಯ ನಾಗರಿಕರ ತಂಡ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J206",
+    "title": "യോഗ പരിശീലകൻ (മുതിർന്ന പൗരന്മാർക്ക്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H053",
+  "language": "kn",
+  "query": "ನಾನು ಗೊಬ್ಬರ ಕಂಪನಿಯಲ್ಲಿ ಕೃಷಿ ಅಧಿಕಾರಿಯಾಗಿ 28 ವರ್ಷ ರೈತರ ಜೊತೆ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ, ಬೆಳೆ, ಬೀಜ, ಗೊಬ್ಬರದ ಬಗ್ಗೆ ಚೆನ್ನಾಗಿ ಗೊತ್ತು. ಮಂಡಿ ನೋವಿನಿಂದ ಹೊಲ ತಿರುಗಾಟ ಆಗಲ್ಲ, ಮನೆಯಲ್ಲೇ ಕೂತು ಫೋನ್‌ನಲ್ಲಿ ರೈತರಿಗೆ ಸಲಹೆ ಕೊಡುವ ಕೆಲಸ ಬೇಕು.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J015"
+  ],
+  "top10": [
+   {
+    "id": "J172",
+    "title": "ಕೃಷಿ ಸಲಹೆಗಾರ (ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J091",
+    "title": "Agricultural advisor for farmer producer group",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J015",
+    "title": "Krishi helpline expert (phone advisory)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J129",
+    "title": "कृषि सलाहकार (किसान उत्पादक संगठन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J201",
+    "title": "వ్యవసాయ సలహాదారు",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J170",
+    "title": "ನರ್ಸರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J161",
+    "title": "ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಸಾಲ ವಸೂಲಾತಿ ಮತ್ತು ಗುಂಪು ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.333,
+  "ndcg@10": 0.5
+ },
+ {
+  "id": "H054",
+  "language": "kn",
+  "query": "ನಾನು ಮೈಸೂರಿನವಳು, ಮೂವತ್ತು ವರ್ಷ ಮಣ್ಣಿನ ಗೊಂಬೆ, ಕಾಗದದ ಕರಕುಶಲ ವಸ್ತುಗಳನ್ನು ಮಾಡಿ ಮಾರುತ್ತಿದ್ದೆ. ವಾರಾಂತ್ಯದಲ್ಲಿ ಮಕ್ಕಳಿಗೆ ಈ ಕಲೆ ಕಲಿಸುವ ಅವಕಾಶ ಇದ್ದರೆ ಖುಷಿಯಾಗುತ್ತೆ.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J004"
+  ],
+  "top10": [
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J096",
+    "title": "Primary school activity assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J085",
+    "title": "Daycare helper, creche",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H055",
+  "language": "kn",
+  "query": "ಮೈಸೂರಿನ ಬಿಸ್ಕತ್ ಫ್ಯಾಕ್ಟರಿಯ ಪ್ಯಾಕಿಂಗ್ ವಿಭಾಗದಲ್ಲಿ 22 ವರ್ಷ ಕೆಲಸ ಮಾಡಿದ್ದೇನೆ, ಪ್ಯಾಕೆಟ್ ತೂಕ, ಸೀಲ್, ಎಕ್ಸ್‌ಪೈರಿ ದಿನಾಂಕ ಎಲ್ಲಾ ನೋಡ್ತಿದ್ದೆ. ಈಗ ಭಾರ ಎತ್ತೋಕೆ ಆಗಲ್ಲ, ಕುಳಿತು ಮಾಡುವ ಬೆಳಗಿನ ಪಾಳಿ ಕೆಲಸ ಬೇಕು.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J038"
+  ],
+  "top10": [
+   {
+    "id": "J137",
+    "title": "फैक्ट्री मशीन ऑपरेटर (रात की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J216",
+    "title": "গুদাম লোডিং কর্মী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J022",
+    "title": "Night shift warehouse picker",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J134",
+    "title": "गोदाम लोडिंग-अनलोडिंग सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J038",
+    "title": "Food quality checker, packaged snacks",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J176",
+    "title": "ಗೋದಾಮು ಲೋಡಿಂಗ್ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J059",
+    "title": "Loading and unloading helper, warehouse",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J155",
+    "title": "गोदाम हमाल / माल चढ-उतार कामगार",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J188",
+    "title": "கட்டுமான தள உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.2,
+  "ndcg@10": 0.387
+ },
+ {
+  "id": "H056",
+  "language": "kn",
+  "query": "ನಾನು ಪೊಲೀಸ್ ಇಲಾಖೆಯಲ್ಲಿ ಹೆಡ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ ಆಗಿ ನಿವೃತ್ತನಾದೆ, ಮಂಗಳೂರಿನಲ್ಲೇ ಮನೆ ಇದೆ. ರಾತ್ರಿ ಡ್ಯೂಟಿ ಬೇಡ, ಹಗಲು ಹೊತ್ತು ಗಾರ್ಡ್‌ಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ಮೇಲ್ವಿಚಾರಣೆ ಕೆಲಸ ಸಿಕ್ಕರೆ ಒಳ್ಳೆಯದು.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J165"
+  ],
+  "top10": [
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J110",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली) – भूतपूर्व सैनिक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J111",
+    "title": "सुरक्षा पर्यवेक्षक (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J079",
+    "title": "Personal driver for senior doctor (day only)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J109",
+    "title": "हाउसिंग सोसाइटी मैनेजर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H057",
+  "language": "kn",
+  "query": "ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕಿನಲ್ಲಿ 30 ವರ್ಷ ಕ್ಯಾಷಿಯರ್ ಮತ್ತು ಫೀಲ್ಡ್ ಆಫೀಸರ್ ಆಗಿದ್ದೆ, ಹಳ್ಳಿ ಹೆಂಗಸರಿಗೆ ಉಳಿತಾಯ, ಬಡ್ಡಿ ಲೆಕ್ಕ ಎಲ್ಲಾ ಸರಳವಾಗಿ ತಿಳಿಸಿಕೊಡ್ತಿದ್ದೆ. ಈಗ ಮೈಸೂರಿನಲ್ಲಿ ವಾರಕ್ಕೆ ಎರಡು ಮೂರು ದಿನ ಅಂಥದೇ ತಿಳುವಳಿಕೆ ಕೊಡುವ ಕೆಲಸ ಮಾಡಬೇಕು ಅಂತ ಆಸೆ.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J160"
+  ],
+  "top10": [
+   {
+    "id": "J160",
+    "title": "ಆರ್ಥಿಕ ಸಾಕ್ಷರತಾ ತರಬೇತುದಾರ",
+    "language": "kn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J161",
+    "title": "ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಸಾಲ ವಸೂಲಾತಿ ಮತ್ತು ಗುಂಪು ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J040",
+    "title": "Self-help group and microfinance mentor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J101",
+    "title": "स्वयं सहायता समूह (SHG) माइक्रोफाइनेंस मेंटर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J153",
+    "title": "उद्योजक मार्गदर्शक (मेंटर)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J089",
+    "title": "Post office small savings agent",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J042",
+    "title": "Customer relationship executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J159",
+    "title": "ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ ಸಾಲ ವಸೂಲಾತಿ ಸಲಹೆಗಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H058",
+  "language": "kn",
+  "query": "ಜಯನಗರದ ಒಂದು ಡಾಕ್ಟರ್ ಕ್ಲಿನಿಕ್‌ನಲ್ಲಿ 18 ವರ್ಷ ರಿಸೆಪ್ಷನ್‌ನಲ್ಲಿ ಕೂತು ರೋಗಿಗಳ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್, ಫೀಸ್ ರಸೀದಿ ಎಲ್ಲಾ ನೋಡ್ಕೊಳ್ತಿದ್ದೆ. ಬೆಂಗಳೂರಿನಲ್ಲೇ ಅದೇ ತರಹ ಕುಳಿತು ಮಾಡುವ ರಿಸೆಪ್ಷನ್ ಕೆಲಸ ಬೇಕು.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J093"
+  ],
+  "top10": [
+   {
+    "id": "J093",
+    "title": "Front desk receptionist, dental clinic",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J131",
+    "title": "क्लिनिक रिसेप्शन और अपॉइंटमेंट सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J179",
+    "title": "ಕ್ಲಿನಿಕ್ ಸ್ವಾಗತಕಾರ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J168",
+    "title": "ಔಷಧ ಅಂಗಡಿ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J036",
+    "title": "Telecaller for clinic appointments",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J065",
+    "title": "Front office receptionist",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J006",
+    "title": "Data entry operator, hospital records",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H059",
+  "language": "ta",
+  "query": "நான் 30 வருடம் ஒரு தமிழ் நாளிதழில் துணை ஆசிரியராக இருந்தேன், தமிழும் ஆங்கிலமும் நன்றாகத் தெரியும். இப்போது வீட்டிலிருந்தே கம்ப்யூட்டரில் பிழை திருத்தம், சினிமா சப்டைட்டில் சரிபார்ப்பு போன்ற வேலை கிடைத்தால் நல்லது.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J016",
+   "J195"
+  ],
+  "top10": [
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J060",
+    "title": "Proofreader, Marathi publications",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H060",
+  "language": "ta",
+  "query": "BSNL வாடிக்கையாளர் சேவை மையத்தில் 25 வருடம் போனில் புகார்களைக் கேட்டு தீர்த்து வைத்தேன். வீட்டில் லேப்டாப் இருக்கிறது, காலை நேரத்தில் மட்டும் வீட்டிலிருந்தே தமிழில் போன் அழைப்புகளை எடுக்கும் வேலை வேண்டும்.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J100"
+  ],
+  "top10": [
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J123",
+    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J222",
+    "title": "টেলিকলার (ঘর থেকে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J187",
+    "title": "டெலிகாலர் (வாடிக்கையாளர் சேவை)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J036",
+    "title": "Telecaller for clinic appointments",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J015",
+    "title": "Krishi helpline expert (phone advisory)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H061",
+  "language": "ta",
+  "query": "நான் இந்தியன் வங்கியில் 32 வருடம் அதிகாரியாக இருந்து ஓய்வு பெற்றேன், கணக்கு, வங்கி சமன்செய்தல், Tally எல்லாம் தெரியும். சென்னையில் திங்கள் முதல் வெள்ளி வரை பகல் நேரத்தில் கணக்கு வேலை செய்ய விரும்புகிறேன்.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J083"
+  ],
+  "top10": [
+   {
+    "id": "J178",
+    "title": "ಬ್ಯಾಂಕ್ ಸಾಲ ಏಜೆಂಟ್ – ತಕ್ಷಣ ನೇಮಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J184",
+    "title": "கணக்காளர் (Tally / GST)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J042",
+    "title": "Customer relationship executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J144",
+    "title": "बैंक KYC सत्यापन सहायक (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J078",
+    "title": "Accounts executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H062",
+  "language": "ta",
+  "query": "மயிலாப்பூரில் 15 வருடம் சொந்தமாக மெஸ் நடத்தினேன், மெனு போடுவது, சமையல்காரர்களை வேலை வாங்குவது, மாதக் கணக்கு முடிப்பது எல்லாம் நானே. இப்போது சென்னையில் காலை நேரத்தில் டிஃபின் சேவையை நிர்வகிக்கும் வேலை கிடைத்தால் நல்லது.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J181"
+  ],
+  "top10": [
+   {
+    "id": "J181",
+    "title": "வீட்டு உணவு டிஃபின் சேவை ஒருங்கிணைப்பாளர்",
+    "language": "ta",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J182",
+    "title": "அலுவலக கேன்டீன் மேற்பார்வையாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J078",
+    "title": "Accounts executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J205",
+    "title": "ഫ്ലാറ്റ് അസോസിയേഷൻ മാനേജർ",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H063",
+  "language": "ta",
+  "query": "40 வருடமாக பிளவுஸ், சுடிதார் தைத்து வருகிறேன், வீட்டில் சொந்த மெஷின் இருக்கிறது. கோயம்புத்தூரில் வீட்டிலிருந்தே தைத்துக் கொடுக்கும் ஆர்டர் வேலை வேண்டும்.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J186"
+  ],
+  "top10": [
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H064",
+  "language": "ta",
+  "query": "அரசுப் பள்ளியில் 33 வருடம் ஆங்கிலம் மற்றும் கணக்கு ஆசிரியையாக இருந்தேன். கோயம்புத்தூரில் வீட்டுக்கு அருகில் மாலை நேரம் பிள்ளைகளுக்கு டியூஷன் எடுக்க ஆசை.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J183"
+  ],
+  "top10": [
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H065",
+  "language": "ta",
+  "query": "சென்னை அரசு மருத்துவமனையின் மருந்து ஸ்டோரில் 26 வருடம் ஸ்டாக் பதிவு, பேட்ச் நம்பர், காலாவதி தேதி எல்லாம் கணினியில் ஏற்றினேன். இப்போது சென்னையில் மதியம் முதல் மாலை வரை உட்கார்ந்து பில் போடும் வேலை கிடைத்தால் போதும்.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J008"
+  ],
+  "top10": [
+   {
+    "id": "J008",
+    "title": "Pharmacy billing and inventory assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J221",
+    "title": "ফার্মেসি সহকারী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J200",
+    "title": "ఫార్మసీ అసిస్టెంట్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J113",
+    "title": "फार्मेसी सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J168",
+    "title": "ಔಷಧ ಅಂಗಡಿ ಸಹಾಯಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J006",
+    "title": "Data entry operator, hospital records",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J058",
+    "title": "Store keeper, small factory",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J108",
+    "title": "रिसेप्शनिस्ट / फ्रंट डेस्क (दिन की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H066",
+  "language": "te",
+  "query": "నేను BHEL లో 34 సంవత్సరాలు ఎలక్ట్రికల్ ఇంజినీర్‌గా పనిచేసి రిటైర్ అయ్యాను, బాయిలర్, ఎలక్ట్రికల్ సేఫ్టీ ఆడిట్లు చేసేవాడిని. హైదరాబాద్‌లో నెలకు కొన్ని రోజులు మాత్రమే కన్సల్టెంట్‌గా పనిచేయాలని ఉంది.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J002"
+  ],
+  "top10": [
+   {
+    "id": "J002",
+    "title": "Ex-PSU engineer as plant safety consultant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J068",
+    "title": "Incoming material inspector (part-time)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J138",
+    "title": "कस्टमर सपोर्ट एग्ज़ीक्यूटिव",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J222",
+    "title": "টেলিকলার (ঘর থেকে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H067",
+  "language": "te",
+  "query": "మా ఇంట్లో ముప్పై ఏళ్లుగా ఆవకాయ, గోంగూర పచ్చళ్లు, అప్పడాలు చేసి బంధువులకు పంపుతుంటాను. హైదరాబాద్‌లో ఇంటి నుంచే పచ్చళ్లు తయారు చేసే పని దొరికితే బాగుంటుంది.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J026"
+  ],
+  "top10": [
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J181",
+    "title": "வீட்டு உணவு டிஃபின் சேவை ஒருங்கிணைப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H068",
+  "language": "te",
+  "query": "నేను నిజాం కాలేజీలో చరిత్ర లెక్చరర్‌గా పనిచేశాను, తెలుగు, ఇంగ్లీష్, హిందీ, ఉర్దూ నాలుగూ మాట్లాడగలను. హైదరాబాద్‌లో మధ్యమధ్యలో కూర్చునే వీలున్న గైడ్ పని, మ్యూజియం లాంటి చోట కావాలి.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J057"
+  ],
+  "top10": [
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H069",
+  "language": "te",
+  "query": "ప్రభుత్వ ప్రాథమిక పాఠశాలలో 30 ఏళ్లు టీచర్‌గా పనిచేశాను, చిన్న పిల్లలంటే చాలా ఇష్టం. హైదరాబాద్‌లో మధ్యాహ్నం తర్వాత స్కూల్ పిల్లలకు హోంవర్క్ చేయించి చూసుకునే పని కావాలి.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J052"
+  ],
+  "top10": [
+   {
+    "id": "J096",
+    "title": "Primary school activity assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 0.0,
+  "recall@5": 0.0,
+  "recall@10": 0.0,
+  "mrr@10": 0.0,
+  "ndcg@10": 0.0
+ },
+ {
+  "id": "H070",
+  "language": "te",
+  "query": "జూనియర్ కాలేజీలో 28 ఏళ్లు ఫిజిక్స్ లెక్చరర్‌గా ఇంటర్ విద్యార్థులకు పాఠాలు చెప్పాను. హైదరాబాద్‌లో సాయంత్రం రెండు గంటలు ట్యూషన్ చెప్పాలని ఉంది.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J196"
+  ],
+  "top10": [
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H071",
+  "language": "ml",
+  "query": "ഞാൻ 30 വർഷം ഹൈസ്കൂളിൽ ഇംഗ്ലീഷ് അധ്യാപികയായിരുന്നു, ഗ്രാമറും ഉച്ചാരണവും നന്നായി പഠിപ്പിക്കും. വീട്ടിൽ ലാപ്ടോപ്പും നല്ല ഇന്റർനെറ്റും ഉണ്ട്, മുതിർന്നവർക്ക് ഓൺലൈനായി ഇംഗ്ലീഷ് ക്ലാസ് എടുക്കാൻ ആഗ്രഹമുണ്ട്.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J011"
+  ],
+  "top10": [
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J024",
+    "title": "Online pranayama and meditation teacher",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H072",
+  "language": "ml",
+  "query": "തൃശ്ശൂരിലെ ഒരു ഹോൾസെയിൽ കടയിൽ 25 വർഷം അക്കൗണ്ടന്റായിരുന്നു, വൗച്ചർ എൻട്രി, ബാങ്ക് റീകൺസിലിയേഷൻ, GST എല്ലാം ചെയ്തിട്ടുണ്ട്. ഇപ്പോൾ വീട്ടിലിരുന്ന് ലാപ്ടോപ്പിൽ ദിവസം കുറച്ച് മണിക്കൂർ കണക്കെഴുതുന്ന ജോലി വേണം.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J095"
+  ],
+  "top10": [
+   {
+    "id": "J095",
+    "title": "Remote bookkeeper for small businesses",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J184",
+    "title": "கணக்காளர் (Tally / GST)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J215",
+    "title": "হিসাবরক্ষক (Tally / GST)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J106",
+    "title": "अकाउंट्स असिस्टेंट (टैली/GST)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H073",
+  "language": "ml",
+  "query": "സെക്രട്ടേറിയറ്റിലെ ഔദ്യോഗിക ഭാഷാ വിഭാഗത്തിൽ 27 വർഷം സർക്കാർ ഉത്തരവുകൾ ഇംഗ്ലീഷിൽ നിന്ന് മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയിരുന്നു. കമ്പ്യൂട്ടറിൽ മലയാളം ടൈപ്പ് ചെയ്യാനറിയാം, വീട്ടിലിരുന്ന് ചെയ്യാവുന്ന വിവർത്തന ജോലി നോക്കുന്നു.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J203"
+  ],
+  "top10": [
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J060",
+    "title": "Proofreader, Marathi publications",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J150",
+    "title": "वाचनालय सहाय्यक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H074",
+  "language": "ml",
+  "query": "കൊച്ചിയിൽ 25 വർഷമായി യോഗയും പ്രാണായാമവും ധ്യാനവും പഠിപ്പിക്കുന്നു. ഇപ്പോൾ യാത്ര ബുദ്ധിമുട്ടാണ്, വീട്ടിലിരുന്ന് ലാപ്ടോപ്പ് വഴി രാവിലെ ഇംഗ്ലീഷിൽ ഓൺലൈൻ പ്രാണായാമ ക്ലാസുകൾ എടുക്കാം.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J024"
+  ],
+  "top10": [
+   {
+    "id": "J024",
+    "title": "Online pranayama and meditation teacher",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J127",
+    "title": "योग शिक्षक (सुबह की कक्षा)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J206",
+    "title": "യോഗ പരിശീലകൻ (മുതിർന്ന പൗരന്മാർക്ക്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J094",
+    "title": "Senior citizens yoga instructor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J171",
+    "title": "ಯೋಗ ಶಿಕ್ಷಕ (ಹಿರಿಯ ನಾಗರಿಕರ ತಂಡ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H075",
+  "language": "ml",
+  "query": "KSEB ഓഫീസിൽ 30 വർഷം ബില്ലിംഗ് ക്ലർക്കായിരുന്നു, Excel-ൽ ടൈപ്പ് ചെയ്യാൻ നല്ല വേഗതയും കൃത്യതയുമുണ്ട്. വീട്ടിൽ കമ്പ്യൂട്ടറും ഇന്റർനെറ്റുമുണ്ട്, വീട്ടിലിരുന്ന് ചെയ്യാവുന്ന ഡാറ്റാ എൻട്രി ജോലി വേണം, പണം മുൻകൂർ അടയ്ക്കേണ്ട തട്ടിപ്പുകൾ വേണ്ട.",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J051"
+  ],
+  "top10": [
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J051",
+    "title": "Data entry from home, survey forms",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J144",
+    "title": "बैंक KYC सत्यापन सहायक (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J141",
+    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J054",
+    "title": "Data entry operator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J217",
+    "title": "ঘরে বসে ডেটা এন্ট্রি – দৈনিক ₹5,000",
+    "language": "bn",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J006",
+    "title": "Data entry operator, hospital records",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H076",
+  "language": "bn",
+  "query": "আমি হাওড়ায় থাকি, তিরিশ বছর ধরে পাড়ার মেয়েদের ব্লাউজ আর কুর্তি সেলাই করেছি। এখন হাঁটুতে ব্যথা, তাই বাড়িতে বসে নিজের মেশিনে সেলাইয়ের কাজ চাই।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J220"
+  ],
+  "top10": [
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J137",
+    "title": "फैक्ट्री मशीन ऑपरेटर (रात की पाली)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H077",
+  "language": "bn",
+  "query": "আমি পঁচিশ বছর একটা বিমা কোম্পানির অফিসে গ্রাহকদের ফোন করে প্রিমিয়ামের কথা মনে করিয়ে দিতাম। এখন বাইরে যেতে পারি না, বাড়ি থেকে সাধারণ ফোনে দিনে কয়েক ঘণ্টা কাজ করতে চাই। বাংলা আর হিন্দি দুটোই বলতে পারি।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J222"
+  ],
+  "top10": [
+   {
+    "id": "J123",
+    "title": "टेलीकॉलर (हिंदी) – बीमा नवीनीकरण",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J222",
+    "title": "টেলিকলার (ঘর থেকে)",
+    "language": "bn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J187",
+    "title": "டெலிகாலர் (வாடிக்கையாளர் சேவை)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J036",
+    "title": "Telecaller for clinic appointments",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J100",
+    "title": "Tamil voice support, work from home",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J046",
+    "title": "Kannada customer support executive",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H078",
+  "language": "bn",
+  "query": "সারা জীবন যৌথ পরিবারে কুড়ি-পঁচিশ জনের রান্না করেছি — শুক্তো, মাছের ঝোল, পায়েস সব হাতে শেখা। কলকাতায় সপ্তাহের শেষে কাউকে বাঙালি রান্না শেখাতে পারলে খুব ভালো লাগবে।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J098"
+  ],
+  "top10": [
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H079",
+  "language": "bn",
+  "query": "চালের আড়তে ত্রিশ বছর হিসাবের খাতা আর পরে Tally-তে কাজ করেছি, GST রিটার্নও আমিই দিতাম। এখন অর্ধেক বেলার কাজ চাই, হাওড়ায় বাড়ির কাছে হলে ভালো, না হলে বাড়িতে নিজের ল্যাপটপে করতেও পারি।",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J095",
+   "J215"
+  ],
+  "top10": [
+   {
+    "id": "J215",
+    "title": "হিসাবরক্ষক (Tally / GST)",
+    "language": "bn",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J162",
+    "title": "GST ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಸಹಾಯಕ (ಅರೆಕಾಲಿಕ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J184",
+    "title": "கணக்காளர் (Tally / GST)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J106",
+    "title": "अकाउंट्स असिस्टेंट (टैली/GST)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J090",
+    "title": "Part-time GST bookkeeping assistant for kirana store",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J095",
+    "title": "Remote bookkeeper for small businesses",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 0.5,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 0.79
+ },
+ {
+  "id": "H080",
+  "language": "bn",
+  "query": "আমি উত্তর ২৪ পরগনার একটা সরকারি স্কুলের প্রধান শিক্ষক ছিলাম, মিড-ডে মিলের খাতা আর রান্নার তদারকিও দেখতাম। অবসরের পর কলকাতায় থাকি; স্কুলে স্কুলে ঘুরে কাজ দেখাশোনার মতো কিছু পেলে করব, গাড়ির ব্যবস্থা থাকলে ভালো।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J082"
+  ],
+  "top10": [
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J084",
+    "title": "Daytime school van driver",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 0.0,
+  "recall@5": 0.0,
+  "recall@10": 0.0,
+  "mrr@10": 0.0,
+  "ndcg@10": 0.0
+ },
+ {
+  "id": "H081",
+  "language": "bn",
+  "query": "সরকারি হাসপাতালে মেডিসিন বিভাগে পঁয়ত্রিশ বছর ডাক্তারি করে অবসর নিয়েছি, MBBS রেজিস্ট্রেশন এখনও চালু। কলকাতায় সন্ধ্যার দিকে কয়েক ঘণ্টা রোগী দেখতে চাই, দাতব্য চিকিৎসালয় হলে আরও ভালো।",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J077"
+  ],
+  "top10": [
+   {
+    "id": "J077",
+    "title": "Retired doctor for evening OPD",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J128",
+    "title": "सेवानिवृत्त नर्स – क्लिनिक पाली",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J055",
+    "title": "Bengali-speaking helpline associate",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J202",
+    "title": "ക്ലിനിക് നഴ്സ് (പകൽ ഷിഫ്റ്റ്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J213",
+    "title": "হোম-হেলথ ভিজিট নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J212",
+    "title": "পার্ট-টাইম ক্লিনিক নার্স",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J154",
+    "title": "स्वागत कक्ष सहाय्यक (दवाखाना)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J053",
+    "title": "Pharmacy assistant (retired pharmacists welcome)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J041",
+    "title": "Day security supervisor, hospital",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H082",
+  "language": "gu",
+  "query": "હું અમદાવાદની ગુજરાતી માધ્યમની શાળામાં 32 વર્ષ ગણિત ભણાવતો હતો. હવે સાંજે બે કલાક નાના બાળકોના બેચને ટ્યુશન આપવું છે, ઘરની નજીક હોય તો સારું.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J209"
+  ],
+  "top10": [
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J103",
+    "title": "गणित और विज्ञान ट्यूटर (कक्षा 6-10)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J163",
+    "title": "ಗಣಿತ ಮತ್ತು ವಿಜ್ಞಾನ ಮನೆಪಾಠ ಶಿಕ್ಷಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J146",
+    "title": "गणित शिक्षक (मराठी माध्यम, इयत्ता ५ ते १०)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J013",
+    "title": "Maths and science tutor, Classes 8-10",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H083",
+  "language": "gu",
+  "query": "સુરતની એક કાપડ મિલની ઓફિસમાં 28 વર્ષ ક્લાર્ક હતો - ફાઇલો, પત્રો, હાજરી પત્રક બધું હું સંભાળતો. Excel થોડું આવડે છે. સુરતમાં જ ઓફિસમાં બેસીને કરવાનું કામ જોઈએ છે.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J210"
+  ],
+  "top10": [
+   {
+    "id": "J191",
+    "title": "அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J210",
+    "title": "ઓફિસ એડમિન સહાયક",
+    "language": "gu",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J051",
+    "title": "Data entry from home, survey forms",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J139",
+    "title": "ऑफिस असिस्टेंट – फ्रेशर्स",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J031",
+    "title": "Office assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J199",
+    "title": "బ్యాక్ ఆఫీస్ ఉద్యోగం – సెక్యూరిటీ డిపాజిట్ తప్పనిసరి",
+    "language": "te",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H084",
+  "language": "gu",
+  "query": "છેલ્લા દસ વર્ષથી હું અમદાવાદના એક વૃદ્ધાશ્રમમાં સ્વયંસેવક છું - ભજન સંધ્યા, આરોગ્ય શિબિર અને સ્વયંસેવકોના વારા ગોઠવું છું. હવે આ જ કામ થોડા પગાર સાથે, દિવસના સમયમાં કરવું છે.",
+  "cross_lingual": false,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J211"
+  ],
+  "top10": [
+   {
+    "id": "J211",
+    "title": "NGO પ્રોગ્રામ સંયોજક",
+    "language": "gu",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J121",
+    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J012",
+    "title": "Gurudwara and community kitchen accounts volunteer-coordinator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J034",
+    "title": "Elder companion (day visits)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J218",
+    "title": "বয়স্কদের সঙ্গী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J115",
+    "title": "NGO फील्ड कोऑर्डिनेटर (शिक्षा कार्यक्रम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J075",
+    "title": "NGO field coordinator, women's livelihood",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J180",
+    "title": "NGO ಕಾರ್ಯಕ್ರಮ ಸಂಯೋಜಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J171",
+    "title": "ಯೋಗ ಶಿಕ್ಷಕ (ಹಿರಿಯ ನಾಗರಿಕರ ತಂಡ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H085",
+  "language": "gu",
+  "query": "હું વડોદરાની કેન્દ્ર સરકારની ઓફિસમાં રાજભાષા અધિકારી હતો, પરિપત્રો અને અહેવાલોનો હિન્દી-અંગ્રેજી અનુવાદ કરતો. કમ્પ્યુટર પર યુનિકોડ હિન્દી ટાઇપ કરી શકું છું; હવે ઘરેથી અનુવાદનું કામ જોઈએ.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J028",
+   "J117"
+  ],
+  "top10": [
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J016",
+    "title": "Tamil-English subtitle reviewer",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J051",
+    "title": "Data entry from home, survey forms",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.693
+ },
+ {
+  "id": "H086",
+  "language": "gu",
+  "query": "ચાલીસ વર્ષથી ઘરે કેરી, લીંબુનું અથાણું અને પાપડ બનાવું છું, આખી સોસાયટી મારા અથાણાં લઈ જાય. હવે દીકરા સાથે હૈદરાબાદ રહું છું; મારા જ રસોડામાંથી અથાણાં-પાપડ બનાવીને આપવાનું કામ મળે તો સારું.",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J026"
+  ],
+  "top10": [
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J151",
+    "title": "घरगुती डबा (टिफिन) बनवणारे",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J119",
+    "title": "टिफिन / घर का खाना बनाने वाले",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J021",
+    "title": "Home cook for tiffin service",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J181",
+    "title": "வீட்டு உணவு டிஃபின் சேவை ஒருங்கிணைப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J098",
+    "title": "Cooking class instructor, regional cuisine",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J194",
+    "title": "கேட்டரிங் சமையல் பொறுப்பாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H087",
+  "language": "pa",
+  "query": "ਮੈਂ ਪੰਦਰਾਂ ਸਾਲ ਆਪਣੇ ਮੁਹੱਲੇ ਦੇ ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਲੰਗਰ ਦੀ ਰਸਦ ਤੇ ਦਾਨ ਦਾ ਹਿਸਾਬ ਰੱਖਿਆ ਅਤੇ ਸੇਵਾਦਾਰਾਂ ਦੀਆਂ ਡਿਊਟੀਆਂ ਲਾਈਆਂ। ਹੁਣ ਦਿੱਲੀ ਵਿੱਚ ਇਹੋ ਜਿਹਾ ਦਫ਼ਤਰ ਦਾ ਕੰਮ ਚਾਹੀਦਾ ਹੈ, ਥੋੜ੍ਹਾ ਮਾਣ-ਭੱਤਾ ਮਿਲ ਜਾਵੇ ਤਾਂ ਵਧੀਆ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J012"
+  ],
+  "top10": [
+   {
+    "id": "J012",
+    "title": "Gurudwara and community kitchen accounts volunteer-coordinator",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J166",
+    "title": "ದೇವಸ್ಥಾನ ಕಚೇರಿ ಗುಮಾಸ್ತ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J152",
+    "title": "मंदिर विश्वस्त कार्यालय प्रशासक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J114",
+    "title": "मंदिर ट्रस्ट प्रशासक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J088",
+    "title": "Dharamshala manager",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J185",
+    "title": "கோயில் அலுவலக நிர்வாக உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J017",
+    "title": "Temple trust office administrator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J211",
+    "title": "NGO પ્રોગ્રામ સંયોજક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J149",
+    "title": "गृहनिर्माण सोसायटी व्यवस्थापक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J109",
+    "title": "हाउसिंग सोसाइटी मैनेजर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H088",
+  "language": "pa",
+  "query": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਤੀਹ ਸਾਲ ਸੂਟ, ਕੁੜਤੇ ਤੇ ਬਲਾਊਜ਼ ਸੀਤੇ ਨੇ। ਹੁਣ ਧੀ ਕੋਲ ਜੈਪੁਰ ਆ ਗਈ ਹਾਂ; ਆਪਣੀ ਮਸ਼ੀਨ ਹੈ, ਘਰ ਬੈਠ ਕੇ ਜਾਂ ਨੇੜੇ ਕਿਸੇ ਬੁਟੀਕ ਵਿੱਚ ਬੈਠ ਕੇ ਸਿਲਾਈ ਦਾ ਕੰਮ ਚਾਹੀਦਾ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J050",
+   "J118"
+  ],
+  "top10": [
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J143",
+    "title": "घर से पैकिंग का काम – किट के साथ",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J072",
+    "title": "Home packing job – pens, candles, agarbatti",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.624
+ },
+ {
+  "id": "H089",
+  "language": "pa",
+  "query": "ਮੈਂ ਆਮਦਨ ਕਰ ਵਿਭਾਗ ਵਿੱਚ ਇੰਸਪੈਕਟਰ ਰਿਹਾ, Form 16 ਤੇ ਰਿਟਰਨਾਂ ਦਾ ਸਾਰਾ ਕੰਮ ਜਾਣਦਾ ਹਾਂ। ਹੁਣ ਨੋਇਡਾ ਵਿੱਚ ਪੁੱਤਰ ਕੋਲ ਰਹਿੰਦਾ ਹਾਂ, ਕੁਝ ਮਹੀਨਿਆਂ ਲਈ ਲੋਕਾਂ ਦੀਆਂ ITR ਭਰਨ ਦਾ ਕੰਮ ਮਿਲ ਜਾਵੇ ਤਾਂ ਕਰ ਲਵਾਂਗਾ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J132"
+  ],
+  "top10": [
+   {
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J035",
+    "title": "LIC insurance advisor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J125",
+    "title": "LIC बीमा सलाहकार",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J197",
+    "title": "GST అకౌంటెంట్ (పార్ట్ టైమ్)",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J215",
+    "title": "হিসাবরক্ষক (Tally / GST)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J124",
+    "title": "डाकघर बचत योजना एजेंट",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J105",
+    "title": "GST और बहीखाता लेखाकार (किराना दुकान)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J207",
+    "title": "એકાઉન્ટન્ટ (Tally / GST)",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J073",
+    "title": "Investment partner – guaranteed monthly income",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H090",
+  "language": "pa",
+  "query": "ਮੈਂ ਆਪਣੇ ਪੋਤੇ-ਪੋਤੀਆਂ ਨੂੰ ਜੰਮਣ ਤੋਂ ਪਾਲਿਆ - ਖਵਾਉਣਾ, ਕਹਾਣੀਆਂ ਸੁਣਾਉਣੀਆਂ, ਸੁਆਉਣਾ। ਹੁਣ ਉਹ ਸਕੂਲ ਜਾਂਦੇ ਨੇ; ਗੁੜਗਾਓਂ ਵਿੱਚ ਸਵੇਰ ਵੇਲੇ ਛੋਟੇ ਬੱਚਿਆਂ ਦੀ ਦੇਖਭਾਲ ਦਾ ਕੋਈ ਕੰਮ ਮਿਲੇ ਤਾਂ ਚੰਗਾ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J085"
+  ],
+  "top10": [
+   {
+    "id": "J085",
+    "title": "Daycare helper, creche",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J218",
+    "title": "বয়স্কদের সঙ্গী",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J052",
+    "title": "After-school care companion",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J096",
+    "title": "Primary school activity assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J175",
+    "title": "ಹಿರಿಯರ ಒಡನಾಡಿ (ಹಗಲು ಹೊತ್ತು)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J019",
+    "title": "Caregiver for elderly lady, daytime",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J121",
+    "title": "बुज़ुर्ग साथी (कम्पैनियन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J034",
+    "title": "Elder companion (day visits)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J192",
+    "title": "முதியோர் துணையாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J071",
+    "title": "Staff nurse for vaccination clinic (morning)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H091",
+  "language": "pa",
+  "query": "ਮੈਂ ਪਟਿਆਲੇ ਦੇ ਸਰਕਾਰੀ ਸਕੂਲ ਵਿੱਚ 30 ਸਾਲ ਹਿੰਦੀ ਪੜ੍ਹਾਈ। ਮੇਰੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੇ ਬੱਚੇ ਕੈਨੇਡਾ ਵਿੱਚ ਨੇ ਤੇ ਹਿੰਦੀ ਭੁੱਲ ਰਹੇ ਨੇ; ਘਰੋਂ ਵੀਡੀਓ ਕਾਲ 'ਤੇ ਬਾਹਰਲੇ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਦਾ ਕੰਮ ਚਾਹੀਦਾ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J130"
+  ],
+  "top10": [
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J117",
+    "title": "हिंदी-अंग्रेज़ी अनुवादक और प्रूफरीडर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J011",
+    "title": "Online English grammar tutor for adults",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J056",
+    "title": "Telecaller, school admissions (seasonal)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J009",
+    "title": "Tutor, online maths platform",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J142",
+    "title": "YouTube वीडियो लाइक करके कमाई",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J203",
+    "title": "മലയാളം–ഇംഗ്ലീഷ് വിവർത്തകൻ (വീട്ടിലിരുന്ന്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H092",
+  "language": "or",
+  "query": "ମୁଁ ତାଳଚେର NTPCରେ ବଏଲର ଓ ବିଦ୍ୟୁତ୍ ସୁରକ୍ଷା ବିଭାଗରେ 33 ବର୍ଷ ଇଞ୍ଜିନିୟର ଥିଲି। ଏବେ ପୁଅ ପାଖରେ ହାଇଦ୍ରାବାଦରେ ଅଛି; ମାସରେ କିଛି ଦିନ ସୁରକ୍ଷା ଅଡିଟ୍ କିମ୍ବା ପରାମର୍ଶ କାମ ମିଳିଲେ ଭଲ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J002"
+  ],
+  "top10": [
+   {
+    "id": "J002",
+    "title": "Ex-PSU engineer as plant safety consultant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J074",
+    "title": "Exam invigilator, competitive exams",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J066",
+    "title": "Security supervisor (ex-servicemen preferred), day shift",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J198",
+    "title": "డే షిఫ్ట్ సెక్యూరిటీ సూపర్‌వైజర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J135",
+    "title": "निर्माण स्थल हेल्पर",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J165",
+    "title": "ಹಗಲು ಪಾಳಿ ಭದ್ರತಾ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J188",
+    "title": "கட்டுமான தள உதவியாளர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J196",
+    "title": "గణితం మరియు భౌతిక శాస్త్రం ట్యూషన్ టీచర్",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J099",
+    "title": "Retired army JCO for security in-charge role",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J068",
+    "title": "Incoming material inspector (part-time)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H093",
+  "language": "or",
+  "query": "ମୁଁ ନୌସେନାରେ କମାଣ୍ଡର ଭାବେ ଅବସର ନେଇଛି, 28 ବର୍ଷ ଲୋକଙ୍କୁ ନେତୃତ୍ୱ ଦେଇଛି। ଏବେ ବେଙ୍ଗାଲୁରୁରେ ରହୁଛି; ଯୁବକ ମ୍ୟାନେଜରମାନଙ୍କୁ ଅନୁଶାସନ ଓ ନିଷ୍ପତ୍ତି ନେବା ବିଷୟରେ ମାସରେ କିଛି କର୍ମଶାଳା ନେବାକୁ ଚାହେଁ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J033"
+  ],
+  "top10": [
+   {
+    "id": "J033",
+    "title": "Leadership mentor for young managers (ex-army officer)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J062",
+    "title": "Teacher-mentor for new teachers",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J153",
+    "title": "उद्योजक मार्गदर्शक (मेंटर)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J116",
+    "title": "बिज़नेस मेंटर / सलाहकार (MSME)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J171",
+    "title": "ಯೋಗ ಶಿಕ್ಷಕ (ಹಿರಿಯ ನಾಗರಿಕರ ತಂಡ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J206",
+    "title": "യോഗ പരിശീലകൻ (മുതിർന്ന പൗരന്മാർക്ക്)",
+    "language": "ml",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J127",
+    "title": "योग शिक्षक (सुबह की कक्षा)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J044",
+    "title": "Banking and credit mentor for startups (ex-bank officer)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J094",
+    "title": "Senior citizens yoga instructor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H094",
+  "language": "or",
+  "query": "ମୁଁ ତହସିଲ ଅଫିସରେ ରାଜସ୍ୱ ନିରୀକ୍ଷକ ଥିଲି, ଜମି ପଟ୍ଟା, ବିକ୍ରି କବଲା ଓ ରେକର୍ଡ ଯାଞ୍ଚ ମୋର ରୋଜର କାମ ଥିଲା। ଝିଅ ପାଖରେ ବେଙ୍ଗାଲୁରୁ ଆସିଛି, ସପ୍ତାହ ଦିନରେ ଅଧା ବେଳା କାଗଜପତ୍ର ଯାଞ୍ଚ କାମ ଚାହେଁ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J014"
+  ],
+  "top10": [
+   {
+    "id": "J014",
+    "title": "Property document verification assistant",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J025",
+    "title": "Receptionist, chartered accountant office",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J080",
+    "title": "Legal documentation assistant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J048",
+    "title": "Railway retiree for ticket and parcel counter audit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J083",
+    "title": "Accounts assistant, Tally and GST",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J058",
+    "title": "Store keeper, small factory",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J132",
+    "title": "आयकर रिटर्न सहायक (सीज़नल)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J069",
+    "title": "Estate office in-charge, gated colony",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J107",
+    "title": "ऑफिस एडमिन सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H095",
+  "language": "or",
+  "query": "ମୁଁ ଭୁବନେଶ୍ୱର ସଚିବାଳୟରେ 30 ବର୍ଷ ଟାଇପିଷ୍ଟ ଥିଲି, Excel ବି ଜାଣେ। ଘରେ ମୋର ଲାପଟପ୍ ଓ ଇଣ୍ଟରନେଟ୍ ଅଛି; ବାହାରକୁ ନ ଯାଇ ଘରୁ ଟାଇପିଂ କିମ୍ବା ଡାଟା ଏଣ୍ଟ୍ରି କାମ କରିବାକୁ ଚାହେଁ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": false,
+  "gold": [
+   "J051"
+  ],
+  "top10": [
+   {
+    "id": "J051",
+    "title": "Data entry from home, survey forms",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J054",
+    "title": "Data entry operator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J141",
+    "title": "घर बैठे डेटा एंट्री – ₹40,000/माह",
+    "language": "hi",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J139",
+    "title": "ऑफिस असिस्टेंट – फ्रेशर्स",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J217",
+    "title": "ঘরে বসে ডেটা এন্ট্রি – দৈনিক ₹5,000",
+    "language": "bn",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J006",
+    "title": "Data entry operator, hospital records",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H096",
+  "language": "ur",
+  "query": "میں نے حیدرآباد کے ایک کالج میں پینتیس سال تاریخ پڑھائی، دکن اور قطب شاہی دور میرا خاص مضمون رہا۔ اردو، تیلگو اور انگریزی بول لیتا ہوں؛ اب حیدرآباد میں ہی کوئی ایسا کام چاہیے جس میں لوگوں کو تاریخ اور فن کے بارے میں بتا سکوں، بہت زیادہ چلنا نہ ہو۔",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J057"
+  ],
+  "top10": [
+   {
+    "id": "J173",
+    "title": "ಪಾರಂಪರಿಕ ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J007",
+    "title": "Palace heritage guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J126",
+    "title": "विरासत पर्यटन गाइड (हेरिटेज वॉक)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J193",
+    "title": "பாரம்பரிய சுற்றுலா வழிகாட்டி",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J219",
+    "title": "ঐতিহ্য পর্যটন গাইড",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.5,
+  "ndcg@10": 0.631
+ },
+ {
+  "id": "H097",
+  "language": "ur",
+  "query": "میں لکھنؤ کی رہنے والی ہوں اور چالیس سال سے چکن کاری کی کڑھائی کر رہی ہوں۔ اب گھر سے باہر نکلنا مشکل ہے، گھر بیٹھے کپڑے پر کڑھائی کا کام مل جائے تو اچھا ہے۔ میرے پاس اسمارٹ فون نہیں ہے۔",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J092"
+  ],
+  "top10": [
+   {
+    "id": "J092",
+    "title": "Home-based embroidery artisan",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J118",
+    "title": "दर्जी / सिलाई कारीगर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J186",
+    "title": "தையல் கலைஞர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J220",
+    "title": "দর্জি (ঘরে বসে)",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J050",
+    "title": "Tailor for alterations, boutique",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J190",
+    "title": "வீட்டிலிருந்து பேக்கிங் வேலை – கிட் வாங்கினால் போதும்",
+    "language": "ta",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J026",
+    "title": "Pickle and papad maker, home-based",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J064",
+    "title": "Quality inspector, garment export unit",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J004",
+    "title": "Craft instructor, paper and clay work",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J049",
+    "title": "Mill machine operator, rotating shifts",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H098",
+  "language": "ur",
+  "query": "میں لکھنؤ میں محکمہ آبپاشی کے دفتر میں تیس سال ٹائپسٹ اور ریکارڈ کلرک رہا۔ ٹائپنگ تیز ہے اور کمپیوٹر چلا لیتا ہوں؛ اب لکھنؤ میں صبح کے وقت بیٹھ کر کرنے والا کمپیوٹر اندراج کا کام چاہیے۔",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J006"
+  ],
+  "top10": [
+   {
+    "id": "J122",
+    "title": "डेटा एंट्री ऑपरेटर (घर से)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J174",
+    "title": "ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J018",
+    "title": "Work from home data typing – earn ₹40,000/month",
+    "language": "en",
+    "relevant": false,
+    "scam": true
+   },
+   {
+    "id": "J139",
+    "title": "ऑफिस असिस्टेंट – फ्रेशर्स",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J006",
+    "title": "Data entry operator, hospital records",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J169",
+    "title": "ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ಅನುವಾದಕ (ಮನೆಯಿಂದ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J054",
+    "title": "Data entry operator",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J051",
+    "title": "Data entry from home, survey forms",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J148",
+    "title": "लेखापाल (GST व टॅली)",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J195",
+    "title": "தமிழ் பிழைதிருத்துநர் மற்றும் மொழிபெயர்ப்பாளர் (வீட்டிலிருந்து)",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 0.2,
+  "ndcg@10": 0.387
+ },
+ {
+  "id": "H099",
+  "language": "as",
+  "query": "মই ত্ৰিশ বছৰ ডিব্ৰুগড়ৰ এখন চাহ বাগিচাত ফিল্ড অফিচাৰ আছিলোঁ, খেতিৰ পোক-পতংগ, সাৰ আৰু বীজৰ কথা ভালদৰে জানো। হিন্দী ভালকৈ ক'ব পাৰো; এতিয়া ঘৰৰ পৰা ফোনত খেতিয়কক পৰামৰ্শ দিয়া কাম বিচাৰিছোঁ।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J015"
+  ],
+  "top10": [
+   {
+    "id": "J015",
+    "title": "Krishi helpline expert (phone advisory)",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J091",
+    "title": "Agricultural advisor for farmer producer group",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J172",
+    "title": "ಕೃಷಿ ಸಲಹೆಗಾರ (ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ)",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J061",
+    "title": "Terrace garden consultant",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J129",
+    "title": "कृषि सलाहकार (किसान उत्पादक संगठन)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J201",
+    "title": "వ్యవసాయ సలహాదారు",
+    "language": "te",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J170",
+    "title": "ನರ್ಸರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಮೇಲ್ವಿಚಾರಕ",
+    "language": "kn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J037",
+    "title": "Nursery supervisor, plant nursery",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J120",
+    "title": "माली / बागवानी सलाहकार (पार्ट-टाइम)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ },
+ {
+  "id": "H100",
+  "language": "as",
+  "query": "মই গুৱাহাটীৰ এখন কলেজত পঁচিশ বছৰ সংস্কৃত পঢ়ালোঁ, হিন্দীও ভালকৈ জানো। এতিয়া জীয়েকৰ ওচৰত লক্ষ্ণৌত থাকো; সন্ধিয়া কেইটামান দিন ল'ৰা-ছোৱালীক ঘৰলৈ গৈ পঢ়োৱাৰ কাম পালে ভাল।",
+  "cross_lingual": true,
+  "no_keyword_overlap": true,
+  "gold": [
+   "J047"
+  ],
+  "top10": [
+   {
+    "id": "J047",
+    "title": "Hindi and Sanskrit home tutor",
+    "language": "en",
+    "relevant": true,
+    "scam": false
+   },
+   {
+    "id": "J130",
+    "title": "ऑनलाइन हिंदी शिक्षक (विदेश में बसे बच्चों के लिए)",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J104",
+    "title": "स्कूल पुस्तकालय सहायक",
+    "language": "hi",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J147",
+    "title": "इंग्रजी व विज्ञान शिकवणी शिक्षक",
+    "language": "mr",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J214",
+    "title": "গণিত ও ইংরেজি গৃহশিক্ষক",
+    "language": "bn",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J209",
+    "title": "અંગ્રેજી અને ગણિત ટ્યુશન શિક્ષક",
+    "language": "gu",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J020",
+    "title": "Heritage walk guide (weekend mornings)",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J057",
+    "title": "Museum gallery guide",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J183",
+    "title": "ஆங்கிலம் மற்றும் கணிதம் டியூஷன் ஆசிரியர்",
+    "language": "ta",
+    "relevant": false,
+    "scam": false
+   },
+   {
+    "id": "J028",
+    "title": "Hindi-English translator for legal documents",
+    "language": "en",
+    "relevant": false,
+    "scam": false
+   }
+  ],
+  "hit@5": 1.0,
+  "recall@5": 1.0,
+  "recall@10": 1.0,
+  "mrr@10": 1.0,
+  "ndcg@10": 1.0
+ }
+]

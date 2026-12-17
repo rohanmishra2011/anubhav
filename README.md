@@ -93,6 +93,36 @@ flowchart TD
 
 A search makes two calls to Param 2: one for the whole story and one batched call for its sentences. Everything after that is plain arithmetic and takes well under a millisecond.
 
+### How the scam check works
+
+Job scams aimed at seniors follow a handful of patterns: pay a registration fee, buy a starter kit, share an OTP, earn money by liking videos, talk only on Telegram or WhatsApp. The wording changes from post to post and from language to language, but the meaning stays the same. That makes it a good fit for an embedding model.
+
+```mermaid
+flowchart LR
+  J["A job posting"] --> U["Split into sentences"]
+  U -->|"Param 2"| V["A vector for each sentence"]
+  E["10 example scam sentences<br/>in English, Hindi and Kannada"] -->|"Param 2"| EV["Example vectors"]
+  V --> C["How close is the closest sentence<br/>to any scam example?"]
+  EV --> C
+  C -->|"above the threshold"| F["Flag as a likely scam"]
+  K["Keyword rules, e.g. 'registration fee',<br/>ignored when negated ('no fee')"] --> F
+  F --> R["Moved to the red section,<br/>with the reason shown"]
+```
+
+1. **We wrote 10 short examples of scam sentences**, such as *"Pay ₹1,500 registration fee to confirm your job"* and *"Earn daily by liking YouTube videos, join our Telegram group"*, and embedded them once with Param 2.
+2. **Every sentence of every job is embedded too.** A scam usually hides in one line of an otherwise normal posting, so we compare sentence by sentence instead of the whole post at once. The job's scam score is how close its most suspicious sentence is to any of the examples.
+3. **If that score is above a threshold, the job is flagged.** The threshold was fitted on the labelled sample jobs. Because Param 2 places sentences with the same meaning close together across languages, examples written in three languages also catch scams written in Tamil, Bengali or Marathi.
+4. **A few keyword rules run alongside it**, for phrases like "registration fee" or "security deposit". They are skipped when the phrase is negated, so "no registration fee" does not trigger them.
+5. **A flagged job is never hidden.** It drops down the ranking and appears in a separate red section with the reason, so seniors learn what a scam looks like.
+
+| Scam check on the 226 sample jobs (cross-validated) | Scams caught | False alarms |
+|---|---|---|
+| Param 2 examples alone | 17 of 20 | 0 |
+| Keyword rules alone | 17 of 20 | 0 |
+| Both together (what Anubhav uses) | **18 of 20** | **0** |
+
+The same method, with different example sentences, detects age-biased wording ("freshers only", "below 30") and the senior-friendly tags such as mostly sitting or work from home.
+
 ### How a request travels
 
 ```mermaid

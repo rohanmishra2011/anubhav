@@ -144,6 +144,6 @@
     });
   }
   picks.forEach(function (b) { b.addEventListener('click', function () { run(b.dataset.lang); }); });
-  if (list) run('hi');
+  if (list) run('en');
 
 })();

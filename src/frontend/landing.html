@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Sans+Telugu:wght@400&family=Noto+Sans+Malayalam:wght@400&family=Noto+Sans+Gujarati:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23DFE3CC'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='%23123A2B' font-family='sans-serif'%3Eअ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="landing.css">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -45,7 +46,8 @@
       <h2 id="try-title" data-reveal>Pick a story. See its jobs.</h2>
       <p data-reveal>Each story below was written the way a retired person might say it. Anubhav reads it and finds jobs, even when the job is written in another language.</p>
       <div class="story-picks" role="group" aria-label="Example stories" data-reveal>
-        <button class="pick" type="button" data-lang="hi" aria-pressed="true"><span lang="hi">हिन्दी</span> Station master, 30 years</button>
+        <button class="pick" type="button" data-lang="en" aria-pressed="true"><span>English</span> Hindi teacher, 32 years</button>
+        <button class="pick" type="button" data-lang="hi" aria-pressed="false"><span lang="hi">हिन्दी</span> Station master, 30 years</button>
         <button class="pick" type="button" data-lang="kn" aria-pressed="false"><span lang="kn">ಕನ್ನಡ</span> Bank manager, 34 years</button>
         <button class="pick" type="button" data-lang="ta" aria-pressed="false"><span lang="ta">தமிழ்</span> Home tiffin business</button>
       </div>
@@ -224,7 +226,7 @@
     </p></section>
 <div id="site-footer"></div>
 
-<script src="landing.js" defer></script>
+<script src="landing.js?v=2" defer></script>
 <script src="/site.js"></script>
 </body>
 </html>

@@ -16,9 +16,15 @@ Built for the BharatGen and IIT Bombay Techfest **Embeddathon 2026**.
 
 India has about **14.9 crore people aged 60 or over**, and that number is expected to reach 22.7 crore by 2036 ([UNFPA India Ageing Report 2023](https://india.unfpa.org/en/publications/india-ageing-report-2023)). Many of them want or need to keep working a few hours a day. They have decades of experience, but the job market is built in a way that hides them.
 
-**Retirement can be lonely.** When the job ends, the daily routine, the colleagues and the feeling of being useful often end with it. Children move to other cities, and many seniors start to feel cut off from the community they spent their working lives serving. A few hours of work a week gives them a reason to step out, people to talk to and proof that what they know still matters. That is what the name Anubhav, "experience", stands for.
+**Retirement can be lonely.** When the job ends, the daily routine, the colleagues and the feeling of being useful often end with it. Children move to other cities, friends grow fewer, and the days get long. Many seniors start to feel left out of the community they spent their working lives serving, with nothing to do and no one who needs what they know. Boredom turns into isolation, and isolation is hard on both the mind and the body. A few hours of work a week gives them a reason to get up in the morning, people to talk to, and proof that their experience still matters. That is what the name Anubhav, "experience", stands for.
 
-Three things stand in their way.
+### Why I built this
+
+My dadi has a PhD in Hindi and spent her career teaching Hindi literature. She also taught me Hindi when I was a child, so I grew up seeing how much she knows and how much she loves sharing it. Since she retired, and especially since my grandfather passed away, she has found it hard to stay involved in the community. She still has everything she knew as a teacher, but no one to teach and nowhere to use it. I have watched that happen up close, and I know she is not the only one. The first example story in the app is inspired by her.
+
+### What stands in the way
+
+Three things make it hard for people like her to find work.
 
 **Job portals are English first and match keywords.** A retired station master might write *"मैंने 30 साल स्टेशन पर स्टाफ और टिकट का हिसाब संभाला"* ("for 30 years I managed the staff and the ticket accounts at the station"). An English posting for a *"Part-time operations supervisor"* is exactly the job for him, but the two texts share no words, so a keyword search never connects them.
 
@@ -243,7 +249,7 @@ uvicorn backend.main:app --app-dir src --port 8000
 |---|---|---|
 | `api` | `BHARATGEN_API_URL` and `BHARATGEN_API_KEY` | Everything, using the event API |
 | `local` | `HF_TOKEN` with access to the gated model, then `pip install -r requirements-local.txt` | Everything, running the model on your own machine (Apple `mps` or CPU) |
-| `cache` | nothing | Every example story, the employer example and all evaluation questions, from the saved results in `src/data/cache/embeddings.sqlite`. New text gets a polite request to use an example. |
+| `cache` | nothing | The example stories, Browse jobs, the employer example and the evaluation, using the precomputed Param 2 vectors in `src/data/cache/embeddings.sqlite` |
 
 Other commands:
 
@@ -255,7 +261,7 @@ python evaluation/run_eval.py                  # the 100-question evaluation and
 python evaluation/tuning/run_tuning.py --tune  # re-fit the check thresholds on the labelled jobs
 ```
 
-**The live demo** runs on Vercel through `api/index.py` and `vercel.json` in `cache` mode. The event API closes after the hackathon, and free hosting cannot run a 1.4 billion parameter model, so the public link answers from saved Param 2 results. The example stories, Browse jobs and the employer example all work there. Accounts on the demo are kept in temporary storage and reset when the server sleeps. For a live demo with any text, we run `local` mode on a laptop.
+**The live demo** runs on Vercel through `api/index.py` and `vercel.json`. It comes with Param 2 vectors for every job and every example story already computed, so it opens instantly and needs no GPU. To try your own story, run Anubhav on your machine in `api` or `local` mode as shown above.
 
 **Docker** is optional. The `Dockerfile` runs `local` mode with the saved cache, so examples are instant and only new text runs the model. If the model cannot load, the server falls back to cache mode.
 
